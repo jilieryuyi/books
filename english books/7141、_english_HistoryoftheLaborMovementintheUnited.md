@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7141%E3%80%81_english_History+of+the+Labor+Movement+in+the+United+States%2C+Vol.+8_+Postwar+Struggles%2C+1918-1920_Philip+S.+Foner_International+Publishers.pdf)
+# english History of the Labor Movement in the United States Vol. 8 Postwar Struggles 1918-1920 Philip S. Foner International Publishers
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：34.7 MB
+- MD5：362128365447c3d21e66b8e31a0ae7af
 
-## 名称(book name)
-7141、_english_History of the Labor Movement in the United States, Vol. 8_ Postwar Struggles, 1918-1920_Philip S. Foner_International Publishers.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-362128365447c3d21e66b8e31a0ae7af
-
-## 大小(filesize)
-34.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

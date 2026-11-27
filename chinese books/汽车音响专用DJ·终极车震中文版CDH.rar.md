@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%B1%BD%E8%BD%A6%E9%9F%B3%E5%93%8D%E4%B8%93%E7%94%A8DJ%C2%B7%E7%BB%88%E6%9E%81%E8%BD%A6%E9%9C%87%E4%B8%AD%E6%96%87%E7%89%88CDH.rar)
+# 汽车音响专用DJ·终极车震中文版CDH
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：591.1 MB
 
-## 名称(book name)
-汽车音响专用DJ·终极车震中文版CDH.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-591.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

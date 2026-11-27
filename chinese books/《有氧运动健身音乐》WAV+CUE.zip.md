@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E3%80%8A%E6%9C%89%E6%B0%A7%E8%BF%90%E5%8A%A8%E5%81%A5%E8%BA%AB%E9%9F%B3%E4%B9%90%E3%80%8BWAV%2BCUE.zip)
+# 有氧运动健身音乐
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：457.8 MB
 
-## 名称(book name)
-《有氧运动健身音乐》WAV+CUE.zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-457.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

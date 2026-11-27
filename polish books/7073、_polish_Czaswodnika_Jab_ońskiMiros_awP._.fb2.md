@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7073%E3%80%81_polish_Czas+wodnika_Jab_o%C5%84ski+Miros_aw+P._.fb2)
+# polish Czas wodnika Jab oński Miros aw P
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：385.1 KB
+- MD5：685f3895c166cc698fd19c2521646799
 
-## 名称(book name)
-7073、_polish_Czas wodnika_Jab_oński Miros_aw P._.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-685f3895c166cc698fd19c2521646799
-
-## 大小(filesize)
-385.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

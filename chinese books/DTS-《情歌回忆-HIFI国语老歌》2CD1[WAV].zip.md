@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-%E3%80%8A%E6%83%85%E6%AD%8C%E5%9B%9E%E5%BF%86-HIFI%E5%9B%BD%E8%AF%AD%E8%80%81%E6%AD%8C%E3%80%8B2CD1%5BWAV%5D.zip)
+# 情歌回忆-HIFI国语老歌
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：643.6 MB
 
-## 名称(book name)
-DTS-《情歌回忆-HIFI国语老歌》2CD1[WAV].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-643.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=1002%E3%80%81_english_This+Won%27t+Hurt+a+Bit_Michelle+Au+_.epub)
+# english This Won't Hurt a Bit Michelle Au
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：284.3 KB
+- MD5：f42cc21d2080d52c491b47426c12bac1
 
-## 名称(book name)
-1002、_english_This Won't Hurt a Bit_Michelle Au _.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-f42cc21d2080d52c491b47426c12bac1
-
-## 大小(filesize)
-284.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%8F%8D%E8%97%8F%E4%B8%A5%E5%87%A4%E8%8B%B12CD+FLAC+CUE.rar)
+# 珍藏严凤英2CD FLAC CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：566.3 MB
 
-## 名称(book name)
-珍藏严凤英2CD FLAC CUE.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-566.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

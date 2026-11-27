@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=9951%E3%80%81_french_Ch%27arme+T2+A+nous+deux_Celina+Rose+%5BCelina+Rose%5D_L%27ivre-Book.epub)
+# french Ch'arme T2 A nous deux Celina Rose L'ivre-Book
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：386.4 KB
+- MD5：7e55f3047c9477393b996e04f62c2fbe
 
-## 名称(book name)
-9951、_french_Ch'arme T2 A nous deux_Celina Rose [Celina Rose]_L'ivre-Book.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-7e55f3047c9477393b996e04f62c2fbe
-
-## 大小(filesize)
-386.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

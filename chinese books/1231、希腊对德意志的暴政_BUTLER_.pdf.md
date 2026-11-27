@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=1231%E3%80%81%E5%B8%8C%E8%85%8A%E5%AF%B9%E5%BE%B7%E6%84%8F%E5%BF%97%E7%9A%84%E6%9A%B4%E6%94%BF_BUTLER_.pdf)
+# 希腊对德意志的暴政 BUTLER
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：2 MB
 
-## 名称(book name)
-1231、希腊对德意志的暴政_BUTLER_.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

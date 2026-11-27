@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%93%81%E5%86%A02004-%E9%97%A8%E6%B2%A1%E9%94%81%5B%E6%BB%9A%E7%9F%B3%E5%8F%B0%E6%B9%BE%5D%5BWAV%2BCUE%5D.rar)
+# 品冠2004-门没锁
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：318.9 MB
 
-## 名称(book name)
-品冠2004-门没锁[滚石台湾][WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-318.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

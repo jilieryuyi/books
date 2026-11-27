@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13952%E3%80%81_english_Conqueror%27s+Kiss_Hannah+Howell_.mobi)
+# english Conqueror's Kiss Hannah Howell
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：549 KB
+- MD5：33bc999561775dec4b1cda3e1a730e50
 
-## 名称(book name)
-13952、_english_Conqueror's Kiss_Hannah Howell_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-33bc999561775dec4b1cda3e1a730e50
-
-## 大小(filesize)
-549 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

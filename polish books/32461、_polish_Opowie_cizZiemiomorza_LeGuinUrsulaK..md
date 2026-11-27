@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=32461%E3%80%81_polish_Opowie_ci+z+Ziemiomorza_Le+Guin+Ursula+K.__.fb2)
+# polish Opowie ci z Ziemiomorza Le Guin Ursula K
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：51 KB
 
-## 名称(book name)
-32461、_polish_Opowie_ci z Ziemiomorza_Le Guin Ursula K.__.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-
-
-## 大小(filesize)
-51 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

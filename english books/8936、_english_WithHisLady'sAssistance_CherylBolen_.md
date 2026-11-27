@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8936%E3%80%81_english_With+His+Lady%27s+Assistance_Cheryl+Bolen_.mobi)
+# english With His Lady's Assistance Cheryl Bolen
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：465.3 KB
+- MD5：f305c81d66b84f14fa35a0d95562248b
 
-## 名称(book name)
-8936、_english_With His Lady's Assistance_Cheryl Bolen_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-f305c81d66b84f14fa35a0d95562248b
-
-## 大小(filesize)
-465.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=one+piece%E5%8D%95%E8%A1%8C%E6%9C%AC.zip)
+# one piece单行本
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：ZIP
+- 大小：2.9 GB
 
-## 名称(book name)
-one piece单行本.zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.9 GB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

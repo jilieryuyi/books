@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-%E9%87%91%E5%94%87%E5%A4%A9%E5%90%8E+2CD1%5BWAV%5D.zip)
+# DTS-金唇天后 2CD1
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：762.4 MB
 
-## 名称(book name)
-DTS-金唇天后 2CD1[WAV].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-762.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

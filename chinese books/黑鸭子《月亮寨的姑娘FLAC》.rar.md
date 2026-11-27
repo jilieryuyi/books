@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%BB%91%E9%B8%AD%E5%AD%90%E3%80%8A%E6%9C%88%E4%BA%AE%E5%AF%A8%E7%9A%84%E5%A7%91%E5%A8%98+FLAC%E3%80%8B.rar)
+# 月亮寨的姑娘 FLAC
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：789 MB
 
-## 名称(book name)
-黑鸭子《月亮寨的姑娘 FLAC》.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-789 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

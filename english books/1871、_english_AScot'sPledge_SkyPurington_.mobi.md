@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1871%E3%80%81_english_A+Scot%27s+Pledge_Sky+Purington_.mobi)
+# english A Scot's Pledge Sky Purington
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：940.4 KB
+- MD5：4128ab7ee8285dd26200360968b75769
 
-## 名称(book name)
-1871、_english_A Scot's Pledge_Sky Purington_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-4128ab7ee8285dd26200360968b75769
-
-## 大小(filesize)
-940.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

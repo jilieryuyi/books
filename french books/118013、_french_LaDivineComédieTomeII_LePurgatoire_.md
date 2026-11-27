@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=118013%E3%80%81_french_La+Divine+Com%C3%A9die+Tome+II_+Le+Purgatoire_Alighieri+Dante_.fb2)
+# french La Divine Comédie Tome II Le Purgatoire Alighieri Dante
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：149.2 KB
 
-## 名称(book name)
-118013、_french_La Divine Comédie Tome II_ Le Purgatoire_Alighieri Dante_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-
-
-## 大小(filesize)
-149.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E4%B8%96%E7%95%8C%E7%A7%A9%E5%BA%8F+%28%5B%E7%BE%8E%5D%E4%BA%A8%E5%88%A9%C2%B7%E5%9F%BA%E8%BE%9B%E6%A0%BC+%5BHenry+Kissinger%5D%29.epub)
+# 世界秩序
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：415.1 KB
 
-## 名称(book name)
-世界秩序 ([美]亨利·基辛格 [Henry Kissinger]).epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-415.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1821%E3%80%81_english_My+Beautiful+Enemy_Sherry+Thomas_Headline.mobi)
+# english My Beautiful Enemy Sherry Thomas Headline
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：579.7 KB
+- MD5：bed1b4849a57a2ecbf2b0fccee6f68f3
 
-## 名称(book name)
-1821、_english_My Beautiful Enemy_Sherry Thomas_Headline.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-bed1b4849a57a2ecbf2b0fccee6f68f3
-
-## 大小(filesize)
-579.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

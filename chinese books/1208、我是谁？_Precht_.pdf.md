@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=1208%E3%80%81%E6%88%91%E6%98%AF%E8%B0%81%EF%BC%9F_Precht_.pdf)
+# 我是谁？ Precht
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：13.9 MB
 
-## 名称(book name)
-1208、我是谁？_Precht_.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-13.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

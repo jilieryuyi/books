@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=15260%E3%80%81_english_It%27s+In+The+Duke%27s+Kiss_Julie+Johnstone_Julie+Johnstone.mobi)
+# english It's In The Duke's Kiss Julie Johnstone Julie Johnstone
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：327.9 KB
+- MD5：2916f17af08fbba91609be81c00b680b
 
-## 名称(book name)
-15260、_english_It's In The Duke's Kiss_Julie Johnstone_Julie Johnstone.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-2916f17af08fbba91609be81c00b680b
-
-## 大小(filesize)
-327.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

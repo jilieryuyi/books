@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11192%E3%80%81_italian_GUIDA+D%27ITALIA+DEL+TOURING+CLUB+ITALIANO.+LAZIO+%28NON+COMPRESA+BOMA+E+DINTORNI%29_FERDINANDO+REGGIORI_.pdf)
+# italian GUIDA D'ITALIA DEL TOURING CLUB ITALIANO. LAZIO FERDINANDO REGGIORI
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：PDF
+- 大小：65.6 MB
+- MD5：f472a521dab19d592d758b25f84f4c82
 
-## 名称(book name)
-11192、_italian_GUIDA D'ITALIA DEL TOURING CLUB ITALIANO. LAZIO (NON COMPRESA BOMA E DINTORNI)_FERDINANDO REGGIORI_.pdf.pdf
-
-## 语言(language)
-ptalian
-
-## MD5
-f472a521dab19d592d758b25f84f4c82
-
-## 大小(filesize)
-65.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

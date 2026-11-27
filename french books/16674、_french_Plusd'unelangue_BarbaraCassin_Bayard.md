@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16674%E3%80%81_french_Plus+d%27une+langue_Barbara+Cassin_Bayard+Culture.epub)
+# french Plus d'une langue Barbara Cassin Bayard Culture
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：178 KB
+- MD5：61de560ca2dc7ae067a7b3c53031005e
 
-## 名称(book name)
-16674、_french_Plus d'une langue_Barbara Cassin_Bayard Culture.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-61de560ca2dc7ae067a7b3c53031005e
-
-## 大小(filesize)
-178 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

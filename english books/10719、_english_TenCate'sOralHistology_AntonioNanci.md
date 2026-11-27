@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10719%E3%80%81_english_Ten+Cate%27s+Oral+Histology_Antonio+Nanci%2C+PhD+%5BNanci%2C+Antonio%5D_A+Mosby+Title.epub)
+# english Ten Cate's Oral Histology Antonio Nanci PhD A Mosby Title
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：73.6 MB
+- MD5：a20d3a513c676353c25e689233d1693f
 
-## 名称(book name)
-10719、_english_Ten Cate's Oral Histology_Antonio Nanci, PhD [Nanci, Antonio]_A Mosby Title.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-a20d3a513c676353c25e689233d1693f
-
-## 大小(filesize)
-73.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

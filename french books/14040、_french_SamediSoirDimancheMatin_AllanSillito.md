@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14040%E3%80%81_french_Samedi+Soir+Dimanche+Matin_Allan+Sillitoe_L%27%C3%A9chapp%C3%A9e.epub)
+# french Samedi Soir Dimanche Matin Allan Sillitoe L'échappée
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：334.5 KB
+- MD5：8ff26530900ca6a0dc1565819343dd94
 
-## 名称(book name)
-14040、_french_Samedi Soir Dimanche Matin_Allan Sillitoe_L'échappée.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-8ff26530900ca6a0dc1565819343dd94
-
-## 大小(filesize)
-334.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

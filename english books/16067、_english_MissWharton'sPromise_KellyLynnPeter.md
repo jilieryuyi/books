@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16067%E3%80%81_english_Miss+Wharton%27s+Promise_Kelly+Lynn+Peters_.mobi)
+# english Miss Wharton's Promise Kelly Lynn Peters
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：331.4 KB
+- MD5：c1984bc39da4894fc9141d7656dc2054
 
-## 名称(book name)
-16067、_english_Miss Wharton's Promise_Kelly Lynn Peters_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-c1984bc39da4894fc9141d7656dc2054
-
-## 大小(filesize)
-331.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

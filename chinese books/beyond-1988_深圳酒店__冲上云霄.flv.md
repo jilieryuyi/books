@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-1988_%E6%B7%B1%E5%9C%B3%E9%85%92%E5%BA%97__%E5%86%B2%E4%B8%8A%E4%BA%91%E9%9C%84.flv)
+# beyond-1988 深圳酒店 冲上云霄.flv.flv
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：2.2 MB
 
-## 名称(book name)
-beyond-1988_深圳酒店__冲上云霄.flv.flv
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

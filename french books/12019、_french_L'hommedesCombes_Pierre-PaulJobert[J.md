@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12019%E3%80%81_french_L%27homme+des+Combes_Pierre-Paul+Jobert+%5BJobert%2C+Pierre-Paul%5D__ditions+du+Tullinois.epub)
+# french L'homme des Combes Pierre-Paul Jobert ditions du Tullinois
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：526.1 KB
+- MD5：810218a3f32e0322167727451e036f4a
 
-## 名称(book name)
-12019、_french_L'homme des Combes_Pierre-Paul Jobert [Jobert, Pierre-Paul]__ditions du Tullinois.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-810218a3f32e0322167727451e036f4a
-
-## 大小(filesize)
-526.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

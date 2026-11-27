@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=110057%E3%80%81_other_Ce+la+koro+de+la+tero_Burroughs+Edgar+Rice_.fb2)
+# other Ce la koro de la tero Burroughs Edgar Rice
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：97.9 KB
 
-## 名称(book name)
-110057、_other_Ce la koro de la tero_Burroughs Edgar Rice_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-97.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12191%E3%80%81_english_The+Highlander%27s+Warrior+Bride_Eliza+Knight_.mobi)
+# english The Highlander's Warrior Bride Eliza Knight
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：358 KB
+- MD5：b90f70942cd636d894ffb004a0209a01
 
-## 名称(book name)
-12191、_english_The Highlander's Warrior Bride_Eliza Knight_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-b90f70942cd636d894ffb004a0209a01
-
-## 大小(filesize)
-358 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

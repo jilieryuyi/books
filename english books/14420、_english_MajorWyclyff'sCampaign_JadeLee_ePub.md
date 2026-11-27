@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14420%E3%80%81_english_Major+Wyclyff%27s+Campaign_Jade+Lee_ePublishing+Works%21.mobi)
+# english Major Wyclyff's Campaign Jade Lee ePublishing Works!
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：660.9 KB
+- MD5：aed5d24ae26b3067e82cfc8c420e1a8d
 
-## 名称(book name)
-14420、_english_Major Wyclyff's Campaign_Jade Lee_ePublishing Works!.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-aed5d24ae26b3067e82cfc8c420e1a8d
-
-## 大小(filesize)
-660.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

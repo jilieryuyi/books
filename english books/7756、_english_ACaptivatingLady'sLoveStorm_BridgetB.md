@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7756%E3%80%81_english_A+Captivating+Lady%27s+Love+Storm_Bridget+Barton_.mobi)
+# english A Captivating Lady's Love Storm Bridget Barton
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：720 KB
+- MD5：234747b182c66d66d780eaaf353792b4
 
-## 名称(book name)
-7756、_english_A Captivating Lady's Love Storm_Bridget Barton_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-234747b182c66d66d780eaaf353792b4
-
-## 大小(filesize)
-720 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

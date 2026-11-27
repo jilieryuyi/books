@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12198%E3%80%81_english_The+Highlander%27s+Reward_Eliza+Knight_.mobi)
+# english The Highlander's Reward Eliza Knight
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：428.6 KB
+- MD5：c39f21d06bd8fc1ef9ddb2b173651197
 
-## 名称(book name)
-12198、_english_The Highlander's Reward_Eliza Knight_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-c39f21d06bd8fc1ef9ddb2b173651197
-
-## 大小(filesize)
-428.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

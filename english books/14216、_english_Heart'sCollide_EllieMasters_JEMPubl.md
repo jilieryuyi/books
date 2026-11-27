@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=14216%E3%80%81_english_Heart%27s+Collide_Ellie+Masters+_JEM+Publishing.epub)
+# english Heart's Collide Ellie Masters JEM Publishing
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：326.6 KB
+- MD5：bafa9a26c7e4be0af589390ab4849494
 
-## 名称(book name)
-14216、_english_Heart's Collide_Ellie Masters _JEM Publishing.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-bafa9a26c7e4be0af589390ab4849494
-
-## 大小(filesize)
-326.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

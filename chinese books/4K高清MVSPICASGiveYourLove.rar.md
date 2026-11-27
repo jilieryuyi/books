@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=4K%E9%AB%98%E6%B8%85MV+SPICAS+Give+Your+Love.rar)
+# 4K高清MV SPICAS Give Your Love
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：749.7 MB
 
-## 名称(book name)
-4K高清MV SPICAS Give Your Love.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-749.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

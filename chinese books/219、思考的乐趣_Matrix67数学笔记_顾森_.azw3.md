@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=219%E3%80%81%E6%80%9D%E8%80%83%E7%9A%84%E4%B9%90%E8%B6%A3_Matrix67%E6%95%B0%E5%AD%A6%E7%AC%94%E8%AE%B0_%E9%A1%BE%E6%A3%AE_.azw3)
+# 思考的乐趣 Matrix67数学笔记 顾森
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：AZW3
+- 大小：4.8 MB
 
-## 名称(book name)
-219、思考的乐趣_Matrix67数学笔记_顾森_.azw3.azw3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-4.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

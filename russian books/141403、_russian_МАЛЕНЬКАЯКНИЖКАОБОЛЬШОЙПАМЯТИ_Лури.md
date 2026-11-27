@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=141403%E3%80%81_russian_%D0%9C%D0%90%D0%9B%D0%95%D0%9D%D0%AC%D0%9A%D0%90%D0%AF+%D0%9A%D0%9D%D0%98%D0%96%D0%9A%D0%90+%D0%9E+%D0%91%D0%9E%D0%9B%D0%AC%D0%A8%D0%9E%D0%99+%D0%9F%D0%90%D0%9C%D0%AF%D0%A2%D0%98_%D0%9B%D1%83%D1%80%D0%B8%D1%8F+%D0%90.+%D0%A0.__.fb2)
+# МАЛЕНЬКАЯ КНИЖКА О БОЛЬШОЙ ПАМЯТИ
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：157 KB
 
-## 名称(book name)
-141403、_russian_МАЛЕНЬКАЯ КНИЖКА О БОЛЬШОЙ ПАМЯТИ_Лурия А. Р.__.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-157 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E8%BF%BD%E5%AF%BB%E5%8E%86%E5%8F%B2%E7%9A%84%E5%8D%B0%E8%AE%B0_yang+tianshi__3604362_217cce2ce17fde62ab8dc07c942e02ee.epub)
+# 追寻历史的印记 yang tianshi 3604362 217cce2ce17fde62ab8dc07c942e02ee
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：3 MB
 
-## 名称(book name)
-追寻历史的印记_yang tianshi__3604362_217cce2ce17fde62ab8dc07c942e02ee.epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

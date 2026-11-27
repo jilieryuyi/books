@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=52876%E3%80%81_spanish_La+Historia+Del+Se_or+Sommer_S%C3%BCskind+Patrick__.fb2)
+# spanish LaHistoriaDelSe orSommer SüskindPat
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：4.1 KB
 
-## 名称(book name)
-52876、_spanish_La Historia Del Se_or Sommer_Süskind Patrick__.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-
-
-## 大小(filesize)
-4.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

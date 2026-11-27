@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%AD%99%E9%9C%B2+%E6%88%91%E7%9A%84%E6%AD%8C+%E7%B4%AB%E9%93%B6%E5%90%88%E9%87%91AQCD+WAV+CUE.rar)
+# 孙露 我的歌 紫银合金AQCD WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：256.3 MB
 
-## 名称(book name)
-孙露 我的歌 紫银合金AQCD WAV CUE.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-256.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

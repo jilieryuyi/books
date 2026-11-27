@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=003+%E6%B5%B7%E9%98%94%E5%A4%A9%E7%A9%BA+-+beyond.mkv)
+# 003 海阔天空 - beyond.mkv.mkv
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：未知
+- 大小：26 MB
 
-## 名称(book name)
-003 海阔天空 - beyond.mkv.mkv
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-26 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

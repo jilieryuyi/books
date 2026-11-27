@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%A2%A7%E5%A8%9C+-+%E6%B8%A9%E6%9F%94%E5%90%BB%E8%AF%AD%28HQCD%29%5BWAV%2BCUE%5D.rar)
+# 碧娜 - 温柔吻语
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：390.8 MB
 
-## 名称(book name)
-碧娜 - 温柔吻语(HQCD)[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-390.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

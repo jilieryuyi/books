@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=12259%E3%80%81_english_Lord+Laughraine%27s+Summer+Promise_Elizabeth+Beacon_Harlequin.mobi)
+# english Lord Laughraine's Summer Promise Elizabeth Beacon Harlequin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：480 KB
+- MD5：0f49b0b70384a42661b13a3c5742e5a1
 
-## 名称(book name)
-12259、_english_Lord Laughraine's Summer Promise_Elizabeth Beacon_Harlequin.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-0f49b0b70384a42661b13a3c5742e5a1
-
-## 大小(filesize)
-480 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

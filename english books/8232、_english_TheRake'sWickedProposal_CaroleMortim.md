@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8232%E3%80%81_english_The+Rake%27s+Wicked+Proposal_Carole+Mortimer_.mobi)
+# english The Rake's Wicked Proposal Carole Mortimer
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：330.6 KB
+- MD5：0f63a3ea20ac5a20fc50cc2584539894
 
-## 名称(book name)
-8232、_english_The Rake's Wicked Proposal_Carole Mortimer_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-0f63a3ea20ac5a20fc50cc2584539894
-
-## 大小(filesize)
-330.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

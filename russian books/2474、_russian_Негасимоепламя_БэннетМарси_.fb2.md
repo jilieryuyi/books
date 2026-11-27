@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2474%E3%80%81_russian_%D0%9D%D0%B5%D0%B3%D0%B0%D1%81%D0%B8%D0%BC%D0%BE%D0%B5+%D0%BF%D0%BB%D0%B0%D0%BC%D1%8F_%D0%91%D1%8D%D0%BD%D0%BD%D0%B5%D1%82+%D0%9C%D0%B0%D1%80%D1%81%D0%B8_.fb2)
+# Негасимое пламя
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：674.3 KB
+- MD5：c40f505a0718035b9449d71360e9b265
 
-## 名称(book name)
-2474、_russian_Негасимое пламя_Бэннет Марси_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-c40f505a0718035b9449d71360e9b265
-
-## 大小(filesize)
-674.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

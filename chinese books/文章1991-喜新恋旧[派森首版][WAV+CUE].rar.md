@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E6%96%87%E7%AB%A01991-%E5%96%9C%E6%96%B0%E6%81%8B%E6%97%A7%5B%E6%B4%BE%E6%A3%AE%E9%A6%96%E7%89%88%5D%5BWAV%2BCUE%5D.rar)
+# 文章1991-喜新恋旧
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：291.7 MB
 
-## 名称(book name)
-文章1991-喜新恋旧[派森首版][WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-291.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

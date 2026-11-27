@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=beyond-%E8%82%AF%E5%B0%BC%E4%BA%9A_%E7%9C%9F%E7%9A%84%E7%88%B1%E4%BD%A0.dat)
+# beyond-肯尼亚 真的爱你.dat.dat
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：27.9 MB
 
-## 名称(book name)
-beyond-肯尼亚_真的爱你.dat.dat
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-27.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

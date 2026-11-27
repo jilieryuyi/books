@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%9B%B7%E5%A9%B7%E3%80%8A%E5%A9%B7%E5%A9%B7%E7%8E%89%E7%AB%8B%E3%80%8BCD3.rar)
+# 婷婷玉立
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：471.3 MB
 
-## 名称(book name)
-雷婷《婷婷玉立》CD3.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-471.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

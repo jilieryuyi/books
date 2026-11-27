@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=3%E3%80%81_portuguese_Lindon%C3%A9ia+%232_+Estrat%C3%A9gias+da+Arte+numa+Era+de+Cat%C3%A1strofes_Fab%C3%ADola+Tasca+Maria+Ang%C3%A9lica+Melendi+Felix+Gonzalez+Torres+Jorge+Menna+Barreto+Tales+Bedeschi+Cl%C3%A1udia+Zanatta+Grupo+Poro+Frederi.pdf)
+# portuguese Lindonéia #2 Estratégias da Arte numa Era de Catástrofes Fabíola Tasca Maria Angélica Melendi Felix Gonzalez Torres Jorge Menna Barreto Tales Bedeschi Cláudia Zanatta Grupo Poro Frederi
 
-## 下载密码(download password)
-8078
+- 语言：portuguese
+- 格式：PDF
+- 大小：9 MB
+- MD5：149a507788360ce511d683a1bb71c4ce
 
-## 名称(book name)
-3、_portuguese_Lindonéia #2_ Estratégias da Arte numa Era de Catástrofes_Fabíola Tasca Maria Angélica Melendi Felix Gonzalez Torres Jorge Menna Barreto Tales Bedeschi Cláudia Zanatta Grupo Poro Frederi.pdf.pdf
-
-## 语言(language)
-portuguese
-
-## MD5
-149a507788360ce511d683a1bb71c4ce
-
-## 大小(filesize)
-9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

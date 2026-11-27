@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=1852%E3%80%81_english_Daddy%27s+Girl_Scottoline+Lisa_.fb2)
+# english Daddy's Girl Scottoline Lisa
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：261.2 KB
+- MD5：2384b6eb1a26b3a1c6437c0fa64fab95
 
-## 名称(book name)
-1852、_english_Daddy's Girl_Scottoline Lisa_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-2384b6eb1a26b3a1c6437c0fa64fab95
-
-## 大小(filesize)
-261.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

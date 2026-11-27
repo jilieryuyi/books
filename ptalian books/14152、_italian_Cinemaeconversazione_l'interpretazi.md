@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=14152%E3%80%81_italian_Cinema+e+conversazione_+l%27interpretazione+del+film+narrativo_Stefano+Donati_CreateSpace.pdf)
+# italian Cinema e conversazione l'interpretazione del film narrativo Stefano Donati CreateSpace
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：PDF
+- 大小：1.1 MB
+- MD5：fd9e2ec0cd974778516dc528b3d222cd
 
-## 名称(book name)
-14152、_italian_Cinema e conversazione_ l'interpretazione del film narrativo_Stefano Donati_CreateSpace.pdf.pdf
-
-## 语言(language)
-ptalian
-
-## MD5
-fd9e2ec0cd974778516dc528b3d222cd
-
-## 大小(filesize)
-1.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

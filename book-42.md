@@ -1,4 +1,3 @@
-[下载地址](https://voluble-croquembouche-d321dc.netlify.app)
 ````
 1、17143、__La idea de América Latina. La herida colonial y la opción decolonial_Walter Mignolo_.pdf__pilimi-zlib-5580000-5609999
 2、17135、_english_Miracle on Ladies' Mile_Joanna Shupe_.mobi__pilimi-zlib-5580000-5609999

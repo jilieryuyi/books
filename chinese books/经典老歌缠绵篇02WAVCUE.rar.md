@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%BB%8F%E5%85%B8%E8%80%81%E6%AD%8C+%E7%BC%A0%E7%BB%B5%E7%AF%87+02+WAV+CUE.rar)
+# 经典老歌 缠绵篇 02 WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：549.6 MB
 
-## 名称(book name)
-经典老歌 缠绵篇 02 WAV CUE.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-549.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

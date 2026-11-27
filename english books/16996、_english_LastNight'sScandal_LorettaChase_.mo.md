@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16996%E3%80%81_english_Last+Night%27s+Scandal_Loretta+Chase_.mobi)
+# english Last Night's Scandal Loretta Chase
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：441.9 KB
+- MD5：06ad3c24e232e8342020df6ff74cc7e1
 
-## 名称(book name)
-16996、_english_Last Night's Scandal_Loretta Chase_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-06ad3c24e232e8342020df6ff74cc7e1
-
-## 大小(filesize)
-441.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

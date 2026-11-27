@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=36321%E3%80%81_german_Satan+und+Ischariot+I_%D0%9C%D0%B0%D0%B9+%D0%9A%D0%B0%D1%80%D0%BB_.fb2)
+# german Satan und Ischariot I Май Карл
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：347.1 KB
 
-## 名称(book name)
-36321、_german_Satan und Ischariot I_Май Карл_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-347.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

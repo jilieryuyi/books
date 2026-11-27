@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=895%E3%80%81_english_Joanne+Fluke%27s+Lake+Eden+Cookbook_Joanne+Fluke_Kensington+Books.mobi)
+# english Joanne Fluke's Lake Eden Cookbook Joanne Fluke Kensington Books
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：672 KB
+- MD5：accd5d8106d7fa16874e58f62fd00726
 
-## 名称(book name)
-895、_english_Joanne Fluke's Lake Eden Cookbook_Joanne Fluke_Kensington Books.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-accd5d8106d7fa16874e58f62fd00726
-
-## 大小(filesize)
-672 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

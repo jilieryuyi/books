@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2071%E3%80%81_english_An+Irresistible+Alliance_Stephanie+Laurens_Savdek+Management+Pty+Ltd.mobi)
+# english An Irresistible Alliance Stephanie Laurens Savdek Management Pty Ltd
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：591.6 KB
+- MD5：c0d18eeac4907361b02cbe1240e03bb1
 
-## 名称(book name)
-2071、_english_An Irresistible Alliance_Stephanie Laurens_Savdek Management Pty Ltd.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-c0d18eeac4907361b02cbe1240e03bb1
-
-## 大小(filesize)
-591.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

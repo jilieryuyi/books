@@ -1,4 +1,3 @@
-[下载地址](https://voluble-croquembouche-d321dc.netlify.app)
 ````
 1、51304、_bulgarian_Зной в полунощ_Силвърбърг Робърт_.fb2__pilimi-zlib-0-119999
 2、51305、_bulgarian_24 изгледа от планината Фуджи на Хокусай_Зелазни Роджър_.fb2__pilimi-zlib-0-119999

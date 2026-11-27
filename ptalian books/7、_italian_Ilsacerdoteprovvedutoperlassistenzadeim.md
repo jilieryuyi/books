@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7%E3%80%81_italian_Il+sacerdote+provveduto+per+lassistenza+dei+moribondi+per+lamministrazione+di+alcuni+sacramenti+e+per+loccorrenze+di+varie+benedizioni+ed+esorcismi+dalla+Chiesa+approvati.+In+questa+nuova+e.pdf)
+# italian Il sacerdote provveduto per lassistenza dei moribondi per lamministrazione di alcuni sacramenti e per loccorrenze di varie benedizioni ed esorcismi dalla Chiesa approvati. In questa nuova e
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：PDF
+- 大小：8.1 MB
+- MD5：ba071bda498b10f4e6d27d4b6f97300b
 
-## 名称(book name)
-7、_italian_Il sacerdote provveduto per lassistenza dei moribondi per lamministrazione di alcuni sacramenti e per loccorrenze di varie benedizioni ed esorcismi dalla Chiesa approvati. In questa nuova e.pdf.pdf
-
-## 语言(language)
-ptalian
-
-## MD5
-ba071bda498b10f4e6d27d4b6f97300b
-
-## 大小(filesize)
-8.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

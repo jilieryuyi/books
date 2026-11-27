@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=1211%E3%80%81_english_Karen%27s+Kittycat+Club_Ann+M.+Martin+%5BMartin%2C+Ann+M.%5D_Scholastic+Paperbacks.epub)
+# english Karen's Kittycat Club Ann M. Martin Scholastic Paperbacks
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：1.7 MB
+- MD5：40ca0821dab188d490760eccbffef21b
 
-## 名称(book name)
-1211、_english_Karen's Kittycat Club_Ann M. Martin [Martin, Ann M.]_Scholastic Paperbacks.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-40ca0821dab188d490760eccbffef21b
-
-## 大小(filesize)
-1.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-%5B%E9%86%89%E7%90%B4%E4%BA%BA%5D%E8%BD%BB%E9%9F%B3%E4%B9%90+%E9%92%A2%E7%90%B4%E6%BC%94%E5%A5%8F+2CD2.zip)
+# DTS-轻音乐 钢琴演奏 2CD2
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：310.7 MB
 
-## 名称(book name)
-DTS-[醉琴人]轻音乐 钢琴演奏 2CD2.zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-310.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

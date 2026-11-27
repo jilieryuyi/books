@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%A7%9C%E6%98%95%E3%80%8A%E6%B8%A9%E6%9A%96%E7%9A%84%E6%88%BF%E9%97%B4+EP%E3%80%8B%5BWAV%2BCUE%5D.zip)
+# 温暖的房间 EP
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：147.9 MB
 
-## 名称(book name)
-姜昕《温暖的房间 EP》[WAV+CUE].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-147.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

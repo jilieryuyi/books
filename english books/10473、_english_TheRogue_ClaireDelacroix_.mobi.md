@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=10473%E3%80%81_english_The+Rogue_Claire+Delacroix_.mobi)
+# english The Rogue Claire Delacroix
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：499.5 KB
+- MD5：3dea3b6d82b22e517217c28233f9c90e
 
-## 名称(book name)
-10473、_english_The Rogue_Claire Delacroix_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-3dea3b6d82b22e517217c28233f9c90e
-
-## 大小(filesize)
-499.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

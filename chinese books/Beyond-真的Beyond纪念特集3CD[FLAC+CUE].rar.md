@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=Beyond-%E7%9C%9F%E7%9A%84Beyond%E7%BA%AA%E5%BF%B5%E7%89%B9%E9%9B%863CD%5BFLAC%2BCUE%5D.rar)
+# Beyond-真的Beyond纪念特集3CD
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：RAR
+- 大小：1 GB
 
-## 名称(book name)
-Beyond-真的Beyond纪念特集3CD[FLAC+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1 GB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

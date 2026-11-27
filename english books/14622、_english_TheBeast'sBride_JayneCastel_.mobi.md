@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=14622%E3%80%81_english_The+Beast%27s+Bride_Jayne+Castel_.mobi)
+# english The Beast's Bride Jayne Castel
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：579.4 KB
+- MD5：a7124e193d4a35e83440e0918aac9eaa
 
-## 名称(book name)
-14622、_english_The Beast's Bride_Jayne Castel_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-a7124e193d4a35e83440e0918aac9eaa
-
-## 大小(filesize)
-579.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

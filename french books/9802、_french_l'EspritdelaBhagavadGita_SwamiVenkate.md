@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9802%E3%80%81_french_l%27Esprit+de+la+Bhagavad+Gita_Swami+Venkatesananda_Divine+LifeSociety.pdf)
+# french l'Esprit de la Bhagavad Gita Swami Venkatesananda Divine LifeSociety
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：PDF
+- 大小：94.8 MB
+- MD5：f252a19060a58aa35d1a0395d2f17be1
 
-## 名称(book name)
-9802、_french_l'Esprit de la Bhagavad Gita_Swami Venkatesananda_Divine LifeSociety.pdf.pdf
-
-## 语言(language)
-french
-
-## MD5
-f252a19060a58aa35d1a0395d2f17be1
-
-## 大小(filesize)
-94.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

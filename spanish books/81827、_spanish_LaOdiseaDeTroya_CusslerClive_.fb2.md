@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=81827%E3%80%81_spanish_La+Odisea+De+Troya_Cussler+Clive_.fb2)
+# spanish LaOdiseaDeTroya CusslerClive
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：345.6 KB
 
-## 名称(book name)
-81827、_spanish_La Odisea De Troya_Cussler Clive_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-
-
-## 大小(filesize)
-345.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

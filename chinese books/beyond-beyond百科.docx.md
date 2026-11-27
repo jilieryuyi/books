@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=beyond-beyond%E7%99%BE%E7%A7%91.docx)
+# beyond-beyond百科
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：DOCX
+- 大小：157.6 KB
 
-## 名称(book name)
-beyond-beyond百科.docx.docx
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-157.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

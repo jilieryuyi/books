@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=HTML+DOM+%E5%8F%82%E8%80%83%E6%89%8B%E5%86%8C.CHM)
+# HTML DOM 参考手册
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：CHM
+- 大小：776.3 KB
 
-## 名称(book name)
-HTML DOM 参考手册.CHM.chm
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-776.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

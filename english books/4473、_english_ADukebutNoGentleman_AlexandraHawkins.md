@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4473%E3%80%81_english_A+Duke+but+No+Gentleman_Alexandra+Hawkins_St.+Martin%27s+Press.mobi)
+# english A Duke but No Gentleman Alexandra Hawkins St. Martin's Press
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：627.7 KB
+- MD5：85816d35da671825b983270bf6277843
 
-## 名称(book name)
-4473、_english_A Duke but No Gentleman_Alexandra Hawkins_St. Martin's Press.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-85816d35da671825b983270bf6277843
-
-## 大小(filesize)
-627.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

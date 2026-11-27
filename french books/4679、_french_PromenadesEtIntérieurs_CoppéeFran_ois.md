@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4679%E3%80%81_french_Promenades+Et+Int%C3%A9rieurs_Copp%C3%A9e+Fran_ois_.fb2)
+# french Promenades Et Intérieurs Coppée Fran ois
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：1.2 MB
+- MD5：ab7decf594c61d6a3e3d707ceeebf31f
 
-## 名称(book name)
-4679、_french_Promenades Et Intérieurs_Coppée Fran_ois_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-ab7decf594c61d6a3e3d707ceeebf31f
-
-## 大小(filesize)
-1.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

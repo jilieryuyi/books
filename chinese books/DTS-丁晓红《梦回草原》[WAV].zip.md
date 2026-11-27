@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-%E4%B8%81%E6%99%93%E7%BA%A2%E3%80%8A%E6%A2%A6%E5%9B%9E%E8%8D%89%E5%8E%9F%E3%80%8B%5BWAV%5D.zip)
+# 梦回草原
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：539 MB
 
-## 名称(book name)
-DTS-丁晓红《梦回草原》[WAV].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-539 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

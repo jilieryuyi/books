@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2048%E3%80%81_english_Ciaran%27s+Bond_Stella+Knight_.mobi)
+# english Ciaran's Bond Stella Knight
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：433.8 KB
+- MD5：94a71ac493bf5c5a882126d6b3fbdca9
 
-## 名称(book name)
-2048、_english_Ciaran's Bond_Stella Knight_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-94a71ac493bf5c5a882126d6b3fbdca9
-
-## 大小(filesize)
-433.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

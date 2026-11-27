@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=10876%E3%80%81_english_Highlander%27s+Hope_Collette+Cameron_Soul+Mate+Publishing.mobi)
+# english Highlander's Hope Collette Cameron Soul Mate Publishing
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：420.5 KB
+- MD5：f843f5631fe0db4c740f1f6d5f55ce3b
 
-## 名称(book name)
-10876、_english_Highlander's Hope_Collette Cameron_Soul Mate Publishing.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-f843f5631fe0db4c740f1f6d5f55ce3b
-
-## 大小(filesize)
-420.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

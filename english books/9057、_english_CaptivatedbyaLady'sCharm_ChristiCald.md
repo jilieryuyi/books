@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9057%E3%80%81_english_Captivated+by+a+Lady%27s+Charm_Christi+Caldwell_Christi+Caldwell.mobi)
+# english Captivated by a Lady's Charm Christi Caldwell Christi Caldwell
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：483.7 KB
+- MD5：9369eb934ae1169ad86d790290456d0e
 
-## 名称(book name)
-9057、_english_Captivated by a Lady's Charm_Christi Caldwell_Christi Caldwell.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-9369eb934ae1169ad86d790290456d0e
-
-## 大小(filesize)
-483.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14%E3%80%81_spanish_Arr%C3%A1ncame+La+Vida_Mastretta+_ngeles_.fb2)
+# spanish ArráncameLaVida Mastretta ngeles
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：1.5 MB
 
-## 名称(book name)
-14、_spanish_Arráncame La Vida_Mastretta _ngeles_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-6f33cdd6eb265142b262a96c19724a5e
-
-## 大小(filesize)
-1.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

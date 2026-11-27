@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%99%BD%E6%99%93%E3%80%8A%E5%BF%83%E5%8A%A8+DSD%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# 心动 DSD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：401.1 MB
 
-## 名称(book name)
-白晓《心动 DSD》[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-401.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

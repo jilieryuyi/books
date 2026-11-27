@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16273%E3%80%81_turkish_Musa%27n_n+_ocuklar_+Tayyip+ve+Emine_Erg%C3%BCn+Poyraz+%5BPoyraz%2C+Erg%C3%BCn%5D_Togan.pdf)
+# turkish Musa'n n ocuklar Tayyip ve Emine Ergün Poyraz Togan
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：1.3 MB
+- MD5：59f8b7485e4c3fbfad971053e3dd2403
 
-## 名称(book name)
-16273、_turkish_Musa'n_n _ocuklar_ Tayyip ve Emine_Ergün Poyraz [Poyraz, Ergün]_Togan.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-59f8b7485e4c3fbfad971053e3dd2403
-
-## 大小(filesize)
-1.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

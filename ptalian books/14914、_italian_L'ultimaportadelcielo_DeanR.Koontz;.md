@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14914%E3%80%81_italian_L%27ultima+porta+del+cielo_Dean+R.+Koontz%3B+A.+Caminiti+%5BCaminiti%2C+Dean+R.+Koontz%3B+A.%5D_Sperling+%26+Kupfer.epub)
+# italian L'ultima porta del cielo Dean R. Koontz; A. Caminiti Sperling & Kupfer
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：EPUB
+- 大小：859.9 KB
+- MD5：29ce6f204a4c30ab51a80ab2518665d3
 
-## 名称(book name)
-14914、_italian_L'ultima porta del cielo_Dean R. Koontz; A. Caminiti [Caminiti, Dean R. Koontz; A.]_Sperling & Kupfer.epub.epub
-
-## 语言(language)
-ptalian
-
-## MD5
-29ce6f204a4c30ab51a80ab2518665d3
-
-## 大小(filesize)
-859.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

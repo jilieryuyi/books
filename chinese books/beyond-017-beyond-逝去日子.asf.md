@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=beyond-017-beyond+-+%E9%80%9D%E5%8E%BB%E6%97%A5%E5%AD%90.asf)
+# beyond-017-beyond - 逝去日子.asf.asf
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：10.1 MB
 
-## 名称(book name)
-beyond-017-beyond - 逝去日子.asf.asf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-10.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E7%BD%97%E5%BF%97%E7%A5%A5%E3%80%8AAll+For+You%E8%B6%85%E7%B2%BE%E9%80%89%E3%80%8BCD3.rar)
+# All For You超精选
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：326.7 MB
 
-## 名称(book name)
-罗志祥《All For You超精选》CD3.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-326.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=628%E3%80%81_french_Ta+deuxi%C3%A8me+vie+commence+quand+tu+comprends+que+tu+n%27en+as+qu%27une+%282015%29_Rapha_lle+Giordano__dito.epub)
+# french Ta deuxième vie commence quand tu comprends que tu n'en as qu'une Rapha lle Giordano dito
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：1.9 MB
+- MD5：a3a66f2016cb0bbdd9d0f3ac1d146fbd
 
-## 名称(book name)
-628、_french_Ta deuxième vie commence quand tu comprends que tu n'en as qu'une (2015)_Rapha_lle Giordano__dito.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-a3a66f2016cb0bbdd9d0f3ac1d146fbd
-
-## 大小(filesize)
-1.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

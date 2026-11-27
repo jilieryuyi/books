@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9159%E3%80%81_english_The+Island_Max+Brooks+%5BBrooks%2C+Max%5D_Random+House+Publishing+Group.pdf)
+# english The Island Max Brooks Random House Publishing Group
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：5.8 MB
+- MD5：de4577df0ce78c90082ab5b9a2cedfeb
 
-## 名称(book name)
-9159、_english_The Island_Max Brooks [Brooks, Max]_Random House Publishing Group.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-de4577df0ce78c90082ab5b9a2cedfeb
-
-## 大小(filesize)
-5.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

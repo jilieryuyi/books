@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15608%E3%80%81_french_L%27ombre+du+D%C3%A9partement+%28Le+D%C3%A9partement+t.+4%29+%28French+Edition%29_Laurie+Staret+%5BStaret%2C+Laurie%5D_.epub)
+# french L'ombre du Département Laurie Staret
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：464.9 KB
+- MD5：ba899e745bd1f9d635f8d093c79bb11b
 
-## 名称(book name)
-15608、_french_L'ombre du Département (Le Département t. 4) (French Edition)_Laurie Staret [Staret, Laurie]_.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-ba899e745bd1f9d635f8d093c79bb11b
-
-## 大小(filesize)
-464.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

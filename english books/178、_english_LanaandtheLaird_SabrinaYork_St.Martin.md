@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=178%E3%80%81_english_Lana+and+the+Laird_Sabrina+York_St.+Martin%27s+Press.mobi)
+# english Lana and the Laird Sabrina York St. Martin's Press
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：720.6 KB
+- MD5：9a4a9fccc0e70757f1edda47b59532e6
 
-## 名称(book name)
-178、_english_Lana and the Laird_Sabrina York_St. Martin's Press.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-9a4a9fccc0e70757f1edda47b59532e6
-
-## 大小(filesize)
-720.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

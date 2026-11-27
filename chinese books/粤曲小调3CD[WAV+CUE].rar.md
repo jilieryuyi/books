@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%B2%A4%E6%9B%B2%E5%B0%8F%E8%B0%83+3CD%5BWAV%2BCUE%5D.rar)
+# 粤曲小调 3CD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：1.5 GB
 
-## 名称(book name)
-粤曲小调 3CD[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1.5 GB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

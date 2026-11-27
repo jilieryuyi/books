@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=UG_NX_8.0_%E6%95%B0%E6%8E%A7%E5%8A%A0%E5%B7%A5%E5%AE%9E%E4%BE%8B%E7%B2%BE%E8%A7%A3.pdf)
+# UG NX 8.0 数控加工实例精解
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：24.6 MB
 
-## 名称(book name)
-UG_NX_8.0_数控加工实例精解.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-24.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

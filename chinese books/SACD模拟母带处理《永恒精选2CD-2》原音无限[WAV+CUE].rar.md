@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=SACD%E6%A8%A1%E6%8B%9F%E6%AF%8D%E5%B8%A6%E5%A4%84%E7%90%86%E3%80%8A%E6%B0%B8%E6%81%92%E7%B2%BE%E9%80%892CD-2%E3%80%8B%E5%8E%9F%E9%9F%B3%E6%97%A0%E9%99%90%5BWAV%2BCUE%5D.rar)
+# 永恒精选2CD-2
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：359.7 MB
 
-## 名称(book name)
-SACD模拟母带处理《永恒精选2CD-2》原音无限[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-359.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

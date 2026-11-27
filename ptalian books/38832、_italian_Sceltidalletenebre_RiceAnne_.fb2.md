@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=38832%E3%80%81_italian_Scelti+dalle+tenebre_Rice+Anne_.fb2)
+# italian Scelti dalle tenebre Rice Anne
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：FB2
+- 大小：431.8 KB
 
-## 名称(book name)
-38832、_italian_Scelti dalle tenebre_Rice Anne_.fb2.fb2
-
-## 语言(language)
-ptalian
-
-## MD5
-
-
-## 大小(filesize)
-431.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

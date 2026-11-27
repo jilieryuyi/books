@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=8114%E3%80%81_polish_Dziedzictwo+Bourne%27a_Van+Lustbader+Erick_.fb2)
+# polish Dziedzictwo Bourne'a Van Lustbader Erick
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：400.5 KB
+- MD5：e0fe13e1e104c99f4abddf5d4d546f21
 
-## 名称(book name)
-8114、_polish_Dziedzictwo Bourne'a_Van Lustbader Erick_.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-e0fe13e1e104c99f4abddf5d4d546f21
-
-## 大小(filesize)
-400.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

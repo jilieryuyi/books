@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=963%E3%80%81_english_My+family+and+other+animals_Durrell+Gerald_.fb2)
+# english My family and other animals Durrell Gerald
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：346.5 KB
+- MD5：0964cd93591a65c694ef83397dd63e2b
 
-## 名称(book name)
-963、_english_My family and other animals_Durrell Gerald_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-0964cd93591a65c694ef83397dd63e2b
-
-## 大小(filesize)
-346.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

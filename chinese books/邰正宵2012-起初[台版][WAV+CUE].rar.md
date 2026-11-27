@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%82%B0%E6%AD%A3%E5%AE%B52012-%E8%B5%B7%E5%88%9D%5B%E5%8F%B0%E7%89%88%5D%5BWAV%2BCUE%5D.rar)
+# 邰正宵2012-起初
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：443.6 MB
 
-## 名称(book name)
-邰正宵2012-起初[台版][WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-443.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

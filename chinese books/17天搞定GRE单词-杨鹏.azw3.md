@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=17%E5%A4%A9%E6%90%9E%E5%AE%9AGRE%E5%8D%95%E8%AF%8D+-+%E6%9D%A8%E9%B9%8F.azw3)
+# 17天搞定GRE单词 - 杨鹏
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：AZW3
+- 大小：1.5 MB
 
-## 名称(book name)
-17天搞定GRE单词 - 杨鹏.azw3.azw3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

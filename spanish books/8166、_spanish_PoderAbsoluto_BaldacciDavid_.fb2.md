@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8166%E3%80%81_spanish_Poder+Absoluto_Baldacci+David_.fb2)
+# spanish PoderAbsoluto BaldacciDavid
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：1.6 MB
 
-## 名称(book name)
-8166、_spanish_Poder Absoluto_Baldacci David_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-22506b62cd760dad2a937dda3b7f9e4c
-
-## 大小(filesize)
-1.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%82%B9%E5%AD%90%E5%80%8D+-+%E3%80%8A%E5%A4%96%E5%9F%9F+DSD%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# 外域 DSD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：425 MB
 
-## 名称(book name)
-邹子倍 - 《外域 DSD》[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-425 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

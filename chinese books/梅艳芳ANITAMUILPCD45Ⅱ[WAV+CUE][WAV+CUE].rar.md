@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%A2%85%E8%89%B3%E8%8A%B3+ANITA+MUI++LPCD45%E2%85%A1+%5BWAV%2BCUE%5D%5BWAV%2BCUE%5D.rar)
+# 梅艳芳 ANITA MUI LPCD45Ⅱ
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：518.4 MB
 
-## 名称(book name)
-梅艳芳 ANITA MUI  LPCD45Ⅱ [WAV+CUE][WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-518.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%BB%84%E6%A2%85%E6%88%8F-%E8%A7%82%E7%81%AF_%E5%9B%BD%E8%AF%AD_%E6%88%8F%E6%9B%B2_NAA11268_MVMKV.Com_MV%E4%B8%8B%E8%BD%BD%E7%B2%BE%E7%81%B5.mkv)
+# 黄梅戏-观灯 国语 戏曲 NAA11268 MVMKV.Com MV下载精灵.mkv.mkv
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：未知
+- 大小：73.7 MB
 
-## 名称(book name)
-黄梅戏-观灯_国语_戏曲_NAA11268_MVMKV.Com_MV下载精灵.mkv.mkv
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-73.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

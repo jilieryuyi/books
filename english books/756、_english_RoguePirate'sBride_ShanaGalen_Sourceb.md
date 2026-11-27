@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=756%E3%80%81_english_Rogue+Pirate%27s+Bride_Shana+Galen_Sourcebooks%2C+Inc..mobi)
+# english Rogue Pirate's Bride Shana Galen Sourcebooks Inc
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：623.4 KB
+- MD5：1332ca9f50a9982ae97d4ad37b3460ed
 
-## 名称(book name)
-756、_english_Rogue Pirate's Bride_Shana Galen_Sourcebooks, Inc..mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-1332ca9f50a9982ae97d4ad37b3460ed
-
-## 大小(filesize)
-623.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

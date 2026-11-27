@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=9947%E3%80%81_french_Les+probl%C3%A8mes+de+l%27ath%C3%A9isme_Claude+Tresmontant+%5BTresmontant%2C+Claude%5D_Seuil%2C+1972..epub)
+# french Les problèmes de l'athéisme Claude Tresmontant Seuil 1972
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：697 KB
+- MD5：278d2ac8132b9c3d406bb96bd808166a
 
-## 名称(book name)
-9947、_french_Les problèmes de l'athéisme_Claude Tresmontant [Tresmontant, Claude]_Seuil, 1972..epub.epub
-
-## 语言(language)
-french
-
-## MD5
-278d2ac8132b9c3d406bb96bd808166a
-
-## 大小(filesize)
-697 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

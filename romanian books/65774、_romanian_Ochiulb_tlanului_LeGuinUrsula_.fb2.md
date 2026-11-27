@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=65774%E3%80%81_romanian_Ochiul+b_tlanului_Le+Guin+Ursula_.fb2)
+# romanian Ochiul b tlanului Le Guin Ursula
 
-## 下载密码(download password)
-8078
+- 语言：romanian
+- 格式：FB2
+- 大小：119.5 KB
 
-## 名称(book name)
-65774、_romanian_Ochiul b_tlanului_Le Guin Ursula_.fb2.fb2
-
-## 语言(language)
-romanian
-
-## MD5
-
-
-## 大小(filesize)
-119.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

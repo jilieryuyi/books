@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%9F%A9%E5%AE%9D%E4%BB%AA%E3%80%8AGOOD+LUCK+GOOD+LUCK+%E6%81%AD%E7%A6%A7%E5%8F%91%E8%B4%A2%E3%80%8Btp-wav.rar)
+# GOOD LUCK GOOD LUCK 恭禧发财
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：306.8 MB
 
-## 名称(book name)
-韩宝仪《GOOD LUCK GOOD LUCK 恭禧发财》tp-wav.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-306.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

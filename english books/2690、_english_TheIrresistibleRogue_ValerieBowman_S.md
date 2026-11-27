@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2690%E3%80%81_english_The+Irresistible+Rogue_Valerie+Bowman_St.+Martin%27s+Press.mobi)
+# english The Irresistible Rogue Valerie Bowman St. Martin's Press
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：529.7 KB
+- MD5：582cb00638f99ddc531d7a31237affc6
 
-## 名称(book name)
-2690、_english_The Irresistible Rogue_Valerie Bowman_St. Martin's Press.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-582cb00638f99ddc531d7a31237affc6
-
-## 大小(filesize)
-529.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

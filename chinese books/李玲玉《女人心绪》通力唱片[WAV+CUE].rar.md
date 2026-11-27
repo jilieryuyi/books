@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%9D%8E%E7%8E%B2%E7%8E%89%E3%80%8A%E5%A5%B3%E4%BA%BA%E5%BF%83%E7%BB%AA%E3%80%8B%E9%80%9A%E5%8A%9B%E5%94%B1%E7%89%87%5BWAV%2BCUE%5D.rar)
+# 女人心绪
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：318.1 MB
 
-## 名称(book name)
-李玲玉《女人心绪》通力唱片[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-318.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

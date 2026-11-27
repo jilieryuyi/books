@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%96%B0%E8%91%A1%E8%90%84%E7%9A%AE%E5%A4%A7%E8%81%94%E5%94%B1tp-ape.rar)
+# 新葡萄皮大联唱tp-ape
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：258.6 MB
 
-## 名称(book name)
-新葡萄皮大联唱tp-ape.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-258.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

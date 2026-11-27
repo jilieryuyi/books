@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10032%E3%80%81_english_Foundations+of+Qt+Development+%28Expert%27s+Voice+in+Open+Source%29_Thelin%2C+Johan_Apress.pdf)
+# english Foundations of Qt Development Thelin Johan Apress
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：6.3 MB
+- MD5：14332ae97d4886ccd7519fd3985ea57b
 
-## 名称(book name)
-10032、_english_Foundations of Qt Development (Expert's Voice in Open Source)_Thelin, Johan_Apress.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-14332ae97d4886ccd7519fd3985ea57b
-
-## 大小(filesize)
-6.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

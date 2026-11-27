@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=104963%E3%80%81_french_Le+Proc%C3%A8s_Kafka+Franz_.fb2)
+# french Le Procès Kafka Franz
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：218.7 KB
 
-## 名称(book name)
-104963、_french_Le Procès_Kafka Franz_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-
-
-## 大小(filesize)
-218.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

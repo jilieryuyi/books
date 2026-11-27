@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=10575%E3%80%81_french_Les+Contemplations_Hugo+Victor_.fb2)
+# french Les Contemplations Hugo Victor
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：593 KB
+- MD5：b6feb7fc2d5fecf4cd33434098dda73c
 
-## 名称(book name)
-10575、_french_Les Contemplations_Hugo Victor_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-b6feb7fc2d5fecf4cd33434098dda73c
-
-## 大小(filesize)
-593 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

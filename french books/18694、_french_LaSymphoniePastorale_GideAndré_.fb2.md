@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=18694%E3%80%81_french_La+Symphonie+Pastorale_Gide+Andr%C3%A9_.fb2)
+# french La Symphonie Pastorale Gide André
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：72.7 KB
 
-## 名称(book name)
-18694、_french_La Symphonie Pastorale_Gide André_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-
-
-## 大小(filesize)
-72.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

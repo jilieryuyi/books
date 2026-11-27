@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=TELARC+Viennafest+%E7%BA%A2%E8%A1%AB%E4%BB%943+WAV+CUE.rar)
+# TELARC Viennafest 红衫仔3 WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：403.2 MB
 
-## 名称(book name)
-TELARC Viennafest 红衫仔3 WAV CUE.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-403.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

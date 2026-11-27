@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=13336%E3%80%81_english_The+Bastard+Laird%27s+Bride_Emma+Prince_.mobi)
+# english The Bastard Laird's Bride Emma Prince
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：695.9 KB
+- MD5：efe60e0f20f871be4ddd9baac3598aee
 
-## 名称(book name)
-13336、_english_The Bastard Laird's Bride_Emma Prince_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-efe60e0f20f871be4ddd9baac3598aee
-
-## 大小(filesize)
-695.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

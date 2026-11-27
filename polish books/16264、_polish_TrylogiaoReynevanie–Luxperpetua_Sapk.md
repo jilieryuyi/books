@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=16264%E3%80%81_polish_Trylogia+o+Reynevanie+%E2%80%93+Lux+perpetua_Sapkowski+Andrzej_.fb2)
+# polish Trylogia o Reynevanie – Lux perpetua Sapkowski Andrzej
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：467.8 KB
 
-## 名称(book name)
-16264、_polish_Trylogia o Reynevanie – Lux perpetua_Sapkowski Andrzej_.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-
-
-## 大小(filesize)
-467.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=IELTS+Information+for+Candidates+-+Introducing+IELTS+to+Test+Takers_British+Council%2C+IDP%2C+Cambridge+Assessment+English__5342546_ddacd01e3e11aa7cd590c5b45c603d25.pdf)
+# IELTS Information for Candidates - Introducing IELTS to Test Takers British Council IDP Cambridge Assessment English 5342546 ddacd01e3e11aa7cd590c5b45c603d25
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：1.4 MB
 
-## 名称(book name)
-IELTS Information for Candidates - Introducing IELTS to Test Takers_British Council, IDP, Cambridge Assessment English__5342546_ddacd01e3e11aa7cd590c5b45c603d25.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-1.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

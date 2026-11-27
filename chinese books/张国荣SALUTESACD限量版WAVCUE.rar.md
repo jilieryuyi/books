@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%BC%A0%E5%9B%BD%E8%8D%A3+SALUTE+SACD+%E9%99%90%E9%87%8F%E7%89%88+WAV+CUE.rar)
+# 张国荣 SALUTE SACD 限量版 WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：271.6 MB
 
-## 名称(book name)
-张国荣 SALUTE SACD 限量版 WAV CUE.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-271.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

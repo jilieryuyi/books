@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1105%E3%80%81_english_The+Loner%27s+Guarded+Heart_Michelle+Douglas_Harlequin.epub)
+# english The Loner's Guarded Heart Michelle Douglas Harlequin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：520.5 KB
+- MD5：e28b74d29ef0d478b3ddf45d8403bf15
 
-## 名称(book name)
-1105、_english_The Loner's Guarded Heart_Michelle Douglas_Harlequin.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-e28b74d29ef0d478b3ddf45d8403bf15
-
-## 大小(filesize)
-520.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

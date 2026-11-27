@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=66627%E3%80%81_italian_Il+mondo+della+foresta_Le+Guin+Ursula_.fb2)
+# italian Il mondo della foresta Le Guin Ursula
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：FB2
+- 大小：110.3 KB
 
-## 名称(book name)
-66627、_italian_Il mondo della foresta_Le Guin Ursula_.fb2.fb2
-
-## 语言(language)
-ptalian
-
-## MD5
-
-
-## 大小(filesize)
-110.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

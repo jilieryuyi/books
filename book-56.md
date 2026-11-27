@@ -1,4 +1,3 @@
-[下载地址](https://voluble-croquembouche-d321dc.netlify.app)
 ````
 1、9167、_russian_Аполлон Безобразов_Поплавский Борис_.fb2__pilimi-zlib-5580000-5609999
 2、9165、_russian_Большая Советская Энциклопедия (ЦД)_БСЭ БСЭ_.fb2__pilimi-zlib-5580000-5609999

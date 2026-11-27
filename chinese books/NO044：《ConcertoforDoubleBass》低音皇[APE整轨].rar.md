@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=NO044%EF%BC%9A%E3%80%8AConcerto+for+Double+Bass%E3%80%8B%E4%BD%8E%E9%9F%B3%E7%9A%87%5BAPE%E6%95%B4%E8%BD%A8%5D.rar)
+# Concerto for Double Bass
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：211.6 MB
 
-## 名称(book name)
-NO044：《Concerto for Double Bass》低音皇[APE整轨].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-211.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=17114%E3%80%81_english_Her+Ladyship%27s+Companion_Joanna+Bourne_Belgrave+House.mobi)
+# english Her Ladyship's Companion Joanna Bourne Belgrave House
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：320.7 KB
+- MD5：acc87ec7575ad51415841152a6f6e2f4
 
-## 名称(book name)
-17114、_english_Her Ladyship's Companion_Joanna Bourne_Belgrave House.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-acc87ec7575ad51415841152a6f6e2f4
-
-## 大小(filesize)
-320.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

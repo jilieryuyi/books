@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E8%94%A1%E7%90%B4+-+%E5%88%9D%E6%81%8B+%E7%B4%AB%E9%93%B6%E5%90%88%E9%87%91SQCD+-+2019+-+WAV%2BCUE.rar)
+# 蔡琴 - 初恋 紫银合金SQCD - 2019 - WAV+CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：387.6 MB
 
-## 名称(book name)
-蔡琴 - 初恋 紫银合金SQCD - 2019 - WAV+CUE.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-387.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

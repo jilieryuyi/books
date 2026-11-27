@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=122303%E3%80%81_russian_%D0%91%D0%BE%D1%80%D0%B8%D1%81+%D0%B8+%D0%93%D0%BB%D0%B5%D0%B1_%D0%A0%D0%B0%D0%B7%D0%B3%D0%BE%D0%BD+%D0%9B%D0%B5%D0%B2__.fb2)
+# Борис и Глеб
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：148 KB
 
-## 名称(book name)
-122303、_russian_Борис и Глеб_Разгон Лев__.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-148 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

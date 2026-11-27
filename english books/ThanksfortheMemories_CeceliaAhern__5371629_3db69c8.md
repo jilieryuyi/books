@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=Thanks+for+the+Memories_Cecelia+Ahern__5371629_3db69c831062548581b822d463e33036.epub)
+# Thanks for the Memories Cecelia Ahern 5371629 3db69c831062548581b822d463e33036
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：576.2 KB
+- MD5：3db69c831062548581b822d463e33036
 
-## 名称(book name)
-Thanks for the Memories_Cecelia Ahern__5371629_3db69c831062548581b822d463e33036.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-3db69c831062548581b822d463e33036
-
-## 大小(filesize)
-576.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

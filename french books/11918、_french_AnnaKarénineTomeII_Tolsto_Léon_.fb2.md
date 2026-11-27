@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11918%E3%80%81_french_Anna+Kar%C3%A9nine+Tome+II_Tolsto_+L%C3%A9on_.fb2)
+# french Anna Karénine Tome II Tolsto Léon
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：441.8 KB
+- MD5：b2814d4fee2fbac19614f84102b180b4
 
-## 名称(book name)
-11918、_french_Anna Karénine Tome II_Tolsto_ Léon_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-b2814d4fee2fbac19614f84102b180b4
-
-## 大小(filesize)
-441.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

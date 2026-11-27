@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8920%E3%80%81_english_Passage+of+Shadows_Chasity+Bowlin_.mobi)
+# english Passage of Shadows Chasity Bowlin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：214 KB
+- MD5：b5a01fcf8da8d1bbcaca06eb3269c238
 
-## 名称(book name)
-8920、_english_Passage of Shadows_Chasity Bowlin_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-b5a01fcf8da8d1bbcaca06eb3269c238
-
-## 大小(filesize)
-214 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

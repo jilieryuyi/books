@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7535%E3%80%81_english_Lady+Patience%27s+Christmas+Kitten_Ava+Stone_.mobi)
+# english Lady Patience's Christmas Kitten Ava Stone
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：280.5 KB
+- MD5：6f07ee30f13514e29122a9e1dd48bdc0
 
-## 名称(book name)
-7535、_english_Lady Patience's Christmas Kitten_Ava Stone_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-6f07ee30f13514e29122a9e1dd48bdc0
-
-## 大小(filesize)
-280.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16496%E3%80%81_spanish_El+Evangelio+De+Gur%C3%BA+Nanak_Guerra+Jos%C3%A9+Ignacio_.fb2)
+# spanish ElEvangelioDeGurúNanak GuerraJoséIg
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：99.6 KB
 
-## 名称(book name)
-16496、_spanish_El Evangelio De Gurú Nanak_Guerra José Ignacio_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-
-
-## 大小(filesize)
-99.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

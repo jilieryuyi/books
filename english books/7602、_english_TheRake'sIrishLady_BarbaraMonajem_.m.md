@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7602%E3%80%81_english_The+Rake%27s+Irish+Lady_Barbara+Monajem_.mobi)
+# english The Rake's Irish Lady Barbara Monajem
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：382.7 KB
+- MD5：6692b875df0fbde92f417e83c050068c
 
-## 名称(book name)
-7602、_english_The Rake's Irish Lady_Barbara Monajem_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-6692b875df0fbde92f417e83c050068c
-
-## 大小(filesize)
-382.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

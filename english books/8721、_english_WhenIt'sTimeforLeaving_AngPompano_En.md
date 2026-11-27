@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8721%E3%80%81_english_When+It%27s+Time+for+Leaving_Ang+Pompano+_Encircle+Publications.epub)
+# english When It's Time for Leaving Ang Pompano Encircle Publications
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：268.5 KB
+- MD5：fa90b697b56d818536748945897c594e
 
-## 名称(book name)
-8721、_english_When It's Time for Leaving_Ang Pompano _Encircle Publications.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-fa90b697b56d818536748945897c594e
-
-## 大小(filesize)
-268.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=4663%E3%80%81_english_Highlander%27s+Sword_Amanda+Forester_.mobi)
+# english Highlander's Sword Amanda Forester
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：425.4 KB
+- MD5：adaa89cbd4f008391c5d6f5583411683
 
-## 名称(book name)
-4663、_english_Highlander's Sword_Amanda Forester_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-adaa89cbd4f008391c5d6f5583411683
-
-## 大小(filesize)
-425.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

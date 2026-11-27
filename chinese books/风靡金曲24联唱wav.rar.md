@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%A3%8E%E9%9D%A1%E9%87%91%E6%9B%B224%E8%81%94%E5%94%B1wav.rar)
+# 风靡金曲24联唱wav
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：286.9 MB
 
-## 名称(book name)
-风靡金曲24联唱wav.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-286.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

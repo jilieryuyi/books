@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14045%E3%80%81_french_Les+7+Pierres+de+l%27espace_Edmond+Hamilton_Le+B%C3%A9lial%27.epub)
+# french Les 7 Pierres de l'espace Edmond Hamilton Le Bélial'
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：1.1 MB
+- MD5：ffa20258c90dc2320d4ad030d32674cc
 
-## 名称(book name)
-14045、_french_Les 7 Pierres de l'espace_Edmond Hamilton_Le Bélial'.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-ffa20258c90dc2320d4ad030d32674cc
-
-## 大小(filesize)
-1.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

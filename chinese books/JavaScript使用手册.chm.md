@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=JavaScript%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C.chm)
+# JavaScript使用手册
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：CHM
+- 大小：119.3 KB
 
-## 名称(book name)
-JavaScript使用手册.chm.chm
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-119.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

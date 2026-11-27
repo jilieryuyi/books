@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2008%E3%80%81_russian_%D0%9D%D0%B5+%D1%81%D1%85%D0%BE%D0%B4%D0%B8+%D1%81+%D1%83%D0%BC%D0%B0%21_%D0%A2%D0%B5%D0%B9%D0%BB%D0%BE%D1%80+%D0%94%D0%B6%D1%83%D0%B4%D0%B8_.fb2)
+# Не сходи с ума!
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：1.9 MB
+- MD5：a9e1faae3c76525cd6878dc7a44ea69d
 
-## 名称(book name)
-2008、_russian_Не сходи с ума!_Тейлор Джуди_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-a9e1faae3c76525cd6878dc7a44ea69d
-
-## 大小(filesize)
-1.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

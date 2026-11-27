@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%86%89%E5%AF%82%E5%AF%9E%E9%87%91%E5%96%87%E5%8F%ADCD1%5BWAV%5D.rar)
+# 醉寂寞金喇叭CD1
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：476.7 MB
 
-## 名称(book name)
-醉寂寞金喇叭CD1[WAV].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-476.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

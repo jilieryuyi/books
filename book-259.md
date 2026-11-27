@@ -1,4 +1,3 @@
-[下载地址](https://voluble-croquembouche-d321dc.netlify.app)
 ````
 1、【中医】中医古籍整理丛书--74黄帝内经素问校注-郭霭春主编.pdf__books
 2、【中医】中医古籍整理丛书--73黄帝内经素问语译-郭霭春主编.pdf__books

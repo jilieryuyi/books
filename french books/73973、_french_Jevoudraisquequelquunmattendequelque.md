@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=73973%E3%80%81_french_Je+voudrais+que+quelquun+mattende+quelque+part_Gavalda+Anna_.fb2)
+# french Je voudrais que quelquun mattende quelque part Gavalda Anna
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：132 KB
 
-## 名称(book name)
-73973、_french_Je voudrais que quelquun mattende quelque part_Gavalda Anna_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-
-
-## 大小(filesize)
-132 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

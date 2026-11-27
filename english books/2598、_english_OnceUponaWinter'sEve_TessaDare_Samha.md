@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2598%E3%80%81_english_Once+Upon+a+Winter%27s+Eve_Tessa+Dare_Samhain+Publishing%2C+Ltd..mobi)
+# english Once Upon a Winter's Eve Tessa Dare Samhain Publishing Ltd
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：207.1 KB
+- MD5：71e32fc23276f8fdf1017a28d5fddbc2
 
-## 名称(book name)
-2598、_english_Once Upon a Winter's Eve_Tessa Dare_Samhain Publishing, Ltd..mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-71e32fc23276f8fdf1017a28d5fddbc2
-
-## 大小(filesize)
-207.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

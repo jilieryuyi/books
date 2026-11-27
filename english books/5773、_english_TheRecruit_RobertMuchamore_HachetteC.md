@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=5773%E3%80%81_english_The+Recruit_Robert+Muchamore_Hachette+Children%27s+Books.epub)
+# english The Recruit Robert Muchamore Hachette Children's Books
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：2.1 MB
+- MD5：78ced38cd4514facbe6f13ce94d5d8cf
 
-## 名称(book name)
-5773、_english_The Recruit_Robert Muchamore_Hachette Children's Books.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-78ced38cd4514facbe6f13ce94d5d8cf
-
-## 大小(filesize)
-2.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

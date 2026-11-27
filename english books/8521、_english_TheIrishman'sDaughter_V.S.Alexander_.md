@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8521%E3%80%81_english_The+Irishman%27s+Daughter_V.S.+Alexander+_Kensington.epub)
+# english The Irishman's Daughter V.S. Alexander Kensington
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：393.5 KB
+- MD5：01e672fbd4f87c98e2d941bbf00c9f9e
 
-## 名称(book name)
-8521、_english_The Irishman's Daughter_V.S. Alexander _Kensington.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-01e672fbd4f87c98e2d941bbf00c9f9e
-
-## 大小(filesize)
-393.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

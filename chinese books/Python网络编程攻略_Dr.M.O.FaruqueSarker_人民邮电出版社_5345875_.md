@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=Python%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B%E6%94%BB%E7%95%A5_Dr.+M.+O.+Faruque+Sarker+_%E4%BA%BA%E6%B0%91%E9%82%AE%E7%94%B5%E5%87%BA%E7%89%88%E7%A4%BE_5345875_179dbc233e68c4d48027e2671c40f883.pdf)
+# Python网络编程攻略 Dr. M. O. Faruque Sarker 人民邮电出版社 5345875 179dbc233e68c4d48027e2671c40f883
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：17.8 MB
 
-## 名称(book name)
-Python网络编程攻略_Dr. M. O. Faruque Sarker _人民邮电出版社_5345875_179dbc233e68c4d48027e2671c40f883.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-17.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2261%E3%80%81_english_The+Raven%27s+Moon_Susan+King_.mobi)
+# english The Raven's Moon Susan King
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：635.5 KB
+- MD5：b6a000ae61e450faae29bc3bcdad8525
 
-## 名称(book name)
-2261、_english_The Raven's Moon_Susan King_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-b6a000ae61e450faae29bc3bcdad8525
-
-## 大小(filesize)
-635.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

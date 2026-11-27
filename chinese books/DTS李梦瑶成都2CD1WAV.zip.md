@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS+%E6%9D%8E%E6%A2%A6%E7%91%B6+%E6%88%90%E9%83%BD+2CD1+WAV+.zip)
+# DTS 李梦瑶 成都 2CD1 WAV
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：603.6 MB
 
-## 名称(book name)
-DTS 李梦瑶 成都 2CD1 WAV .zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-603.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

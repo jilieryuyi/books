@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=9298%E3%80%81_italian_L%27arte+di+imparare_Benedict+Carey_Edizioni+Mondadori.epub)
+# italian L'arte di imparare Benedict Carey Edizioni Mondadori
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：EPUB
+- 大小：2.9 MB
+- MD5：ccb6b94afcd53e63c4852b94b890867f
 
-## 名称(book name)
-9298、_italian_L'arte di imparare_Benedict Carey_Edizioni Mondadori.epub.epub
-
-## 语言(language)
-ptalian
-
-## MD5
-ccb6b94afcd53e63c4852b94b890867f
-
-## 大小(filesize)
-2.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

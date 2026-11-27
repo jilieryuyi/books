@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12743%E3%80%81_french_Menace+en+haute+mer_Michael+DiMercurio_L%27Archipel.epub)
+# french Menace en haute mer Michael DiMercurio L'Archipel
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：546.1 KB
+- MD5：f89dddab7b75035df3f529049d0f33fa
 
-## 名称(book name)
-12743、_french_Menace en haute mer_Michael DiMercurio_L'Archipel.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-f89dddab7b75035df3f529049d0f33fa
-
-## 大小(filesize)
-546.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

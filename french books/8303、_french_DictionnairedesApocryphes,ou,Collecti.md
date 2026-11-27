@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=8303%E3%80%81_french_Dictionnaire+des+Apocryphes%2C+ou%2C+Collection+de+tous+les+livres+apocryphes%2C+1_M.+l%27abb%C3%A9+Migne_J.-P.+Migne+Editeur.pdf)
+# french Dictionnaire des Apocryphes ou Collection de tous les livres apocryphes 1 M. l'abbé Migne J.-P. Migne Editeur
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：PDF
+- 大小：54.7 MB
+- MD5：49f30b1ceef00c874d3be8b62a394b59
 
-## 名称(book name)
-8303、_french_Dictionnaire des Apocryphes, ou, Collection de tous les livres apocryphes, 1_M. l'abbé Migne_J.-P. Migne Editeur.pdf.pdf
-
-## 语言(language)
-french
-
-## MD5
-49f30b1ceef00c874d3be8b62a394b59
-
-## 大小(filesize)
-54.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

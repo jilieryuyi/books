@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8217%E3%80%81_english_Lady+Rowena%27s+Ruin_Carol+Townend_Harlequin.mobi)
+# english Lady Rowena's Ruin Carol Townend Harlequin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：511.7 KB
+- MD5：eca0e3692f726c2efc16be895d435a38
 
-## 名称(book name)
-8217、_english_Lady Rowena's Ruin_Carol Townend_Harlequin.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-eca0e3692f726c2efc16be895d435a38
-
-## 大小(filesize)
-511.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=13428%E3%80%81_spanish_Caos+Sagrado_+Reflexiones+sobre+la+sombra+de+Dios+y+el+Self+Oscuro_Francoise+O%27Kane_Inner+City+Books.pdf)
+# spanish CaosSagrado Reflexionessobrelasombr
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：PDF
+- 大小：1.3 MB
 
-## 名称(book name)
-13428、_spanish_Caos Sagrado_ Reflexiones sobre la sombra de Dios y el Self Oscuro_Francoise O'Kane_Inner City Books.pdf.pdf
-
-## 语言(language)
-spanish
-
-## MD5
-1b40d7bb5371ffafbb32096bfe50cc97
-
-## 大小(filesize)
-1.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

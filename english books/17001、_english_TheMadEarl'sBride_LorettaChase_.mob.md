@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=17001%E3%80%81_english_The+Mad+Earl%27s+Bride_Loretta+Chase_.mobi)
+# english The Mad Earl's Bride Loretta Chase
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：340.9 KB
+- MD5：314e964082490887ae23102f2ed74280
 
-## 名称(book name)
-17001、_english_The Mad Earl's Bride_Loretta Chase_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-314e964082490887ae23102f2ed74280
-
-## 大小(filesize)
-340.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13218%E3%80%81_english_The+St+Nicholas%27+Day+Wager_Em+Taylor_.mobi)
+# english The St Nicholas' Day Wager Em Taylor
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：189.2 KB
+- MD5：4fcdf707ed52293b45afdfea967edb46
 
-## 名称(book name)
-13218、_english_The St Nicholas' Day Wager_Em Taylor_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-4fcdf707ed52293b45afdfea967edb46
-
-## 大小(filesize)
-189.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

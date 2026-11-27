@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=61801%E3%80%81_english_Kitty+and+the+Midnight+Hour_Vaughn+Carrie_.fb2)
+# english Kitty and the Midnight Hour Vaughn Carrie
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：176.6 KB
 
-## 名称(book name)
-61801、_english_Kitty and the Midnight Hour_Vaughn Carrie_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-176.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

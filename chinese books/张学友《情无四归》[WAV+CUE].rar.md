@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%BC%A0%E5%AD%A6%E5%8F%8B%E3%80%8A%E6%83%85%E6%97%A0%E5%9B%9B%E5%BD%92%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# 情无四归
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：263.1 MB
 
-## 名称(book name)
-张学友《情无四归》[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-263.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

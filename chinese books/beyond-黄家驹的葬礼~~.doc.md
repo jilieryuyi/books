@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-%E9%BB%84%E5%AE%B6%E9%A9%B9%E7%9A%84%E8%91%AC%E7%A4%BC~~+.doc)
+# beyond-黄家驹的葬礼~~
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：DOC
+- 大小：137 KB
 
-## 名称(book name)
-beyond-黄家驹的葬礼~~ .doc.doc
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-137 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

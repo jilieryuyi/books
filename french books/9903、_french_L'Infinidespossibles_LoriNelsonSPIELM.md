@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=9903%E3%80%81_french_L%27Infini+des+possibles_Lori+Nelson+SPIELMAN_.epub)
+# french L'Infini des possibles Lori Nelson SPIELMAN
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：422.2 KB
+- MD5：24c67fb7b8915088b4ff4ef8a15d8b16
 
-## 名称(book name)
-9903、_french_L'Infini des possibles_Lori Nelson SPIELMAN_.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-24c67fb7b8915088b4ff4ef8a15d8b16
-
-## 大小(filesize)
-422.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

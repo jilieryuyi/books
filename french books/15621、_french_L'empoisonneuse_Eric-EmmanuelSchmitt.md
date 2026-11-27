@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15621%E3%80%81_french_L%27empoisonneuse_Eric-Emmanuel+Schmitt+%5BSchmitt%2C+Eric-Emmanuel%5D_Albin+Michel.epub)
+# french L'empoisonneuse Eric-Emmanuel Schmitt Albin Michel
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：148.4 KB
+- MD5：851333036f7efb12d4d05462b030d0f1
 
-## 名称(book name)
-15621、_french_L'empoisonneuse_Eric-Emmanuel Schmitt [Schmitt, Eric-Emmanuel]_Albin Michel.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-851333036f7efb12d4d05462b030d0f1
-
-## 大小(filesize)
-148.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

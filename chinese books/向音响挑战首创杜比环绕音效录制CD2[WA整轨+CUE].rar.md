@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%90%91%E9%9F%B3%E5%93%8D%E6%8C%91%E6%88%98+%E9%A6%96%E5%88%9B%E6%9D%9C%E6%AF%94%E7%8E%AF%E7%BB%95%E9%9F%B3%E6%95%88%E5%BD%95%E5%88%B6CD2%5BWA%E6%95%B4%E8%BD%A8%2BCUE%5D.rar)
+# 向音响挑战 首创杜比环绕音效录制CD2
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：299.6 MB
 
-## 名称(book name)
-向音响挑战 首创杜比环绕音效录制CD2[WA整轨+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-299.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

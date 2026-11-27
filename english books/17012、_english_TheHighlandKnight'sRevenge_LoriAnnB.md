@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=17012%E3%80%81_english_The+Highland+Knight%27s+Revenge_Lori+Ann+Bailey_.mobi)
+# english The Highland Knight's Revenge Lori Ann Bailey
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：249.6 KB
+- MD5：9cab5d63f4bc4bde36cf0e09dd588b30
 
-## 名称(book name)
-17012、_english_The Highland Knight's Revenge_Lori Ann Bailey_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-9cab5d63f4bc4bde36cf0e09dd588b30
-
-## 大小(filesize)
-249.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

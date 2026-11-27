@@ -1,4 +1,3 @@
-[下载地址](https://voluble-croquembouche-d321dc.netlify.app)
 ````
 1、《疡医大全》.chm
 2、《疡科心得集》.chm

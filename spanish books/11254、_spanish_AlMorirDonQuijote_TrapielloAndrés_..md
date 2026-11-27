@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11254%E3%80%81_spanish_Al+Morir+Don+Quijote_Trapiello+Andr%C3%A9s_.fb2)
+# spanish AlMorirDonQuijote TrapielloAndrés
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：446.2 KB
 
-## 名称(book name)
-11254、_spanish_Al Morir Don Quijote_Trapiello Andrés_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-4436966814a9eb502b9ee55376cd35d9
-
-## 大小(filesize)
-446.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

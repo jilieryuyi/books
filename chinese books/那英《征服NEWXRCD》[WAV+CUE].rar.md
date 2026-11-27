@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%82%A3%E8%8B%B1+%E3%80%8A%E5%BE%81%E6%9C%8D+NEW+XRCD%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# 征服 NEW XRCD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：309.2 MB
 
-## 名称(book name)
-那英 《征服 NEW XRCD》[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-309.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

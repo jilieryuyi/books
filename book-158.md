@@ -1,4 +1,3 @@
-[下载地址](https://voluble-croquembouche-d321dc.netlify.app)
 ````
 1、37356、_english_Bay City Blast_Murphy Warren Sapir Richard_.fb2__pilimi-zlib-0-119999
 2、37357、_english_Bottom Line_Murphy Warren Sapir Richard_.fb2__pilimi-zlib-0-119999

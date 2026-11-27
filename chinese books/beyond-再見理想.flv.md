@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=beyond-%E5%86%8D%E8%A6%8B%E7%90%86%E6%83%B3.flv)
+# beyond-再見理想.flv.flv
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：18.1 MB
 
-## 名称(book name)
-beyond-再見理想.flv.flv
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-18.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

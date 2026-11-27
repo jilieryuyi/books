@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E6%9D%8E%E7%BF%8A%E5%90%9B2006-%E6%B5%B7%E6%9E%AF%E7%9F%B3%E7%83%82%E7%9A%84%E6%83%85%E6%AD%8C%5B%E5%96%9C%E7%8E%9B%E6%8B%89%E9%9B%85%5D%5BWAV%2BCUE%5D.rar)
+# 李翊君2006-海枯石烂的情歌
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：319.1 MB
 
-## 名称(book name)
-李翊君2006-海枯石烂的情歌[喜玛拉雅][WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-319.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

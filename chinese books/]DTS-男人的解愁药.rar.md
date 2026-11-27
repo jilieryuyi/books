@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%5DDTS-%E7%94%B7%E4%BA%BA%E7%9A%84%E8%A7%A3%E6%84%81%E8%8D%AF.rar)
+# DTS-男人的解愁药
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：504.4 MB
 
-## 名称(book name)
-]DTS-男人的解愁药.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-504.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

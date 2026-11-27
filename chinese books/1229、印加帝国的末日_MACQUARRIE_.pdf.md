@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1229%E3%80%81%E5%8D%B0%E5%8A%A0%E5%B8%9D%E5%9B%BD%E7%9A%84%E6%9C%AB%E6%97%A5_MACQUARRIE_.pdf)
+# 印加帝国的末日 MACQUARRIE
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：8.5 MB
 
-## 名称(book name)
-1229、印加帝国的末日_MACQUARRIE_.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-8.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

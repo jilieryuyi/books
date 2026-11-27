@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%99%88%E7%91%9E%E3%80%8A%E5%BF%8D%E7%97%9B%E5%89%B2%E7%88%B1%E7%9A%84%E7%97%95%E8%BF%B93CD-3%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# 忍痛割爱的痕迹3CD-3
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：539.6 MB
 
-## 名称(book name)
-陈瑞《忍痛割爱的痕迹3CD-3》[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-539.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

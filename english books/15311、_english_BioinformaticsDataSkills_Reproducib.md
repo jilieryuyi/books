@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=15311%E3%80%81_english_Bioinformatics+Data+Skills_+Reproducible+and+Robust+Research+with+Open+Source+Tools_Vince+Buffalo_O%27Reilly+Media.pdf)
+# english Bioinformatics Data Skills Reproducible and Robust Research with Open Source Tools Vince Buffalo O'Reilly Media
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：9.2 MB
+- MD5：17792e107d7032c5a187d728004e5851
 
-## 名称(book name)
-15311、_english_Bioinformatics Data Skills_ Reproducible and Robust Research with Open Source Tools_Vince Buffalo_O'Reilly Media.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-17792e107d7032c5a187d728004e5851
-
-## 大小(filesize)
-9.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

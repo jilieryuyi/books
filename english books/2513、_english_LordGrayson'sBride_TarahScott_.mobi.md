@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2513%E3%80%81_english_Lord+Grayson%27s+Bride_Tarah+Scott_.mobi)
+# english Lord Grayson's Bride Tarah Scott
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：286.3 KB
+- MD5：0a978d66da3937d54cc0f4c49952bf98
 
-## 名称(book name)
-2513、_english_Lord Grayson's Bride_Tarah Scott_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-0a978d66da3937d54cc0f4c49952bf98
-
-## 大小(filesize)
-286.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

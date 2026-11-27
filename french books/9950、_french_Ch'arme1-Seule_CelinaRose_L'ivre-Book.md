@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9950%E3%80%81_french_Ch%27arme+1+-+Seule_Celina+Rose_L%27ivre-Book.epub)
+# french Ch'arme 1 - Seule Celina Rose L'ivre-Book
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：811.6 KB
+- MD5：ecdd0b1c9971e3fe2003f5595075388d
 
-## 名称(book name)
-9950、_french_Ch'arme 1 - Seule_Celina Rose_L'ivre-Book.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-ecdd0b1c9971e3fe2003f5595075388d
-
-## 大小(filesize)
-811.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14753%E3%80%81_english_The+Heart%27s+Appeal_Jennifer+Delamere_.mobi)
+# english The Heart's Appeal Jennifer Delamere
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：1.3 MB
+- MD5：b8d5b7902aee276099feea9a8bb5eedc
 
-## 名称(book name)
-14753、_english_The Heart's Appeal_Jennifer Delamere_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-b8d5b7902aee276099feea9a8bb5eedc
-
-## 大小(filesize)
-1.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

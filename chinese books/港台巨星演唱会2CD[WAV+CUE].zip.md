@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%B8%AF%E5%8F%B0%E5%B7%A8%E6%98%9F%E6%BC%94%E5%94%B1%E4%BC%9A2CD%5BWAV%2BCUE%5D.zip)
+# 港台巨星演唱会2CD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：1.1 GB
 
-## 名称(book name)
-港台巨星演唱会2CD[WAV+CUE].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1.1 GB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

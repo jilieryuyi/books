@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=TCP-IP%E8%AF%A6%E8%A7%A3%E5%8D%B71.rar)
+# TCP-IP详解卷1
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：RAR
+- 大小：11.5 MB
 
-## 名称(book name)
-TCP-IP详解卷1.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-11.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

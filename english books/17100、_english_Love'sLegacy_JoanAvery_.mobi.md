@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=17100%E3%80%81_english_Love%27s+Legacy_Joan+Avery_.mobi)
+# english Love's Legacy Joan Avery
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：337.8 KB
+- MD5：cee40545528e9ec6347e8f4c5338d3e6
 
-## 名称(book name)
-17100、_english_Love's Legacy_Joan Avery_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-cee40545528e9ec6347e8f4c5338d3e6
-
-## 大小(filesize)
-337.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

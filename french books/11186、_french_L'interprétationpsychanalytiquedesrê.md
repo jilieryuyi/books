@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11186%E3%80%81_french_L%27interpr%C3%A9tation+psychanalytique+des+r%C3%AAves_Tristan+Moir%2C_Archipel.epub)
+# french L'interprétation psychanalytique des rêves Tristan Moir Archipel
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：1.2 MB
+- MD5：cab7f94dbb6157194bcdef6d870d572a
 
-## 名称(book name)
-11186、_french_L'interprétation psychanalytique des rêves_Tristan Moir,_Archipel.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-cab7f94dbb6157194bcdef6d870d572a
-
-## 大小(filesize)
-1.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

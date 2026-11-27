@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9141%E3%80%81_english_Lady+Drusilla%27s+Road+to+Ruin_Christine+Merrill_Harlequin.mobi)
+# english Lady Drusilla's Road to Ruin Christine Merrill Harlequin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：525 KB
+- MD5：ba38441a94f3983d90d28bf155f1b4e9
 
-## 名称(book name)
-9141、_english_Lady Drusilla's Road to Ruin_Christine Merrill_Harlequin.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-ba38441a94f3983d90d28bf155f1b4e9
-
-## 大小(filesize)
-525 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

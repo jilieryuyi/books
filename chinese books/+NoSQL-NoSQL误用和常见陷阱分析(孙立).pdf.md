@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%2BNoSQL-NoSQL%E8%AF%AF%E7%94%A8%E5%92%8C%E5%B8%B8%E8%A7%81%E9%99%B7%E9%98%B1%E5%88%86%E6%9E%90%28%E5%AD%99%E7%AB%8B%29.pdf)
+# +NoSQL-NoSQL误用和常见陷阱分析
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：1.3 MB
 
-## 名称(book name)
-+NoSQL-NoSQL误用和常见陷阱分析(孙立).pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%99%88%E6%85%A7%E5%A8%B4+%E4%BD%A0%E8%BA%AB%E8%BE%B9%E6%B0%B8%E6%98%AF%E6%88%91+K2HD+WAV+CUE.rar)
+# 陈慧娴 你身边永是我 K2HD WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：394.2 MB
 
-## 名称(book name)
-陈慧娴 你身边永是我 K2HD WAV CUE.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-394.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

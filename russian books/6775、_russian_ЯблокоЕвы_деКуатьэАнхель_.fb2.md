@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=6775%E3%80%81_russian_%D0%AF%D0%B1%D0%BB%D0%BE%D0%BA%D0%BE+%D0%95%D0%B2%D1%8B_%D0%B4%D0%B5+%D0%9A%D1%83%D0%B0%D1%82%D1%8C%D1%8D+%D0%90%D0%BD%D1%85%D0%B5%D0%BB%D1%8C_.fb2)
+# Яблоко Евы
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：2 MB
+- MD5：b669e7b04b86a1427daac01571d004a6
 
-## 名称(book name)
-6775、_russian_Яблоко Евы_де Куатьэ Анхель_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-b669e7b04b86a1427daac01571d004a6
-
-## 大小(filesize)
-2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

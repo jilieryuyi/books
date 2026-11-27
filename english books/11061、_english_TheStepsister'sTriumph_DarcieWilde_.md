@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11061%E3%80%81_english_The+Stepsister%27s+Triumph_Darcie+Wilde_Penguin+Publishing+Group.mobi)
+# english The Stepsister's Triumph Darcie Wilde Penguin Publishing Group
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：488.2 KB
+- MD5：dcc71765d1c471519a93fb76807607b1
 
-## 名称(book name)
-11061、_english_The Stepsister's Triumph_Darcie Wilde_Penguin Publishing Group.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-dcc71765d1c471519a93fb76807607b1
-
-## 大小(filesize)
-488.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

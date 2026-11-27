@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16881%E3%80%81_english_Lady+Lissa%27s+Liaison_Lindsay+Randall_.mobi)
+# english Lady Lissa's Liaison Lindsay Randall
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：557.2 KB
+- MD5：0f04979920f1b3c5d8c00f847be56486
 
-## 名称(book name)
-16881、_english_Lady Lissa's Liaison_Lindsay Randall_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-0f04979920f1b3c5d8c00f847be56486
-
-## 大小(filesize)
-557.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

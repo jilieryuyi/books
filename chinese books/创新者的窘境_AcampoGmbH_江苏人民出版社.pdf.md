@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%88%9B%E6%96%B0%E8%80%85%E7%9A%84%E7%AA%98%E5%A2%83_Acampo+GmbH_%E6%B1%9F%E8%8B%8F%E4%BA%BA%E6%B0%91%E5%87%BA%E7%89%88%E7%A4%BE.pdf)
+# 创新者的窘境 Acampo GmbH 江苏人民出版社
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：3.3 MB
 
-## 名称(book name)
-创新者的窘境_Acampo GmbH_江苏人民出版社.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-3.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

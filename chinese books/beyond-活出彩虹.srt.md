@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-%E6%B4%BB%E5%87%BA%E5%BD%A9%E8%99%B9.srt)
+# beyond-活出彩虹.srt.srt
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：4.8 KB
 
-## 名称(book name)
-beyond-活出彩虹.srt.srt
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-4.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

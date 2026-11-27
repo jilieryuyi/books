@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=190351%E3%80%81_other_Daughter+of+the+River+%28chinese%29_Ying+Hong__.fb2)
+# other Daughter of the River Ying Hong
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：238.6 KB
 
-## 名称(book name)
-190351、_other_Daughter of the River (chinese)_Ying Hong__.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-238.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=MBA%E5%95%86%E5%8A%A1%E8%8B%B1%E8%AF%AD+%28%E8%B5%B5%E4%BC%9F%E7%A4%BC%E7%BC%96%2C+%E8%B5%B5%E4%BC%9F%E7%A4%BC%E7%BC%96%2C+%E8%B5%B5%E4%BC%9F%E7%A4%BC%29+.pdf)
+# MBA商务英语
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：13.8 MB
 
-## 名称(book name)
-MBA商务英语 (赵伟礼编, 赵伟礼编, 赵伟礼) .pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-13.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

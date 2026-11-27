@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%BD%AE%E7%89%8C%E8%BF%AA%E5%8E%85%E6%97%B6%E5%B0%9A%E4%B8%AD%E6%96%87%E5%97%A8%E6%9B%B2+WAV+CUE.rar)
+# 潮牌迪厅时尚中文嗨曲 WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：643.6 MB
 
-## 名称(book name)
-潮牌迪厅时尚中文嗨曲 WAV CUE.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-643.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

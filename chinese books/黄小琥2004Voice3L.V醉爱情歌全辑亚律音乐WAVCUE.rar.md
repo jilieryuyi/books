@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%BB%84%E5%B0%8F%E7%90%A52004+Voice+3+L.V+%E9%86%89%E7%88%B1%E6%83%85%E6%AD%8C%E5%85%A8%E8%BE%91+%E4%BA%9A%E5%BE%8B%E9%9F%B3%E4%B9%90+WAV+CUE.rar)
+# 黄小琥2004 Voice 3 L.V 醉爱情歌全辑 亚律音乐 WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：358.1 MB
 
-## 名称(book name)
-黄小琥2004 Voice 3 L.V 醉爱情歌全辑 亚律音乐 WAV CUE.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-358.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

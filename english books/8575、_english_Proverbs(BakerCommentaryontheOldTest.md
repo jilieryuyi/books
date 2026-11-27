@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=8575%E3%80%81_english_Proverbs+%28Baker+Commentary+on+the+Old+Testament+Wisdom+and+Psalms%29_Tremper+Longman+III_Baker+Academic.epub)
+# english Proverbs Tremper Longman III Baker Academic
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：869.3 KB
+- MD5：02bb89e27b90ed895d2565f97e2302a6
 
-## 名称(book name)
-8575、_english_Proverbs (Baker Commentary on the Old Testament Wisdom and Psalms)_Tremper Longman III_Baker Academic.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-02bb89e27b90ed895d2565f97e2302a6
-
-## 大小(filesize)
-869.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

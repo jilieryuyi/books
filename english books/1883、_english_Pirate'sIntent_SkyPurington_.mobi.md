@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1883%E3%80%81_english_Pirate%27s+Intent_Sky+Purington_.mobi)
+# english Pirate's Intent Sky Purington
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：301.6 KB
+- MD5：a1126e3d37354facfa1f788f2010fd1d
 
-## 名称(book name)
-1883、_english_Pirate's Intent_Sky Purington_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-a1126e3d37354facfa1f788f2010fd1d
-
-## 大小(filesize)
-301.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

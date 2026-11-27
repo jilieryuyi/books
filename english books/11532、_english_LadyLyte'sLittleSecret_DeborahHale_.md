@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=11532%E3%80%81_english_Lady+Lyte%27s+Little+Secret_Deborah+Hale_.mobi)
+# english Lady Lyte's Little Secret Deborah Hale
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：341.7 KB
+- MD5：95a4413cf0807f56a33414350dc3ed42
 
-## 名称(book name)
-11532、_english_Lady Lyte's Little Secret_Deborah Hale_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-95a4413cf0807f56a33414350dc3ed42
-
-## 大小(filesize)
-341.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

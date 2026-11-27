@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=15153%E3%80%81_french_363+Citations+inspirantes+pour+passer+%C3%A0+l%27action_Anonyme+%5BAnonyme%5D_.epub)
+# french 363 Citations inspirantes pour passer à l'action Anonyme
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：198.2 KB
+- MD5：4256f21f7e445da9dee904df47f45955
 
-## 名称(book name)
-15153、_french_363 Citations inspirantes pour passer à l'action_Anonyme [Anonyme]_.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-4256f21f7e445da9dee904df47f45955
-
-## 大小(filesize)
-198.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

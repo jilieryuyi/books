@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=Netkiller+Java+%E6%89%8B%E6%9C%AD_Mr.+Neo+Chan%2C+%E9%99%88%E6%99%AF%E5%B3%AF%28BG7NYT%29__5526996_adcf5b93a65449f9a6a4ee5a5db5ff4d.epub)
+# Netkiller Java 手札 Mr. Neo Chan 陈景峯 5526996 adcf5b93a65449f9a6a4ee5a5db5ff4d
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：3.3 MB
 
-## 名称(book name)
-Netkiller Java 手札_Mr. Neo Chan, 陈景峯(BG7NYT)__5526996_adcf5b93a65449f9a6a4ee5a5db5ff4d.epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-3.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

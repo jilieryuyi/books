@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-%E6%88%91%E5%9C%B0%E5%91%80%E7%94%B5%E5%8F%B0%E7%8E%B0%E5%9C%BA%E7%89%88.wav)
+# beyond-我地呀电台现场版.wav.wav
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：581.6 MB
 
-## 名称(book name)
-beyond-我地呀电台现场版.wav.wav
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-581.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

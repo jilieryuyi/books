@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13565%E3%80%81_english_Miss+Braithwaite%27s+Secret_G.G.+Vandagriff_.mobi)
+# english Miss Braithwaite's Secret G.G. Vandagriff
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：415.2 KB
+- MD5：522099873b287dd54559d3e8cbfd8688
 
-## 名称(book name)
-13565、_english_Miss Braithwaite's Secret_G.G. Vandagriff_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-522099873b287dd54559d3e8cbfd8688
-
-## 大小(filesize)
-415.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

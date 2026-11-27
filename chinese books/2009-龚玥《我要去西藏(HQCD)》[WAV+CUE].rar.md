@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2009-%E9%BE%9A%E7%8E%A5%E3%80%8A%E6%88%91%E8%A6%81%E5%8E%BB%E8%A5%BF%E8%97%8F%28HQCD%29%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# 我要去西藏
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：435.6 MB
 
-## 名称(book name)
-2009-龚玥《我要去西藏(HQCD)》[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-435.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=9167%E3%80%81_french_L%27agent+zero-T3-La+Traque+Z%C3%A9ro_Jack+Mars+%5BMars%2C+Jack%5D_UNKNOWN.epub)
+# french L'agent zero-T3-La Traque Zéro Jack Mars UNKNOWN
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：404.2 KB
+- MD5：28ab3df4edf73857e0a232959cc23521
 
-## 名称(book name)
-9167、_french_L'agent zero-T3-La Traque Zéro_Jack Mars [Mars, Jack]_UNKNOWN.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-28ab3df4edf73857e0a232959cc23521
-
-## 大小(filesize)
-404.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

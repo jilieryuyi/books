@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=43840%E3%80%81_italian_Crociata+spaziale_Anderson+Poul_.fb2)
+# italian Crociata spaziale Anderson Poul
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：FB2
+- 大小：134.7 KB
 
-## 名称(book name)
-43840、_italian_Crociata spaziale_Anderson Poul_.fb2.fb2
-
-## 语言(language)
-ptalian
-
-## MD5
-
-
-## 大小(filesize)
-134.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

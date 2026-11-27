@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=102010%E3%80%81_other_Brouk+v+mravenisti_Strugackij+Arkadij+Strugackij+Boris__.fb2)
+# other Brouk v mravenisti Strugackij Arkadij Strugackij Boris
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：887 KB
 
-## 名称(book name)
-102010、_other_Brouk v mravenisti_Strugackij Arkadij Strugackij Boris__.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-887 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=8271%E3%80%81_english_The+Way+to+a+Duke%27s+Heart_Caroline+Linden_Avon.mobi)
+# english The Way to a Duke's Heart Caroline Linden Avon
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：886.8 KB
+- MD5：f05aeaf6770dc3b6ff371b55747f4370
 
-## 名称(book name)
-8271、_english_The Way to a Duke's Heart_Caroline Linden_Avon.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-f05aeaf6770dc3b6ff371b55747f4370
-
-## 大小(filesize)
-886.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

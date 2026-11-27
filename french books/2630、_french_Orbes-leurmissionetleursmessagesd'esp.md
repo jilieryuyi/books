@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2630%E3%80%81_french_Orbes+-+leur+mission+et+leurs+messages+d%27espoir_Klause+Heinmann+%5BHeinmann%2C+Klause%5D_ADA.pdf)
+# french Orbes - leur mission et leurs messages d'espoir Klause Heinmann ADA
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：PDF
+- 大小：2.5 MB
+- MD5：710f76d2cd83f2c3f9fb543c350cc45a
 
-## 名称(book name)
-2630、_french_Orbes - leur mission et leurs messages d'espoir_Klause Heinmann [Heinmann, Klause]_ADA.pdf.pdf
-
-## 语言(language)
-french
-
-## MD5
-710f76d2cd83f2c3f9fb543c350cc45a
-
-## 大小(filesize)
-2.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

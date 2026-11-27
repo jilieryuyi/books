@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=4756%E3%80%81_english_Knight%27s+Treasure_Amanda+Scott_.mobi)
+# english Knight's Treasure Amanda Scott
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：506.8 KB
+- MD5：c6143c71e9d39f84d193509ce6a2fc0f
 
-## 名称(book name)
-4756、_english_Knight's Treasure_Amanda Scott_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-c6143c71e9d39f84d193509ce6a2fc0f
-
-## 大小(filesize)
-506.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11493%E3%80%81_english_Origins+of+the+Peloponnesian+War_G.e.m.de+Ste.croix_Bloomsbury+Academic.pdf)
+# english Origins of the Peloponnesian War G.e.m.de Ste.croix Bloomsbury Academic
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：11.5 MB
+- MD5：dd615d904c90e5c837a2401d51207eaf
 
-## 名称(book name)
-11493、_english_Origins of the Peloponnesian War_G.e.m.de Ste.croix_Bloomsbury Academic.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-dd615d904c90e5c837a2401d51207eaf
-
-## 大小(filesize)
-11.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

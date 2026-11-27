@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=DTS-%E4%B8%AD%E5%8D%8E%E7%A5%9E%E7%AC%9B2CD2%5BWAV%E5%88%86%E8%BD%A8%5D.rar)
+# DTS-中华神笛2CD2
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：612.6 MB
 
-## 名称(book name)
-DTS-中华神笛2CD2[WAV分轨].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-612.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

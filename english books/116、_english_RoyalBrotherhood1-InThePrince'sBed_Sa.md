@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=116%E3%80%81_english_Royal+Brotherhood+1+-+In+The+Prince%27s+Bed_Sabrina+Jeffries_Simon+%26+Schuster.mobi)
+# english Royal Brotherhood 1 - In The Prince's Bed Sabrina Jeffries Simon & Schuster
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：442.1 KB
+- MD5：963d53ab83e7089533f37287f43a84b7
 
-## 名称(book name)
-116、_english_Royal Brotherhood 1 - In The Prince's Bed_Sabrina Jeffries_Simon & Schuster.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-963d53ab83e7089533f37287f43a84b7
-
-## 大小(filesize)
-442.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

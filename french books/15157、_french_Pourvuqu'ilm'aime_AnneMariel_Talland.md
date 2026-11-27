@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15157%E3%80%81_french_Pourvu+qu%27il+m%27aime_Anne+Mariel_Tallandier.epub)
+# french Pourvu qu'il m'aime Anne Mariel Tallandier
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：234.8 KB
+- MD5：f7908fee3bd691f0e7780a6c161433b5
 
-## 名称(book name)
-15157、_french_Pourvu qu'il m'aime_Anne Mariel_Tallandier.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-f7908fee3bd691f0e7780a6c161433b5
-
-## 大小(filesize)
-234.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

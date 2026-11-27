@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14843%E3%80%81_english_Microserfs_Coupland+Douglas_.fb2)
+# english Microserfs Coupland Douglas
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：500.7 KB
+- MD5：fdc9f27d43f411d77596368afb02159c
 
-## 名称(book name)
-14843、_english_Microserfs_Coupland Douglas_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-fdc9f27d43f411d77596368afb02159c
-
-## 大小(filesize)
-500.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

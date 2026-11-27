@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16447%E3%80%81_english_The+Bride+and+the+Brute_Laurel+O%27Donnell_ePub+Bud+%28www.epubbud.com%29.mobi)
+# english The Bride and the Brute Laurel O'Donnell ePub Bud
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：559.4 KB
+- MD5：eafe7cd18b316f67d9f544d6accede94
 
-## 名称(book name)
-16447、_english_The Bride and the Brute_Laurel O'Donnell_ePub Bud (www.epubbud.com).mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-eafe7cd18b316f67d9f544d6accede94
-
-## 大小(filesize)
-559.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

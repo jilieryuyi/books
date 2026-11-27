@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2198%E3%80%81_english_Lord+Devere%27s+Ward_Sue+Swift_Etopia+Press.mobi)
+# english Lord Devere's Ward Sue Swift Etopia Press
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：469.5 KB
+- MD5：48d4e42737f4de03cb2d15fa1b5d5970
 
-## 名称(book name)
-2198、_english_Lord Devere's Ward_Sue Swift_Etopia Press.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-48d4e42737f4de03cb2d15fa1b5d5970
-
-## 大小(filesize)
-469.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

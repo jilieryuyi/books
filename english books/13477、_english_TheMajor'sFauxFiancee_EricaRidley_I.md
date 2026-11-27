@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13477%E3%80%81_english_The+Major%27s+Faux+Fiancee_Erica+Ridley_Intrepid+Reads.mobi)
+# english The Major's Faux Fiancee Erica Ridley Intrepid Reads
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：785.4 KB
+- MD5：90cf6260db0d4ce14bd2cdec1a3c6a6a
 
-## 名称(book name)
-13477、_english_The Major's Faux Fiancee_Erica Ridley_Intrepid Reads.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-90cf6260db0d4ce14bd2cdec1a3c6a6a
-
-## 大小(filesize)
-785.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

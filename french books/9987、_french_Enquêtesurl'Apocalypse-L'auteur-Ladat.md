@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9987%E3%80%81_french_Enqu%C3%AAte+sur+l%27Apocalypse+-L%27auteur+-+La+date+-+Le+sens_Claude+Tresmontant_F.-X.+de+Guibert.epub)
+# french Enquête sur l'Apocalypse -L'auteur - La date - Le sens Claude Tresmontant F.-X. de Guibert
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：473.3 KB
+- MD5：9ac1e965cd258821501cb57379cbdf94
 
-## 名称(book name)
-9987、_french_Enquête sur l'Apocalypse -L'auteur - La date - Le sens_Claude Tresmontant_F.-X. de Guibert.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-9ac1e965cd258821501cb57379cbdf94
-
-## 大小(filesize)
-473.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

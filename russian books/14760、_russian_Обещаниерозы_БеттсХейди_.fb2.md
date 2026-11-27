@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14760%E3%80%81_russian_%D0%9E%D0%B1%D0%B5%D1%89%D0%B0%D0%BD%D0%B8%D0%B5+%D1%80%D0%BE%D0%B7%D1%8B_%D0%91%D0%B5%D1%82%D1%82%D1%81+%D0%A5%D0%B5%D0%B9%D0%B4%D0%B8_.fb2)
+# Обещание розы
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：416.5 KB
+- MD5：291a06d689a558176eb3042cfe90ebee
 
-## 名称(book name)
-14760、_russian_Обещание розы_Беттс Хейди_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-291a06d689a558176eb3042cfe90ebee
-
-## 大小(filesize)
-416.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

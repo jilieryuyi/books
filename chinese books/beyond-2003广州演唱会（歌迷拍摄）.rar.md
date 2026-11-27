@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-2003%E5%B9%BF%E5%B7%9E%E6%BC%94%E5%94%B1%E4%BC%9A%EF%BC%88%E6%AD%8C%E8%BF%B7%E6%8B%8D%E6%91%84%EF%BC%89.rar)
+# beyond-2003广州演唱会（歌迷拍摄）
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：RAR
+- 大小：167.8 MB
 
-## 名称(book name)
-beyond-2003广州演唱会（歌迷拍摄）.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-167.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

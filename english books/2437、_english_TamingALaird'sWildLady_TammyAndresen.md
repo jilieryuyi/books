@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2437%E3%80%81_english_Taming+A+Laird%27s+Wild+Lady_Tammy+Andresen_.mobi)
+# english Taming A Laird's Wild Lady Tammy Andresen
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：316.5 KB
+- MD5：9cbf0e62a27285b7adacf47cb00ba9da
 
-## 名称(book name)
-2437、_english_Taming A Laird's Wild Lady_Tammy Andresen_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-9cbf0e62a27285b7adacf47cb00ba9da
-
-## 大小(filesize)
-316.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=postgresql%E5%9C%A8windows%28%E5%8C%85%E6%8B%ACwin7%29%E4%B8%8B%E7%9A%84%E5%AE%89%E8%A3%85%E9%85%8D%E7%BD%AE.docx)
+# postgresql在windows下的安装配置
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：DOCX
+- 大小：161.8 KB
 
-## 名称(book name)
-postgresql在windows(包括win7)下的安装配置.docx.docx
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-161.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

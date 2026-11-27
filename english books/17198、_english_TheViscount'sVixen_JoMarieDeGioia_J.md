@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=17198%E3%80%81_english_The+Viscount%27s+Vixen_JoMarie+DeGioia_JoMarie+DeGioia.mobi)
+# english The Viscount's Vixen JoMarie DeGioia JoMarie DeGioia
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：383.2 KB
+- MD5：3d5dd5a04177638ea1a3b74b78c0d496
 
-## 名称(book name)
-17198、_english_The Viscount's Vixen_JoMarie DeGioia_JoMarie DeGioia.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-3d5dd5a04177638ea1a3b74b78c0d496
-
-## 大小(filesize)
-383.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

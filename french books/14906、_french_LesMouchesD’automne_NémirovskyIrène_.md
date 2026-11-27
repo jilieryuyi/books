@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14906%E3%80%81_french_Les+Mouches+D%E2%80%99automne_N%C3%A9mirovsky+Ir%C3%A8ne_.fb2)
+# french Les Mouches D’automne Némirovsky Irène
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：751.5 KB
+- MD5：f00e8c21755bd6a38201f20a7ab891b5
 
-## 名称(book name)
-14906、_french_Les Mouches D’automne_Némirovsky Irène_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-f00e8c21755bd6a38201f20a7ab891b5
-
-## 大小(filesize)
-751.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

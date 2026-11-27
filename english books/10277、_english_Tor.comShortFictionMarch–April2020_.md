@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10277%E3%80%81_english_Tor.com+Short+Fiction+March+%E2%80%93+April+2020_Various+Authors_Tom+Doherty+Associates.epub)
+# english Tor.com Short Fiction March – April 2020 Various Authors Tom Doherty Associates
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：29.4 MB
+- MD5：144b6ebc0688c7f81b18b055822bc220
 
-## 名称(book name)
-10277、_english_Tor.com Short Fiction March – April 2020_Various Authors_Tom Doherty Associates.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-144b6ebc0688c7f81b18b055822bc220
-
-## 大小(filesize)
-29.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

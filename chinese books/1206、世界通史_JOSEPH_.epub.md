@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=1206%E3%80%81%E4%B8%96%E7%95%8C%E9%80%9A%E5%8F%B2_JOSEPH_.epub)
+# 世界通史 JOSEPH
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：161.8 MB
 
-## 名称(book name)
-1206、世界通史_JOSEPH_.epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-161.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

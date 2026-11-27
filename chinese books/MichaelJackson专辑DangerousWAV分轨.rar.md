@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=Michael+Jackson%E4%B8%93%E8%BE%91+Dangerous+WAV%E5%88%86%E8%BD%A8+.rar)
+# Michael Jackson专辑 Dangerous WAV分轨
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：579.7 MB
 
-## 名称(book name)
-Michael Jackson专辑 Dangerous WAV分轨 .rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-579.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

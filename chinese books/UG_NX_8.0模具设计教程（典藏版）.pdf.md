@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=UG_NX_8.0%E6%A8%A1%E5%85%B7%E8%AE%BE%E8%AE%A1%E6%95%99%E7%A8%8B%EF%BC%88%E5%85%B8%E8%97%8F%E7%89%88%EF%BC%89.pdf)
+# UG NX 8.0模具设计教程（典藏版）
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：15.2 MB
 
-## 名称(book name)
-UG_NX_8.0模具设计教程（典藏版）.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-15.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

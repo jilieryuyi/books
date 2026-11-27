@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=15106%E3%80%81_english_It%27s+in+His+Kiss+The+2nd+Epilog_Julia+Quinn_.mobi)
+# english It's in His Kiss The 2nd Epilog Julia Quinn
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：342.3 KB
+- MD5：755fbc6552fa0c8512965efa74d86b3d
 
-## 名称(book name)
-15106、_english_It's in His Kiss The 2nd Epilog_Julia Quinn_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-755fbc6552fa0c8512965efa74d86b3d
-
-## 大小(filesize)
-342.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

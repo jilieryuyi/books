@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=118017%E3%80%81_english_Knight+of+Shadows_Zelazny+Roger+Joseph__.fb2)
+# english Knight of Shadows Zelazny Roger Joseph
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：52.6 KB
 
-## 名称(book name)
-118017、_english_Knight of Shadows_Zelazny Roger Joseph__.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-52.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

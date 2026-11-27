@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=360%E7%8E%AF%E7%BB%95HI-FI%E4%B8%93%E4%B8%9A%E5%A4%A9%E7%A2%9F%E3%80%8A%E8%8A%B1%E5%89%8D%E6%9C%88%E4%B8%8B%E3%80%8B%5BWAV%5D.rar)
+# 花前月下
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：584.5 MB
 
-## 名称(book name)
-360环绕HI-FI专业天碟《花前月下》[WAV].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-584.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=8231%E3%80%81_english_The+Rogue%27s+Disgraced+Lady_Carole+Mortimer_.mobi)
+# english The Rogue's Disgraced Lady Carole Mortimer
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：328.2 KB
+- MD5：b5a994b99563a30eb0b9d520949bd606
 
-## 名称(book name)
-8231、_english_The Rogue's Disgraced Lady_Carole Mortimer_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-b5a994b99563a30eb0b9d520949bd606
-
-## 大小(filesize)
-328.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

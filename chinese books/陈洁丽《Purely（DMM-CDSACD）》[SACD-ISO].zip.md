@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%99%88%E6%B4%81%E4%B8%BD%E3%80%8APurely%EF%BC%88DMM-CD+SACD%EF%BC%89%E3%80%8B%5BSACD-ISO%5D.zip)
+# Purely（DMM-CD SACD）
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：1.5 GB
 
-## 名称(book name)
-陈洁丽《Purely（DMM-CD SACD）》[SACD-ISO].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1.5 GB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

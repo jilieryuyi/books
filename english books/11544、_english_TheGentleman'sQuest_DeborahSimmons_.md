@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=11544%E3%80%81_english_The+Gentleman%27s+Quest_Deborah+Simmons_Harlequin.mobi)
+# english The Gentleman's Quest Deborah Simmons Harlequin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：329 KB
+- MD5：c86a5d28eb9fdb5c77eb79bece5ce011
 
-## 名称(book name)
-11544、_english_The Gentleman's Quest_Deborah Simmons_Harlequin.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-c86a5d28eb9fdb5c77eb79bece5ce011
-
-## 大小(filesize)
-329 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

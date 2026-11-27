@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%88%98%E7%BD%A1+-+%E9%81%97%E5%BF%98%E7%9A%84%E6%97%B6%E5%85%89%5BWAV%2BCUE%5D.rar)
+# 刘罡 - 遗忘的时光
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：389.8 MB
 
-## 名称(book name)
-刘罡 - 遗忘的时光[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-389.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

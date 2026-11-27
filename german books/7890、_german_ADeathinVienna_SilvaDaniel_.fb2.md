@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7890%E3%80%81_german_A+Death+in+Vienna_Silva+Daniel_.fb2)
+# german A Death in Vienna Silva Daniel
 
-## 下载密码(download password)
-8078
+- 语言：german
+- 格式：FB2
+- 大小：100.8 MB
+- MD5：00f078df778944137c2266b4ac3de894
 
-## 名称(book name)
-7890、_german_A Death in Vienna_Silva Daniel_.fb2.fb2
-
-## 语言(language)
-german
-
-## MD5
-00f078df778944137c2266b4ac3de894
-
-## 大小(filesize)
-100.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

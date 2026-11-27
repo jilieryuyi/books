@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13916%E3%80%81_english_If+He%27s+Wild_Hannah+Howell_ZEBRA.mobi)
+# english If He's Wild Hannah Howell ZEBRA
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：392.6 KB
+- MD5：1582d4fa50adf3ac212594db68cfd9c7
 
-## 名称(book name)
-13916、_english_If He's Wild_Hannah Howell_ZEBRA.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-1582d4fa50adf3ac212594db68cfd9c7
-
-## 大小(filesize)
-392.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

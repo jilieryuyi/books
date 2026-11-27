@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-+%E3%80%8A%E5%BF%83%E7%81%B5%E4%B9%8B%E8%B7%AF+2CD%E3%80%8B1.rar)
+# 心灵之路 2CD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：580.1 MB
 
-## 名称(book name)
-DTS- 《心灵之路 2CD》1.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-580.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

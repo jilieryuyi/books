@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7225%E3%80%81_french_Les+pistolets+de+Sans+Atout_Boileau-Narcejac_.fb2)
+# french Les pistolets de Sans Atout Boileau-Narcejac
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：128.2 KB
 
-## 名称(book name)
-7225、_french_Les pistolets de Sans Atout_Boileau-Narcejac_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-
-
-## 大小(filesize)
-128.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

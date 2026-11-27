@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=PHP_%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E6%95%99%E7%A8%8B%28%E5%BC%BA%E5%8A%9B%E6%8E%A8%E8%8D%90%29.pdf)
+# PHP 面向对象教程
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：2.4 KB
 
-## 名称(book name)
-PHP_面向对象教程(强力推荐).pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

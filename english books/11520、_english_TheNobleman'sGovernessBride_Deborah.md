@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=11520%E3%80%81_english_The+Nobleman%27s+Governess+Bride_Deborah+Hale_.mobi)
+# english The Nobleman's Governess Bride Deborah Hale
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：629.6 KB
+- MD5：03d7930eebe6b7c04aee422882efd419
 
-## 名称(book name)
-11520、_english_The Nobleman's Governess Bride_Deborah Hale_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-03d7930eebe6b7c04aee422882efd419
-
-## 大小(filesize)
-629.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

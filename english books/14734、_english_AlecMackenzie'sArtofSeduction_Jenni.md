@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=14734%E3%80%81_english_Alec+Mackenzie%27s+Art+of+Seduction_Jennifer+Ashley_.mobi)
+# english Alec Mackenzie's Art of Seduction Jennifer Ashley
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：464 KB
+- MD5：2c13a83c000eb0079d920ee81d8907ee
 
-## 名称(book name)
-14734、_english_Alec Mackenzie's Art of Seduction_Jennifer Ashley_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-2c13a83c000eb0079d920ee81d8907ee
-
-## 大小(filesize)
-464 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

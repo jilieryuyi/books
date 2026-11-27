@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=3232%E3%80%81%E7%B4%85%E7%99%BD%E9%BB%91%E9%BB%83+-+%E5%85%A8%E4%B8%80%E5%8D%B7_%E4%B8%89%E8%BC%AA%E5%A3%AB%E9%83%8E_volmoe.com.mobi)
+# 紅白黑黃 - 全一卷 三輪士郎 volmoe.com
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：MOBI
+- 大小：48.1 MB
 
-## 名称(book name)
-3232、紅白黑黃 - 全一卷_三輪士郎_volmoe.com.mobi.mobi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-48.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

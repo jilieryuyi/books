@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=11625%E3%80%81_english_Gambling+on+the+Duke%27s+Daughter_Diana+Bold_.mobi)
+# english Gambling on the Duke's Daughter Diana Bold
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：392.3 KB
+- MD5：60594ea95c8af84fe7e8427e61df8ba7
 
-## 名称(book name)
-11625、_english_Gambling on the Duke's Daughter_Diana Bold_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-60594ea95c8af84fe7e8427e61df8ba7
-
-## 大小(filesize)
-392.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

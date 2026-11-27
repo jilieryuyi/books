@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=211%E3%80%81_english_The+Rake%27s+Handbook_Sally+Orr_.mobi)
+# english The Rake's Handbook Sally Orr
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：672.3 KB
+- MD5：e11ba7061ed1626455d12fafad9bc311
 
-## 名称(book name)
-211、_english_The Rake's Handbook_Sally Orr_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-e11ba7061ed1626455d12fafad9bc311
-
-## 大小(filesize)
-672.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

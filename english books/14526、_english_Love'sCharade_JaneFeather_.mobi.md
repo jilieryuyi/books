@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14526%E3%80%81_english_Love%27s+Charade_Jane+Feather_.mobi)
+# english Love's Charade Jane Feather
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：603.9 KB
+- MD5：0e2e6cec910e229c81956d4dd30547d1
 
-## 名称(book name)
-14526、_english_Love's Charade_Jane Feather_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-0e2e6cec910e229c81956d4dd30547d1
-
-## 大小(filesize)
-603.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

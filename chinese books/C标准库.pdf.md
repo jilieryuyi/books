@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=C%E6%A0%87%E5%87%86%E5%BA%93.pdf)
+# C标准库
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：32.4 MB
 
-## 名称(book name)
-C标准库.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-32.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

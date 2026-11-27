@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=4832%E3%80%81_english_The+Arctic+Event_Cobb+James%2C+Ludlum+Robert_.fb2)
+# english The Arctic Event Cobb James Ludlum Robert
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：512.6 KB
+- MD5：793f6dfbe9f9763db9028c25250418d1
 
-## 名称(book name)
-4832、_english_The Arctic Event_Cobb James, Ludlum Robert_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-793f6dfbe9f9763db9028c25250418d1
-
-## 大小(filesize)
-512.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

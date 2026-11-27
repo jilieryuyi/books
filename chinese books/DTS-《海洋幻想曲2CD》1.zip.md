@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-%E3%80%8A%E6%B5%B7%E6%B4%8B%E5%B9%BB%E6%83%B3%E6%9B%B22CD%E3%80%8B1.zip)
+# 海洋幻想曲2CD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：560.5 MB
 
-## 名称(book name)
-DTS-《海洋幻想曲2CD》1.zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-560.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

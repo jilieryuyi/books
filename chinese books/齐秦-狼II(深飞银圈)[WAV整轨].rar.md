@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%BD%90%E7%A7%A6-%E7%8B%BCII%28%E6%B7%B1%E9%A3%9E%E9%93%B6%E5%9C%88%29%5BWAV%E6%95%B4%E8%BD%A8%5D.rar)
+# 齐秦-狼II
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：305.5 MB
 
-## 名称(book name)
-齐秦-狼II(深飞银圈)[WAV整轨].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-305.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

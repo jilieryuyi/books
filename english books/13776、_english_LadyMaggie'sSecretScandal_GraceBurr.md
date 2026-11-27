@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=13776%E3%80%81_english_Lady+Maggie%27s+Secret+Scandal_Grace+Burrowes_Sourcebooks.mobi)
+# english Lady Maggie's Secret Scandal Grace Burrowes Sourcebooks
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：649.5 KB
+- MD5：7557f0ef38e9718e655e770cff858c6a
 
-## 名称(book name)
-13776、_english_Lady Maggie's Secret Scandal_Grace Burrowes_Sourcebooks.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-7557f0ef38e9718e655e770cff858c6a
-
-## 大小(filesize)
-649.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

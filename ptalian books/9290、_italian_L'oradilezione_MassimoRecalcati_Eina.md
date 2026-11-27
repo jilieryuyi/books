@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=9290%E3%80%81_italian_L%27ora+di+lezione_Massimo+Recalcati_Einaudi.azw3)
+# italian L'ora di lezione Massimo Recalcati Einaudi
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：AZW3
+- 大小：1.2 MB
+- MD5：a68bca905605b1ef23bca62cedc47b22
 
-## 名称(book name)
-9290、_italian_L'ora di lezione_Massimo Recalcati_Einaudi.azw3.azw3
-
-## 语言(language)
-ptalian
-
-## MD5
-a68bca905605b1ef23bca62cedc47b22
-
-## 大小(filesize)
-1.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

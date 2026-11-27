@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=26532%E3%80%81_russian__...Justice+For+%D0%90ll__+%D0%92%D1%81%D1%8F+%D0%BF%D1%80%D0%B0%D0%B2%D0%B4%D0%B0+%D0%BE+%D0%B3%D1%80%D1%83%D0%BF%D0%BF%D0%B5+_Metallica__%D0%9C%D0%B0%D0%BA%D0%B0%D0%B9%D0%B2%D0%B5%D1%80+%D0%94%D0%B6%D0%BE%D1%8D%D0%BB_.fb2)
+# Justice For Аll
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：2 MB
 
-## 名称(book name)
-26532、_russian__...Justice For Аll__ Вся правда о группе _Metallica__Макайвер Джоэл_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

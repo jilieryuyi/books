@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-%E6%9B%BC%E4%B8%BD%E3%80%8A%E5%A5%B3%E4%BA%BA%E4%B8%89%E5%8D%814%C2%B7%E5%86%AC%E5%A4%A9%E3%80%8B%5BWAV%E5%88%86%E8%BD%A8%5D.rar)
+# 女人三十4·冬天
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：495.4 MB
 
-## 名称(book name)
-DTS-曼丽《女人三十4·冬天》[WAV分轨].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-495.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

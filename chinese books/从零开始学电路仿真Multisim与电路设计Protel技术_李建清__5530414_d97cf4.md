@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E4%BB%8E%E9%9B%B6%E5%BC%80%E5%A7%8B%E5%AD%A6%E7%94%B5%E8%B7%AF%E4%BB%BF%E7%9C%9FMultisim%E4%B8%8E%E7%94%B5%E8%B7%AF%E8%AE%BE%E8%AE%A1Protel%E6%8A%80%E6%9C%AF_%E6%9D%8E%E5%BB%BA%E6%B8%85__5530414_d97cf440acb6e935cc0034b4cef5a337.pdf)
+# 从零开始学电路仿真Multisim与电路设计Protel技术 李建清 5530414 d97cf440acb6e935cc0034b4cef5a337
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：45.5 MB
 
-## 名称(book name)
-从零开始学电路仿真Multisim与电路设计Protel技术_李建清__5530414_d97cf440acb6e935cc0034b4cef5a337.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-45.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

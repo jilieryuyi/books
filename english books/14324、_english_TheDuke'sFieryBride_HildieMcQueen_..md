@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=14324%E3%80%81_english_The+Duke%27s+Fiery+Bride_Hildie+McQueen_.mobi)
+# english The Duke's Fiery Bride Hildie McQueen
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：248.7 KB
+- MD5：8abfed88ce017361da25c7f8db9b36a0
 
-## 名称(book name)
-14324、_english_The Duke's Fiery Bride_Hildie McQueen_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-8abfed88ce017361da25c7f8db9b36a0
-
-## 大小(filesize)
-248.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

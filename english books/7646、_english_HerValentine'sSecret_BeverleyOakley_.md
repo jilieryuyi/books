@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7646%E3%80%81_english_Her+Valentine%27s+Secret_Beverley+Oakley_.mobi)
+# english Her Valentine's Secret Beverley Oakley
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：1.1 MB
+- MD5：5b6eb7c06f943e6f7136062410c01cb7
 
-## 名称(book name)
-7646、_english_Her Valentine's Secret_Beverley Oakley_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-5b6eb7c06f943e6f7136062410c01cb7
-
-## 大小(filesize)
-1.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

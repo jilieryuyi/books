@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%99%88%E9%9B%B71994+%E6%AC%A2%E5%96%9C%E5%B0%B1%E5%A5%BD+%E9%87%91%E5%9C%86%E5%94%B1%E7%89%87+WAV+CUE+.rar)
+# 陈雷1994 欢喜就好 金圆唱片 WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：288.3 MB
 
-## 名称(book name)
-陈雷1994 欢喜就好 金圆唱片 WAV CUE .rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-288.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

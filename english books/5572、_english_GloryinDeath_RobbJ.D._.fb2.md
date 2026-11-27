@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=5572%E3%80%81_english_Glory+in+Death_Robb+J.+D._.fb2)
+# english Glory in Death Robb J. D
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：3.5 MB
+- MD5：643cac4bc21fb32a4becb8d6bdfc721f
 
-## 名称(book name)
-5572、_english_Glory in Death_Robb J. D._.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-643cac4bc21fb32a4becb8d6bdfc721f
-
-## 大小(filesize)
-3.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

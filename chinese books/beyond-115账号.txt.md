@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-115%E8%B4%A6%E5%8F%B7.txt)
+# beyond-115账号
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：TXT
+- 大小：52 B
 
-## 名称(book name)
-beyond-115账号.txt.txt
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-52 B
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

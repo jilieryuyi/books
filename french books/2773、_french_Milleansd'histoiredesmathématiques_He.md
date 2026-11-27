@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2773%E3%80%81_french_Mille+ans+d%27histoire+des+math%C3%A9matiques_Herv%C3%A9+Lehining__ditions+POLE.pdf)
+# french Mille ans d'histoire des mathématiques Hervé Lehining ditions POLE
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：PDF
+- 大小：64.1 MB
+- MD5：aa680427d91eb87d2f9ce2cdf55c0a3c
 
-## 名称(book name)
-2773、_french_Mille ans d'histoire des mathématiques_Hervé Lehining__ditions POLE.pdf.pdf
-
-## 语言(language)
-french
-
-## MD5
-aa680427d91eb87d2f9ce2cdf55c0a3c
-
-## 大小(filesize)
-64.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%A8%8B%E5%BA%8F%E5%91%98%E6%95%99%E7%A8%8B+%28%E6%B2%88%E6%9E%97%E5%85%B4%EF%BC%8C%E5%BC%A0%E6%B7%91%E5%B9%B3%E4%B8%BB%E7%BC%96%EF%BC%88%E8%A5%BF%E5%AE%89%E7%94%B5%E5%AD%90%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6%E8%BD%AF%E4%BB%B6%E5%AD%A6%E9%99%A2%EF%BC%89%2C+%E6%B2%88%E6%9E%97%E5%85%B4%2C+%E5%BC%A0%E6%B7%91%E5%B9%B3%E4%B8%BB%E7%BC%96+etc.%29.pdf)
+# 程序员教程
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：29 MB
 
-## 名称(book name)
-程序员教程 (沈林兴，张淑平主编（西安电子科技大学软件学院）, 沈林兴, 张淑平主编 etc.).pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-29 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

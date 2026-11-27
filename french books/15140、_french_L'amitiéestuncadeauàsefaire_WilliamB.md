@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=15140%E3%80%81_french_L%27amiti%C3%A9+est+un+cadeau+%C3%A0+se+faire_William+Boyle+%5BBoyle%2C+William%5D_Gallmeister.epub)
+# french L'amitié est un cadeau à se faire William Boyle Gallmeister
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：379.9 KB
+- MD5：23a2a72de7e1dc9b0bcba279598d8cb6
 
-## 名称(book name)
-15140、_french_L'amitié est un cadeau à se faire_William Boyle [Boyle, William]_Gallmeister.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-23a2a72de7e1dc9b0bcba279598d8cb6
-
-## 大小(filesize)
-379.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

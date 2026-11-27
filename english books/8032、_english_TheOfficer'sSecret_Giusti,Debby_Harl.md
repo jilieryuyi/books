@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8032%E3%80%81_english_The+Officer%27s+Secret_Giusti%2C+Debby_Harlequin+Sales+Corp.epub)
+# english The Officer's Secret Giusti Debby Harlequin Sales Corp
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：177.9 KB
+- MD5：68e1672366603c026a702311b4d6d381
 
-## 名称(book name)
-8032、_english_The Officer's Secret_Giusti, Debby_Harlequin Sales Corp.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-68e1672366603c026a702311b4d6d381
-
-## 大小(filesize)
-177.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

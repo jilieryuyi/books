@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=203%E3%80%81_english_Courting+the+Vicar%27s+Daughter_Sally+Britton_.mobi)
+# english Courting the Vicar's Daughter Sally Britton
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：438.3 KB
+- MD5：e713dee6d014d683b0cfed7a1c9db22e
 
-## 名称(book name)
-203、_english_Courting the Vicar's Daughter_Sally Britton_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-e713dee6d014d683b0cfed7a1c9db22e
-
-## 大小(filesize)
-438.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

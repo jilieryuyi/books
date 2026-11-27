@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%83%91%E6%BA%90%E3%80%8A%E4%B8%96%E9%97%B4%E6%83%85%E6%AD%8C+6N%E7%BA%AF%E9%93%B6SQCD%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# 世间情歌 6N纯银SQCD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：454.8 MB
 
-## 名称(book name)
-郑源《世间情歌 6N纯银SQCD》[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-454.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

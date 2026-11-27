@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15%E5%88%86%E9%92%9F%E5%B0%B1%E5%A4%9F%E7%B3%BB%E5%88%97+-+%E6%9B%BC%E8%88%9E%E4%BF%AE%E8%BA%AB_Kai+Lun+Bo+Si+le+Wang+Guan+Zhong+Yi_World+Publishing+Corporation+Pub.+Date+_2011-01-01_5496864_ff4d58d4c9aa5e12760de7d2d2159109.pdf)
+# 15分钟就够系列 - 曼舞修身 Kai Lun Bo Si le Wang Guan Zhong Yi World Publishing Corporation Pub. Date 2011-01-01 5496864 ff4d58d4c9aa5e12760de7d2d2159109
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：1.9 MB
 
-## 名称(book name)
-15分钟就够系列 - 曼舞修身_Kai Lun Bo Si le Wang Guan Zhong Yi_World Publishing Corporation Pub. Date _2011-01-01_5496864_ff4d58d4c9aa5e12760de7d2d2159109.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

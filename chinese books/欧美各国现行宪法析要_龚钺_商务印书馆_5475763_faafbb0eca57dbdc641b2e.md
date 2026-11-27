@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%AC%A7%E7%BE%8E%E5%90%84%E5%9B%BD%E7%8E%B0%E8%A1%8C%E5%AE%AA%E6%B3%95%E6%9E%90%E8%A6%81_%E9%BE%9A%E9%92%BA_%E5%95%86%E5%8A%A1%E5%8D%B0%E4%B9%A6%E9%A6%86_5475763_faafbb0eca57dbdc641b2e3367ce87d7.pdf)
+# 欧美各国现行宪法析要 龚钺 商务印书馆 5475763 faafbb0eca57dbdc641b2e3367ce87d7
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：46.4 MB
 
-## 名称(book name)
-欧美各国现行宪法析要_龚钺_商务印书馆_5475763_faafbb0eca57dbdc641b2e3367ce87d7.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-46.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=3002%E3%80%81%E7%98%9F%E7%96%AB%E8%88%87%E4%BA%BA_William+Hardy+McNeill%EF%BC%8C%E6%A5%8A%E7%8E%89%E9%BD%A1%E8%AD%AF_%E5%A4%A9%E4%B8%8B%E9%81%A0%E8%A6%8B%E5%87%BA%E7%89%88%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8.pdf)
+# 瘟疫與人 William Hardy McNeill，楊玉齡譯 天下遠見出版股份有限公司
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：13.7 MB
 
-## 名称(book name)
-3002、瘟疫與人_William Hardy McNeill，楊玉齡譯_天下遠見出版股份有限公司.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-13.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

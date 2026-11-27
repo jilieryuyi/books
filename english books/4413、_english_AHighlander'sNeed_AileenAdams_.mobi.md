@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4413%E3%80%81_english_A+Highlander%27s+Need_Aileen+Adams_.mobi)
+# english A Highlander's Need Aileen Adams
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：438.7 KB
+- MD5：4a64c10742303d423d47e319ae2c453c
 
-## 名称(book name)
-4413、_english_A Highlander's Need_Aileen Adams_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-4a64c10742303d423d47e319ae2c453c
-
-## 大小(filesize)
-438.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

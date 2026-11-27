@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=38131%E3%80%81_polish_G%C3%B3ry+Majipooru_Silverberg+Robert_.fb2)
+# polish Góry Majipooru Silverberg Robert
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：123.5 KB
 
-## 名称(book name)
-38131、_polish_Góry Majipooru_Silverberg Robert_.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-
-
-## 大小(filesize)
-123.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

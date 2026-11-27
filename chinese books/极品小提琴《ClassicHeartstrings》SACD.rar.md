@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%9E%81%E5%93%81%E5%B0%8F%E6%8F%90%E7%90%B4%E3%80%8AClassic+Heartstrings%E3%80%8BSACD.rar)
+# Classic Heartstrings
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：769.5 MB
 
-## 名称(book name)
-极品小提琴《Classic Heartstrings》SACD.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-769.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

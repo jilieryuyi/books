@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8462%E3%80%81_french_L%27Eveil+de+Katal_Luc+Verdier_Nestiveqnen.epub)
+# french L'Eveil de Katal Luc Verdier Nestiveqnen
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：1.1 MB
+- MD5：e8a62a13114daaae841866584646b4cd
 
-## 名称(book name)
-8462、_french_L'Eveil de Katal_Luc Verdier_Nestiveqnen.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-e8a62a13114daaae841866584646b4cd
-
-## 大小(filesize)
-1.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

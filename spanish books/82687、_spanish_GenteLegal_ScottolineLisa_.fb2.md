@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=82687%E3%80%81_spanish_Gente+Legal_Scottoline+Lisa_.fb2)
+# spanish GenteLegal ScottolineLisa
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：217.5 KB
 
-## 名称(book name)
-82687、_spanish_Gente Legal_Scottoline Lisa_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-
-
-## 大小(filesize)
-217.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

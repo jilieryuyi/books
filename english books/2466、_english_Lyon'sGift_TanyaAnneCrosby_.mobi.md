@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2466%E3%80%81_english_Lyon%27s+Gift_Tanya+Anne+Crosby_.mobi)
+# english Lyon's Gift Tanya Anne Crosby
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：626.5 KB
+- MD5：a72682a46c89d6f2c1f0bc1aca478ca8
 
-## 名称(book name)
-2466、_english_Lyon's Gift_Tanya Anne Crosby_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-a72682a46c89d6f2c1f0bc1aca478ca8
-
-## 大小(filesize)
-626.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

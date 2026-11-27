@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=5186%E3%80%81_english_Blood+Orchid_Woods+Stuart_.fb2)
+# english Blood Orchid Woods Stuart
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：3.1 MB
+- MD5：c2b35d0de07b12c8265813508284dd37
 
-## 名称(book name)
-5186、_english_Blood Orchid_Woods Stuart_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-c2b35d0de07b12c8265813508284dd37
-
-## 大小(filesize)
-3.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

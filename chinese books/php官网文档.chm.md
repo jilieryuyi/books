@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=php%E5%AE%98%E7%BD%91%E6%96%87%E6%A1%A3.chm)
+# php官网文档
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：CHM
+- 大小：28 MB
 
-## 名称(book name)
-php官网文档.chm.chm
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-28 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

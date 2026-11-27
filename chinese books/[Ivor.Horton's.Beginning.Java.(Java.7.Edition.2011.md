@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%5BIvor.Horton%27s.Beginning.Java.%28Java.7.Edition.2011.9%29%5D.Ivor.Horton.%E6%96%87%E5%AD%97%E7%89%88.pdf)
+# Ivor.Horton.文字版
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：69 MB
 
-## 名称(book name)
-[Ivor.Horton's.Beginning.Java.(Java.7.Edition.2011.9)].Ivor.Horton.文字版.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-69 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

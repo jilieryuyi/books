@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=14067%E3%80%81_english_Storm%27s+Fury+-+Book+5+%28ARC%29_Mike+Kraus_Mike+Kraus.epub)
+# english Storm's Fury - Book 5 Mike Kraus Mike Kraus
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：500.1 KB
+- MD5：8d0a5f70eab27391457f83223aaacef9
 
-## 名称(book name)
-14067、_english_Storm's Fury - Book 5 (ARC)_Mike Kraus_Mike Kraus.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-8d0a5f70eab27391457f83223aaacef9
-
-## 大小(filesize)
-500.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

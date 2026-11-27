@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10836%E3%80%81_english_The+Duke%27s+Brother_Claudia+Stone_.mobi)
+# english The Duke's Brother Claudia Stone
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：299.8 KB
+- MD5：409443b404339ef3102acfc6a9b8a734
 
-## 名称(book name)
-10836、_english_The Duke's Brother_Claudia Stone_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-409443b404339ef3102acfc6a9b8a734
-
-## 大小(filesize)
-299.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

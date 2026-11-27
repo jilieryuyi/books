@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16607%E3%80%81_english_The+Duke%27s+Blackmailed+Bride_Leigh+D%27Ansey_Lulu.com.mobi)
+# english The Duke's Blackmailed Bride Leigh D'Ansey Lulu.com
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：180.6 KB
+- MD5：ecfa476ee250ab0e3cb1bf7bc5603785
 
-## 名称(book name)
-16607、_english_The Duke's Blackmailed Bride_Leigh D'Ansey_Lulu.com.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-ecfa476ee250ab0e3cb1bf7bc5603785
-
-## 大小(filesize)
-180.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

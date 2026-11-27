@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=34942%E3%80%81_french_La+for%C3%AAt+des+M_nes_Grang%C3%A9+Jean-Christophe__.fb2)
+# french La forêt des M nes Grangé Jean-Christophe
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：1.8 MB
 
-## 名称(book name)
-34942、_french_La forêt des M_nes_Grangé Jean-Christophe__.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-
-
-## 大小(filesize)
-1.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

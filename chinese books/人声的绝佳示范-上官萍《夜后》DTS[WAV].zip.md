@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E4%BA%BA%E5%A3%B0%E7%9A%84%E7%BB%9D%E4%BD%B3%E7%A4%BA%E8%8C%83-%E4%B8%8A%E5%AE%98%E8%90%8D%E3%80%8A%E5%A4%9C%E5%90%8E%E3%80%8BDTS%5BWAV%5D.zip)
+# 夜后
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：395.4 MB
 
-## 名称(book name)
-人声的绝佳示范-上官萍《夜后》DTS[WAV].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-395.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

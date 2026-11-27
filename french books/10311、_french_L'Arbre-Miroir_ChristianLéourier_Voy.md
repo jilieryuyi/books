@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=10311%E3%80%81_french_L%27Arbre-Miroir_Christian+L%C3%A9ourier_Voy%27el.epub)
+# french L'Arbre-Miroir Christian Léourier Voy'el
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：745.2 KB
+- MD5：6f54705b5ddfde3d4e3616ac081637ae
 
-## 名称(book name)
-10311、_french_L'Arbre-Miroir_Christian Léourier_Voy'el.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-6f54705b5ddfde3d4e3616ac081637ae
-
-## 大小(filesize)
-745.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

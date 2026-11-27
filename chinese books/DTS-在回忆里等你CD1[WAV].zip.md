@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-%E5%9C%A8%E5%9B%9E%E5%BF%86%E9%87%8C%E7%AD%89%E4%BD%A0+CD1%5BWAV%5D.zip)
+# DTS-在回忆里等你 CD1
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：549.4 MB
 
-## 名称(book name)
-DTS-在回忆里等你 CD1[WAV].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-549.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

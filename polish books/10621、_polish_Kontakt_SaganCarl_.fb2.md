@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10621%E3%80%81_polish_Kontakt_Sagan+Carl_.fb2)
+# polish Kontakt Sagan Carl
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：2.7 MB
+- MD5：87d6b1b19f3befec3442aa9ca15b956c
 
-## 名称(book name)
-10621、_polish_Kontakt_Sagan Carl_.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-87d6b1b19f3befec3442aa9ca15b956c
-
-## 大小(filesize)
-2.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

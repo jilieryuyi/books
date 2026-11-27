@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%80%80%E6%97%A7%E6%91%87%E6%BB%9A%E3%80%8A%E6%98%A8%E6%97%A5%E9%A3%8E%E6%B5%81%E3%80%8Btp-ape.rar)
+# 昨日风流
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：237.6 MB
 
-## 名称(book name)
-怀旧摇滚《昨日风流》tp-ape.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-237.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

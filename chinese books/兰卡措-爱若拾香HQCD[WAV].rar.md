@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%85%B0%E5%8D%A1%E6%8E%AA-%E7%88%B1%E8%8B%A5%E6%8B%BE%E9%A6%99+HQCD+%5BWAV%5D.rar)
+# 兰卡措-爱若拾香 HQCD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：435.6 MB
 
-## 名称(book name)
-兰卡措-爱若拾香 HQCD [WAV].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-435.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

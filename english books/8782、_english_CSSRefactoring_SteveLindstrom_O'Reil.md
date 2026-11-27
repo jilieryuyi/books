@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8782%E3%80%81_english_CSS+Refactoring_Steve+Lindstrom_O%27Reilly+Media.epub)
+# english CSS Refactoring Steve Lindstrom O'Reilly Media
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：8.4 MB
+- MD5：e85dd387cf2850d645a907f29c12eeec
 
-## 名称(book name)
-8782、_english_CSS Refactoring_Steve Lindstrom_O'Reilly Media.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-e85dd387cf2850d645a907f29c12eeec
-
-## 大小(filesize)
-8.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

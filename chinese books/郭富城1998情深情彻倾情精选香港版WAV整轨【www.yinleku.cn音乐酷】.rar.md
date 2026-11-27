@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%83%AD%E5%AF%8C%E5%9F%8E1998+%E6%83%85%E6%B7%B1%E6%83%85%E5%BD%BB%E5%80%BE%E6%83%85%E7%B2%BE%E9%80%89+%E9%A6%99%E6%B8%AF%E7%89%88+WAV%E6%95%B4%E8%BD%A8+%E3%80%90www.yinleku.cn%E9%9F%B3%E4%B9%90%E9%85%B7%E3%80%91.rar)
+# 郭富城1998 情深情彻倾情精选 香港版 WAV整轨 www.yinleku.cn音乐酷
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：358.2 MB
 
-## 名称(book name)
-郭富城1998 情深情彻倾情精选 香港版 WAV整轨 【www.yinleku.cn音乐酷】.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-358.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

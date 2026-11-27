@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%8A%A0%E9%87%8C%E8%82%8B%E4%BA%9E%E4%BA%BA%E7%9A%84%E5%BD%B1%E5%AD%90_%E6%B3%B0%E7%94%B3+%28Gerd+Theissen%29_%E9%A6%99%E6%B8%AF%E5%85%AC%E6%95%99%E7%9C%9F%E7%90%86%E5%AD%B8%E6%9C%83_5370211_b7e7ac6613018fc300ebf2b5b9f351e8.pdf)
+# 加里肋亞人的影子 泰申 香港公教真理學會 5370211 b7e7ac6613018fc300ebf2b5b9f351e8
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：20.2 MB
 
-## 名称(book name)
-加里肋亞人的影子_泰申 (Gerd Theissen)_香港公教真理學會_5370211_b7e7ac6613018fc300ebf2b5b9f351e8.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-20.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=49794%E3%80%81_russian_%D0%9E%D0%A1%D0%9E%D0%97%D0%9D%D0%90%D0%9D%D0%98%D0%95__.fb2)
+# ОСОЗНАНИЕ
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：207.5 KB
 
-## 名称(book name)
-49794、_russian_ОСОЗНАНИЕ__.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-207.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

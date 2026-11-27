@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=3179%E3%80%81%E6%B3%95%E5%BE%8B%E7%9A%84%E5%9F%BA%E7%A1%80_Hubert+Rottleuthner%2C+Matthias+Mahlmann_%E6%AD%A6%E6%B1%89%E5%A4%A7%E5%AD%A6%E5%87%BA%E7%89%88%E7%A4%BE.pdf)
+# 法律的基础 Hubert Rottleuthner Matthias Mahlmann 武汉大学出版社
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：12.6 MB
 
-## 名称(book name)
-3179、法律的基础_Hubert Rottleuthner, Matthias Mahlmann_武汉大学出版社.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-12.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

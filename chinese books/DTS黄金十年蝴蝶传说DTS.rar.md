@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS%E9%BB%84%E9%87%91%E5%8D%81%E5%B9%B4+%E8%9D%B4%E8%9D%B6%E4%BC%A0%E8%AF%B4+DTS.rar)
+# DTS黄金十年 蝴蝶传说 DTS
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：467.3 MB
 
-## 名称(book name)
-DTS黄金十年 蝴蝶传说 DTS.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-467.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

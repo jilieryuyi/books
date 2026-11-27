@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=Protel_99SE_%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86%E5%9B%BE%E4%B8%8EPCB%E8%AE%BE%E8%AE%A1.pdf)
+# Protel 99SE 电路原理图与PCB设计
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：29.2 MB
 
-## 名称(book name)
-Protel_99SE_电路原理图与PCB设计.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-29.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

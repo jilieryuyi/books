@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=5121%E3%80%81_spanish_Idea+De+La+Metaf%C3%ADsica_Mar%C3%ADas+Juli%C3%A1n_.fb2)
+# spanish IdeaDeLaMetafísica MaríasJulián
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：657.7 KB
 
-## 名称(book name)
-5121、_spanish_Idea De La Metafísica_Marías Julián_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-098b3c4bc43638c607b2bf55559ab507
-
-## 大小(filesize)
-657.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2508%E3%80%81_english_A+Stranger%27s+Promise_Tarah+Scott_.mobi)
+# english A Stranger's Promise Tarah Scott
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：336.3 KB
+- MD5：1e865167f6538f9befaa09ad84cc6226
 
-## 名称(book name)
-2508、_english_A Stranger's Promise_Tarah Scott_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-1e865167f6538f9befaa09ad84cc6226
-
-## 大小(filesize)
-336.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

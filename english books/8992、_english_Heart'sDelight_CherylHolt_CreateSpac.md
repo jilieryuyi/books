@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8992%E3%80%81_english_Heart%27s+Delight_Cheryl+Holt_CreateSpace+Independent+Publishing+Platform.mobi)
+# english Heart's Delight Cheryl Holt CreateSpace Independent Publishing Platform
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：674.7 KB
+- MD5：e08733f6017b5aabd37d84a536a301c7
 
-## 名称(book name)
-8992、_english_Heart's Delight_Cheryl Holt_CreateSpace Independent Publishing Platform.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-e08733f6017b5aabd37d84a536a301c7
-
-## 大小(filesize)
-674.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

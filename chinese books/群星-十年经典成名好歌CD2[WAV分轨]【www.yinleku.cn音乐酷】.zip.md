@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%BE%A4%E6%98%9F-%E5%8D%81%E5%B9%B4%E7%BB%8F%E5%85%B8%E6%88%90%E5%90%8D%E5%A5%BD%E6%AD%8CCD2%5BWAV%E5%88%86%E8%BD%A8%5D%E3%80%90www.yinleku.cn%E9%9F%B3%E4%B9%90%E9%85%B7%E3%80%91.zip)
+# 群星-十年经典成名好歌CD2 www.yinleku.cn音乐酷
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：651.7 MB
 
-## 名称(book name)
-群星-十年经典成名好歌CD2[WAV分轨]【www.yinleku.cn音乐酷】.zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-651.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

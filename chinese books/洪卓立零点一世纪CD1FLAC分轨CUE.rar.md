@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%B4%AA%E5%8D%93%E7%AB%8B+%E9%9B%B6%E7%82%B9%E4%B8%80%E4%B8%96%E7%BA%AA+CD1+FLAC%E5%88%86%E8%BD%A8+CUE+.rar)
+# 洪卓立 零点一世纪 CD1 FLAC分轨 CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：355.2 MB
 
-## 名称(book name)
-洪卓立 零点一世纪 CD1 FLAC分轨 CUE .rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-355.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=13756%E3%80%81_english_The+MacGregor%27s+Lady_Grace+Burrowes_Sourcebooks+Casablanca.mobi)
+# english The MacGregor's Lady Grace Burrowes Sourcebooks Casablanca
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：687.6 KB
+- MD5：c1fdc7f2f6b0d85f9de139cf6aadc44c
 
-## 名称(book name)
-13756、_english_The MacGregor's Lady_Grace Burrowes_Sourcebooks Casablanca.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-c1fdc7f2f6b0d85f9de139cf6aadc44c
-
-## 大小(filesize)
-687.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=14419%E3%80%81_english_Miss+Woodley%27s+Kissing+Experiment_Jade+Lee+%5BLee%2C+Jade%5D_.mobi)
+# english Miss Woodley's Kissing Experiment Jade Lee
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：592 KB
+- MD5：5848daa61fbcf6d252d92a6e6de67a7c
 
-## 名称(book name)
-14419、_english_Miss Woodley's Kissing Experiment_Jade Lee [Lee, Jade]_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-5848daa61fbcf6d252d92a6e6de67a7c
-
-## 大小(filesize)
-592 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

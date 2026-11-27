@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=46982%E3%80%81_german_Rendezvous+mit+Rama_Clarke+Arthur+C._.fb2)
+# german Rendezvous mit Rama Clarke Arthur C
 
-## 下载密码(download password)
-8078
+- 语言：german
+- 格式：FB2
+- 大小：331.8 KB
 
-## 名称(book name)
-46982、_german_Rendezvous mit Rama_Clarke Arthur C._.fb2.fb2
-
-## 语言(language)
-german
-
-## MD5
-
-
-## 大小(filesize)
-331.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

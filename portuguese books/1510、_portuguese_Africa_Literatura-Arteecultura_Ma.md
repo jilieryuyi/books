@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=1510%E3%80%81_portuguese_Africa_+Literatura-Arte+e+cultura_Manuel+Ferreira_Africa+Editora.pdf)
+# portuguese Africa Literatura-Arte e cultura Manuel Ferreira Africa Editora
 
-## 下载密码(download password)
-8078
+- 语言：portuguese
+- 格式：PDF
+- 大小：15.8 MB
+- MD5：7839715113ef66a49bb20a2657632cbb
 
-## 名称(book name)
-1510、_portuguese_Africa_ Literatura-Arte e cultura_Manuel Ferreira_Africa Editora.pdf.pdf
-
-## 语言(language)
-portuguese
-
-## MD5
-7839715113ef66a49bb20a2657632cbb
-
-## 大小(filesize)
-15.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

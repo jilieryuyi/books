@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=beyond-2003-beyond%E8%B6%85%E8%B6%8Abeyond-dvd1-123456.rar)
+# beyond-2003-beyond超越beyond-dvd1-123456
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：RAR
+- 大小：5.2 GB
 
-## 名称(book name)
-beyond-2003-beyond超越beyond-dvd1-123456.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-5.2 GB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

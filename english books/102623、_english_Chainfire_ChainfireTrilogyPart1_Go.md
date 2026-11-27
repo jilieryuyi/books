@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=102623%E3%80%81_english_Chainfire_+Chainfire+Trilogy+Part+1_Goodkind+Terry__.fb2)
+# english Chainfire Chainfire Trilogy Part 1 Goodkind Terry
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：29.5 KB
 
-## 名称(book name)
-102623、_english_Chainfire_ Chainfire Trilogy Part 1_Goodkind Terry__.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-29.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

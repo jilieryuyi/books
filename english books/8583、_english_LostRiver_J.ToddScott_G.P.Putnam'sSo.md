@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8583%E3%80%81_english_Lost+River_J.+Todd+Scott+_G.P.+Putnam%27s+Sons.epub)
+# english Lost River J. Todd Scott G.P. Putnam's Sons
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：452.1 KB
+- MD5：b9a2ac33f2008dfd763a4d3aa68e7e51
 
-## 名称(book name)
-8583、_english_Lost River_J. Todd Scott _G.P. Putnam's Sons.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-b9a2ac33f2008dfd763a4d3aa68e7e51
-
-## 大小(filesize)
-452.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

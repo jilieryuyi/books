@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=1989%E7%9C%9F%E7%9A%84%E8%A7%81%E8%AF%81%E6%BC%94%E5%94%B1%E4%BC%9Akalaok.rar)
+# 1989真的见证演唱会kalaok
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：RAR
+- 大小：504.4 MB
 
-## 名称(book name)
-1989真的见证演唱会kalaok.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-504.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

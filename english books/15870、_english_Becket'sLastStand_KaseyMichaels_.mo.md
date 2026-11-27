@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=15870%E3%80%81_english_Becket%27s+Last+Stand_Kasey+Michaels_.mobi)
+# english Becket's Last Stand Kasey Michaels
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：369.1 KB
+- MD5：68d72c26bd68681c3ea327eb74d03a2a
 
-## 名称(book name)
-15870、_english_Becket's Last Stand_Kasey Michaels_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-68d72c26bd68681c3ea327eb74d03a2a
-
-## 大小(filesize)
-369.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

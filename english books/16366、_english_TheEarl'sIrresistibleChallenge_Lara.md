@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16366%E3%80%81_english_The+Earl%27s+Irresistible+Challenge_Lara+Temple_.mobi)
+# english The Earl's Irresistible Challenge Lara Temple
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：378.8 KB
+- MD5：893f1060621e884fe367634324784f06
 
-## 名称(book name)
-16366、_english_The Earl's Irresistible Challenge_Lara Temple_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-893f1060621e884fe367634324784f06
-
-## 大小(filesize)
-378.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

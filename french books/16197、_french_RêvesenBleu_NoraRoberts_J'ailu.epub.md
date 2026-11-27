@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=16197%E3%80%81_french_R%C3%AAves+en+Bleu_Nora+Roberts_J%27ai+lu.epub)
+# french Rêves en Bleu Nora Roberts J'ai lu
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：1 MB
+- MD5：b8924b17e763a219c86c8490e1e04d79
 
-## 名称(book name)
-16197、_french_Rêves en Bleu_Nora Roberts_J'ai lu.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-b8924b17e763a219c86c8490e1e04d79
-
-## 大小(filesize)
-1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

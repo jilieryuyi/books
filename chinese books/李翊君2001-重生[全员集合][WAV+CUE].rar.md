@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%9D%8E%E7%BF%8A%E5%90%9B2001-%E9%87%8D%E7%94%9F%5B%E5%85%A8%E5%91%98%E9%9B%86%E5%90%88%5D%5BWAV%2BCUE%5D.rar)
+# 李翊君2001-重生
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：371.4 MB
 
-## 名称(book name)
-李翊君2001-重生[全员集合][WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-371.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

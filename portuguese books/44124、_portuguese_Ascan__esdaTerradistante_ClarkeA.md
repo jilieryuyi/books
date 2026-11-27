@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=44124%E3%80%81_portuguese_As+can__es+da+Terra+distante_Clarke+Arthur+Charles_.fb2)
+# portuguese As can es da Terra distante Clarke Arthur Charles
 
-## 下载密码(download password)
-8078
+- 语言：portuguese
+- 格式：FB2
+- 大小：232.6 KB
 
-## 名称(book name)
-44124、_portuguese_As can__es da Terra distante_Clarke Arthur Charles_.fb2.fb2
-
-## 语言(language)
-portuguese
-
-## MD5
-
-
-## 大小(filesize)
-232.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

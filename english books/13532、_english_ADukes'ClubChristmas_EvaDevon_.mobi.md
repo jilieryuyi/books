@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13532%E3%80%81_english_A+Dukes%27+Club+Christmas_Eva+Devon_.mobi)
+# english A Dukes' Club Christmas Eva Devon
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：164.5 KB
+- MD5：f5275e40a1d99495eaf8fc58c7b91fce
 
-## 名称(book name)
-13532、_english_A Dukes' Club Christmas_Eva Devon_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-f5275e40a1d99495eaf8fc58c7b91fce
-
-## 大小(filesize)
-164.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-cdi_appl.vcd)
+# beyond-cdi appl.vcd.vcd
 
-## 下载密码(download password)
-1411
+- 语言：english
+- 格式：未知
+- 大小：78.8 KB
 
-## 名称(book name)
-beyond-cdi_appl.vcd.vcd
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-78.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

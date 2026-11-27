@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16798%E3%80%81_french__+la+rescousse_Edmond+Hamilton+%5BGregory%2C+Daryl%5D_Le+B%C3%A9lial%27.epub)
+# french la rescousse Edmond Hamilton Le Bélial'
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：3.4 MB
+- MD5：5e05433f637a857b17413917704f4f04
 
-## 名称(book name)
-16798、_french__ la rescousse_Edmond Hamilton [Gregory, Daryl]_Le Bélial'.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-5e05433f637a857b17413917704f4f04
-
-## 大小(filesize)
-3.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8764%E3%80%81_english_%2887th+Precinct+10%29+King_%27s+Ransom_Ed+Mcbain_OXFORD+UNIVERSITY+PRESS.fb2)
+# english King 's Ransom Ed Mcbain OXFORD UNIVERSITY PRESS
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：540.8 KB
+- MD5：3c052921df30438e0afcfe67b705b0d9
 
-## 名称(book name)
-8764、_english_(87th Precinct 10) King_'s Ransom_Ed Mcbain_OXFORD UNIVERSITY PRESS.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-3c052921df30438e0afcfe67b705b0d9
-
-## 大小(filesize)
-540.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

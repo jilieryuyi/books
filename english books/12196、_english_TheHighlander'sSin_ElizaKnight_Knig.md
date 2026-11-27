@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=12196%E3%80%81_english_The+Highlander%27s+Sin_Eliza+Knight_Knight+Media%2C+LLC.mobi)
+# english The Highlander's Sin Eliza Knight Knight Media LLC
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：405.1 KB
+- MD5：877cccf2f54c61aeb92d1061630834fb
 
-## 名称(book name)
-12196、_english_The Highlander's Sin_Eliza Knight_Knight Media, LLC.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-877cccf2f54c61aeb92d1061630834fb
-
-## 大小(filesize)
-405.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

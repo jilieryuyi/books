@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=692%E3%80%81_english_The+Duke%27s+Daughter_Sasha+Cottman_e-penguin.mobi)
+# english The Duke's Daughter Sasha Cottman e-penguin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：746.7 KB
+- MD5：7113b57b9a6b539adaa9a64fcb6aede3
 
-## 名称(book name)
-692、_english_The Duke's Daughter_Sasha Cottman_e-penguin.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-7113b57b9a6b539adaa9a64fcb6aede3
-
-## 大小(filesize)
-746.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

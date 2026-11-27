@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%82%93%E4%B8%BD%E5%90%9B%E6%AD%8C%E6%9B%B2%E7%B2%BE%E9%80%89%E4%B8%93%E8%BE%91-CD8%E5%AE%9D%E4%B8%BD%E9%87%91PolyGram%E7%89%88.rar)
+# 邓丽君歌曲精选专辑-CD8宝丽金PolyGram版
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：306.2 MB
 
-## 名称(book name)
-邓丽君歌曲精选专辑-CD8宝丽金PolyGram版.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-306.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

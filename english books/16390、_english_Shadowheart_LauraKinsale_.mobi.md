@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=16390%E3%80%81_english_Shadowheart_Laura+Kinsale_.mobi)
+# english Shadowheart Laura Kinsale
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：670.6 KB
+- MD5：606926b11db50b9480f99936f5d15e9f
 
-## 名称(book name)
-16390、_english_Shadowheart_Laura Kinsale_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-606926b11db50b9480f99936f5d15e9f
-
-## 大小(filesize)
-670.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

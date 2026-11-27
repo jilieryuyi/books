@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=Mastercam_X8%E6%95%B0%E6%8E%A7%E5%8A%A0%E5%B7%A5%E6%95%99%E7%A8%8B.pdf)
+# Mastercam X8数控加工教程
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：12.8 MB
 
-## 名称(book name)
-Mastercam_X8数控加工教程.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-12.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

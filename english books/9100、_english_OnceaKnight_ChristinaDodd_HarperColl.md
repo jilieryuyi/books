@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=9100%E3%80%81_english_Once+a+Knight_Christina+Dodd_HarperCollins.mobi)
+# english Once a Knight Christina Dodd HarperCollins
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：601.5 KB
+- MD5：c2bb9d57bf3f118e7f39803d1bf1f541
 
-## 名称(book name)
-9100、_english_Once a Knight_Christina Dodd_HarperCollins.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-c2bb9d57bf3f118e7f39803d1bf1f541
-
-## 大小(filesize)
-601.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

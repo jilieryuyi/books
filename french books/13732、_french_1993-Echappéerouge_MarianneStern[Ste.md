@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13732%E3%80%81_french_1993+-+Echapp%C3%A9e+rouge_Marianne+Stern+%5BStern%2C+Marianne%5D_Editions+Voy%27el.epub)
+# french 1993 - Echappée rouge Marianne Stern Editions Voy'el
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：650.4 KB
+- MD5：d001d86183583c2e5eb7c00217c06423
 
-## 名称(book name)
-13732、_french_1993 - Echappée rouge_Marianne Stern [Stern, Marianne]_Editions Voy'el.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-d001d86183583c2e5eb7c00217c06423
-
-## 大小(filesize)
-650.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

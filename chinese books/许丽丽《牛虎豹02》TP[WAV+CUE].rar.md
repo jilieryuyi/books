@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E8%AE%B8%E4%B8%BD%E4%B8%BD%E3%80%8A%E7%89%9B%E8%99%8E%E8%B1%B902%E3%80%8BTP%5BWAV%2BCUE%5D.rar)
+# 牛虎豹02
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：305.9 MB
 
-## 名称(book name)
-许丽丽《牛虎豹02》TP[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-305.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

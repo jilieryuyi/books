@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%8F%B6%E6%B4%9B%E6%B4%9B%E8%AE%B2%E6%95%85%E4%BA%8BFLAC.rar)
+# 叶洛洛讲故事FLAC
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：60 MB
 
-## 名称(book name)
-叶洛洛讲故事FLAC.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-60 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

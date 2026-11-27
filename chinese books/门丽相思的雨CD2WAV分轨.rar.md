@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%97%A8%E4%B8%BD+%E7%9B%B8%E6%80%9D%E7%9A%84%E9%9B%A8+CD2+WAV%E5%88%86%E8%BD%A8+.rar)
+# 门丽 相思的雨 CD2 WAV分轨
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：502.7 MB
 
-## 名称(book name)
-门丽 相思的雨 CD2 WAV分轨 .rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-502.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

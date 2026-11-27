@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16997%E3%80%81_english_Lord+of+Scoundrels_Loretta+Chase+%5BChase%2C+Loretta%5D_HarperCollins+e-books.mobi)
+# english Lord of Scoundrels Loretta Chase HarperCollins e-books
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：447.8 KB
+- MD5：536b15276c79e388858597b392bacb45
 
-## 名称(book name)
-16997、_english_Lord of Scoundrels_Loretta Chase [Chase, Loretta]_HarperCollins e-books.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-536b15276c79e388858597b392bacb45
-
-## 大小(filesize)
-447.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

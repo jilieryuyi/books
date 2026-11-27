@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=beyond-%E9%A6%99%E6%B8%AF%E5%AE%BD%E9%A2%91%E5%B9%BF%E5%91%8A_1.avi)
+# beyond-香港宽频广告 1.avi.avi
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：5 MB
 
-## 名称(book name)
-beyond-香港宽频广告_1.avi.avi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

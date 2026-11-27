@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=16277%E3%80%81_portuguese_Joana+d%27Arc_Mark+Twain_Editora+Best+Seller.pdf)
+# portuguese Joana d'Arc Mark Twain Editora Best Seller
 
-## 下载密码(download password)
-8078
+- 语言：portuguese
+- 格式：PDF
+- 大小：2 MB
+- MD5：341685e919680a2a2b13eb8aa9c49e8b
 
-## 名称(book name)
-16277、_portuguese_Joana d'Arc_Mark Twain_Editora Best Seller.pdf.pdf
-
-## 语言(language)
-portuguese
-
-## MD5
-341685e919680a2a2b13eb8aa9c49e8b
-
-## 大小(filesize)
-2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=204%E3%80%81_english_Miss+Devon%27s+Choice_Sally+Britton_.mobi)
+# english Miss Devon's Choice Sally Britton
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：396.8 KB
+- MD5：6ebda3e7ade3c37c41b81c7a1ad4b753
 
-## 名称(book name)
-204、_english_Miss Devon's Choice_Sally Britton_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-6ebda3e7ade3c37c41b81c7a1ad4b753
-
-## 大小(filesize)
-396.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

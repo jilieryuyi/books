@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%9B%BE%E9%BB%8E%E3%80%8A%E5%A4%B1%E8%90%BD%E7%9A%84%E7%88%B1%E3%80%8BFLAC%E6%95%B4%E8%BD%A8.rar)
+# 失落的爱
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：2.5 MB
 
-## 名称(book name)
-曾黎《失落的爱》FLAC整轨.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

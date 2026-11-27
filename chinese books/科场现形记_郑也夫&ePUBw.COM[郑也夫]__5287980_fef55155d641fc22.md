@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%A7%91%E5%9C%BA%E7%8E%B0%E5%BD%A2%E8%AE%B0_%E9%83%91%E4%B9%9F%E5%A4%AB+%26+ePUBw.COM+%5B%E9%83%91%E4%B9%9F%E5%A4%AB%5D__5287980_fef55155d641fc22c5a92331bf81e617.epub)
+# 科场现形记 郑也夫 & ePUBw.COM 5287980 fef55155d641fc22c5a92331bf81e617
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：853.3 KB
 
-## 名称(book name)
-科场现形记_郑也夫 & ePUBw.COM [郑也夫]__5287980_fef55155d641fc22c5a92331bf81e617.epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-853.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

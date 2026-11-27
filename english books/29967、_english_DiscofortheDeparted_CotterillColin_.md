@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=29967%E3%80%81_english_Disco+for+the+Departed_Cotterill+Colin_.fb2)
+# english Disco for the Departed Cotterill Colin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：205.1 KB
 
-## 名称(book name)
-29967、_english_Disco for the Departed_Cotterill Colin_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-205.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

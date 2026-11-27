@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=DTS%E6%B1%9F%E6%99%BA%E6%B0%91%E3%80%8A%E6%B5%8B%E9%9F%B3%E7%8E%8B-2%E3%80%8B%5BWAV%5D.zip)
+# 测音王-2
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：471.2 MB
 
-## 名称(book name)
-DTS江智民《测音王-2》[WAV].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-471.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

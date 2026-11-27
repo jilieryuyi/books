@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11390%E3%80%81_english_Cooking+with+Frank%27s+RedHot+Cayenne+Pepper+Sauce_Rachel+Rappaport+%5BRappaport%2C+Rachel%5D_Ulysses+Press.epub)
+# english Cooking with Frank's RedHot Cayenne Pepper Sauce Rachel Rappaport Ulysses Press
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：7.7 MB
+- MD5：7ba40ec9472a9e089b08749d4ff0de3c
 
-## 名称(book name)
-11390、_english_Cooking with Frank's RedHot Cayenne Pepper Sauce_Rachel Rappaport [Rappaport, Rachel]_Ulysses Press.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-7ba40ec9472a9e089b08749d4ff0de3c
-
-## 大小(filesize)
-7.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

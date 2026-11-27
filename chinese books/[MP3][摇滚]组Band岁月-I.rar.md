@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%5BMP3%5D%5B%E6%91%87%E6%BB%9A%5D%E7%BB%84Band%E5%B2%81%E6%9C%88-I.rar)
+# 组Band岁月-I
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：RAR
+- 大小：175.4 MB
 
-## 名称(book name)
-[MP3][摇滚]组Band岁月-I.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-175.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=4839%E3%80%81_polish_Granice+Szale%C5%84stwa_Kava+Alex_.fb2)
+# polish Granice Szaleństwa Kava Alex
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：1.2 MB
+- MD5：33cb026a007a28b547df5f6971037f69
 
-## 名称(book name)
-4839、_polish_Granice Szaleństwa_Kava Alex_.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-33cb026a007a28b547df5f6971037f69
-
-## 大小(filesize)
-1.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=1929%E3%80%81_english_Lady+Abigail%27s+Perfect+Match_Sophie+Barnes_.mobi)
+# english Lady Abigail's Perfect Match Sophie Barnes
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：267.3 KB
+- MD5：3f847c410179a6fec73192dd4a5d2e0b
 
-## 名称(book name)
-1929、_english_Lady Abigail's Perfect Match_Sophie Barnes_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-3f847c410179a6fec73192dd4a5d2e0b
-
-## 大小(filesize)
-267.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

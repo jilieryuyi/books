@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=3213%E3%80%81%E9%BE%8D%E7%9A%84%E5%8F%AF%E6%84%9B%E4%B8%83%E5%AD%90+-+%E5%85%A8%E4%B8%80%E5%8D%B7_%E4%B9%9D%E4%BA%95%E8%AB%92%E5%AD%90_volmoe.com.mobi)
+# 龍的可愛七子 - 全一卷 九井諒子 volmoe.com
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：MOBI
+- 大小：71.3 MB
 
-## 名称(book name)
-3213、龍的可愛七子 - 全一卷_九井諒子_volmoe.com.mobi.mobi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-71.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

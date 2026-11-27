@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=6114%E3%80%81_english_The+Golden+One_Peters+Elizabeth_.fb2)
+# english The Golden One Peters Elizabeth
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：381.6 KB
+- MD5：50a1df229eda04e1f765a5708df92e10
 
-## 名称(book name)
-6114、_english_The Golden One_Peters Elizabeth_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-50a1df229eda04e1f765a5708df92e10
-
-## 大小(filesize)
-381.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

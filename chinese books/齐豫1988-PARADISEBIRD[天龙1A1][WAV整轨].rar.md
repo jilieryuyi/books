@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%BD%90%E8%B1%AB1988-PARADISE+BIRD%5B%E5%A4%A9%E9%BE%991A1%5D%5BWAV%E6%95%B4%E8%BD%A8%5D.rar)
+# 齐豫1988-PARADISE BIRD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：291.6 MB
 
-## 名称(book name)
-齐豫1988-PARADISE BIRD[天龙1A1][WAV整轨].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-291.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

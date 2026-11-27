@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12630%E3%80%81_portuguese_Interseccionalidade+e+psicologia+feminista_Concei__o+Nogueira_.pdf)
+# portuguese Interseccionalidade e psicologia feminista Concei o Nogueira
 
-## 下载密码(download password)
-8078
+- 语言：portuguese
+- 格式：PDF
+- 大小：3.2 MB
+- MD5：b4b8837d1b7e77006191f8a802dcd680
 
-## 名称(book name)
-12630、_portuguese_Interseccionalidade e psicologia feminista_Concei__o Nogueira_.pdf.pdf
-
-## 语言(language)
-portuguese
-
-## MD5
-b4b8837d1b7e77006191f8a802dcd680
-
-## 大小(filesize)
-3.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

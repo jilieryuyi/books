@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=17106%E3%80%81_english_Blackthorne%27s+Bride_Joan+Johnston_Dell.mobi)
+# english Blackthorne's Bride Joan Johnston Dell
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：745.8 KB
+- MD5：9b18a63700154bb01b0fa47e9427a075
 
-## 名称(book name)
-17106、_english_Blackthorne's Bride_Joan Johnston_Dell.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-9b18a63700154bb01b0fa47e9427a075
-
-## 大小(filesize)
-745.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

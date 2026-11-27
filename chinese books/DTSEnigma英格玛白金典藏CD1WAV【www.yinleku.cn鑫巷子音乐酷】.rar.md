@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS+Enigma+%E8%8B%B1%E6%A0%BC%E7%8E%9B+%E7%99%BD%E9%87%91%E5%85%B8%E8%97%8F+CD1+WAV+%E3%80%90www.yinleku.cn%E9%91%AB%E5%B7%B7%E5%AD%90%E9%9F%B3%E4%B9%90%E9%85%B7%E3%80%91.rar)
+# DTS Enigma 英格玛 白金典藏 CD1 WAV www.yinleku.cn鑫巷子音乐酷
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：627.8 MB
 
-## 名称(book name)
-DTS Enigma 英格玛 白金典藏 CD1 WAV 【www.yinleku.cn鑫巷子音乐酷】.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-627.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

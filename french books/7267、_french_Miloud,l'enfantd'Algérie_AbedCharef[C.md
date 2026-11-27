@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7267%E3%80%81_french_Miloud%2C+l%27enfant+d%27Alg%C3%A9rie_Abed+Charef+%5BCharef%2C+Abed%5D_L%27Aube.epub)
+# french Miloud l'enfant d'Algérie Abed Charef L'Aube
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：263.2 KB
+- MD5：8f3a4635cbdb09cb07c8b8c1d484a317
 
-## 名称(book name)
-7267、_french_Miloud, l'enfant d'Algérie_Abed Charef [Charef, Abed]_L'Aube.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-8f3a4635cbdb09cb07c8b8c1d484a317
-
-## 大小(filesize)
-263.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

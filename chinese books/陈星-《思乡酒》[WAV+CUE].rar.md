@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%99%88%E6%98%9F+-%E3%80%8A%E6%80%9D%E4%B9%A1%E9%85%92%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# 思乡酒
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：291.1 MB
 
-## 名称(book name)
-陈星 -《思乡酒》[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-291.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

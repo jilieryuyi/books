@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=4819%E3%80%81_english_The+Mysterious+Benedict+Society+and+the+Prisoner%27s+Dilemma_STEWART%2C+TRENTON+LEE_Chicken+House.epub)
+# english The Mysterious Benedict Society and the Prisoner's Dilemma STEWART TRENTON LEE Chicken House
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：5.4 MB
+- MD5：18af6090cc159ba5578832af413f1dd8
 
-## 名称(book name)
-4819、_english_The Mysterious Benedict Society and the Prisoner's Dilemma_STEWART, TRENTON LEE_Chicken House.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-18af6090cc159ba5578832af413f1dd8
-
-## 大小(filesize)
-5.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

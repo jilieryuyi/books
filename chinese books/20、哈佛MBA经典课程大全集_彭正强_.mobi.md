@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=20%E3%80%81%E5%93%88%E4%BD%9BMBA%E7%BB%8F%E5%85%B8%E8%AF%BE%E7%A8%8B%E5%A4%A7%E5%85%A8%E9%9B%86_%E5%BD%AD%E6%AD%A3%E5%BC%BA_.mobi)
+# 哈佛MBA经典课程大全集 彭正强
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：MOBI
+- 大小：1.7 MB
 
-## 名称(book name)
-20、哈佛MBA经典课程大全集_彭正强_.mobi.mobi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

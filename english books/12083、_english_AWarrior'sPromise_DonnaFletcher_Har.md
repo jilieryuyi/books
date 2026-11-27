@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=12083%E3%80%81_english_A+Warrior%27s+Promise_Donna+Fletcher_HarperCollins+US.mobi)
+# english A Warrior's Promise Donna Fletcher HarperCollins US
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：672.4 KB
+- MD5：ca6e632e4bfd8ac59076a24cd18b120d
 
-## 名称(book name)
-12083、_english_A Warrior's Promise_Donna Fletcher_HarperCollins US.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-ca6e632e4bfd8ac59076a24cd18b120d
-
-## 大小(filesize)
-672.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

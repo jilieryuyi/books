@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=15191%E3%80%81_english_Princess+in+Love_Julianne+MacLean_St.+Martin%27s+Press.mobi)
+# english Princess in Love Julianne MacLean St. Martin's Press
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：513 KB
+- MD5：5e0e99d096eaa9211053d8f0855d72e2
 
-## 名称(book name)
-15191、_english_Princess in Love_Julianne MacLean_St. Martin's Press.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-5e0e99d096eaa9211053d8f0855d72e2
-
-## 大小(filesize)
-513 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

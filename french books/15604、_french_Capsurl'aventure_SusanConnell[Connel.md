@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=15604%E3%80%81_french_Cap+sur+l%27aventure_Susan+Connell+%5BConnell%2C+Susan%5D_Presses+de+la+Cit%C3%A9.epub)
+# french Cap sur l'aventure Susan Connell Presses de la Cité
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：189.9 KB
+- MD5：a70f4d2ac6f21ff87992ba9a3d748370
 
-## 名称(book name)
-15604、_french_Cap sur l'aventure_Susan Connell [Connell, Susan]_Presses de la Cité.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-a70f4d2ac6f21ff87992ba9a3d748370
-
-## 大小(filesize)
-189.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=13195%E3%80%81_spanish_Mi+Ultimo+Adios_Rizal+Jos%C3%A9_.fb2)
+# spanish MiUltimoAdios RizalJosé
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：762.1 KB
 
-## 名称(book name)
-13195、_spanish_Mi Ultimo Adios_Rizal José_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-
-
-## 大小(filesize)
-762.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

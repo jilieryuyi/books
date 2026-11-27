@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E6%96%87%E7%AB%A02004%E3%80%8A%E9%9F%B3%E4%B9%90%E6%96%87%E7%AB%A0II%E3%80%8B%5BFLAC%2BCUE%5D.rar)
+# 音乐文章II
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：453.9 MB
 
-## 名称(book name)
-文章2004《音乐文章II》[FLAC+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-453.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

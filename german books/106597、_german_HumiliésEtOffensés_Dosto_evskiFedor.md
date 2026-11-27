@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=106597%E3%80%81_german_Humili%C3%A9s+Et+Offens%C3%A9s_Dosto_evski+Fedor+Mikha_lovitch_.fb2)
+# german Humiliés Et Offensés Dosto evski Fedor Mikha lovitch
 
-## 下载密码(download password)
-8078
+- 语言：german
+- 格式：FB2
+- 大小：306.9 KB
 
-## 名称(book name)
-106597、_german_Humiliés Et Offensés_Dosto_evski Fedor Mikha_lovitch_.fb2.fb2
-
-## 语言(language)
-german
-
-## MD5
-
-
-## 大小(filesize)
-306.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10149%E3%80%81_french_Les+Nuits+de+l%27aviateur_Philippe+Curval+%5BCurval%2C+Philippe%5D_Editions+La+Volte.epub)
+# french Les Nuits de l'aviateur Philippe Curval Editions La Volte
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：551.7 KB
+- MD5：5a8d5d267649283a5fdb42457323cf21
 
-## 名称(book name)
-10149、_french_Les Nuits de l'aviateur_Philippe Curval [Curval, Philippe]_Editions La Volte.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-5a8d5d267649283a5fdb42457323cf21
-
-## 大小(filesize)
-551.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%99%B6%E9%92%B0%E7%8E%89%E3%80%8A%E5%9B%A0%E4%B8%BA%E7%88%B1%E4%BD%A0%E3%80%8BWAV.7z)
+# 因为爱你
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：7Z
+- 大小：462.8 MB
 
-## 名称(book name)
-陶钰玉《因为爱你》WAV.7z.7z
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-462.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS+%E6%9D%8E%E6%80%9D%E6%80%9D+%E5%8D%B7%E7%8F%A0%E5%B8%98+WAV+.zip)
+# DTS 李思思 卷珠帘 WAV
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：529.2 MB
 
-## 名称(book name)
-DTS 李思思 卷珠帘 WAV .zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-529.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

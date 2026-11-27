@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=14590%E3%80%81_french_++Nuit+Magique+Tome+2++Nuit+d%27%C3%A9t%C3%A9_Laur%27+El++_.epub)
+# french Nuit Magique Tome 2 Nuit d'été Laur' El
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：449.8 KB
+- MD5：b1e17ef9636f93d75e920aafa36c0ffd
 
-## 名称(book name)
-14590、_french_  Nuit Magique Tome 2  Nuit d'été_Laur' El  _.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-b1e17ef9636f93d75e920aafa36c0ffd
-
-## 大小(filesize)
-449.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

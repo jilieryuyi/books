@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=1185%E3%80%81%E6%96%AF%E5%A4%A7%E6%9E%97%E6%88%98%E4%BA%89_ROBERTS_.pdf)
+# 斯大林战争 ROBERTS
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：172.2 MB
 
-## 名称(book name)
-1185、斯大林战争_ROBERTS_.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-172.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=Excel_2010_%E4%BC%9A%E8%AE%A1%E7%94%B5%E7%AE%97%E5%8C%96%E5%85%A5%E9%97%A8%E4%B8%8E%E5%AE%9E%E6%88%98%E4%BD%93%E9%AA%8C.pdf)
+# Excel 2010 会计电算化入门与实战体验
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：37.6 MB
 
-## 名称(book name)
-Excel_2010_会计电算化入门与实战体验.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-37.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

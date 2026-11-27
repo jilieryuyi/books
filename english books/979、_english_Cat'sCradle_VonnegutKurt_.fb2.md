@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=979%E3%80%81_english_Cat%27s+Cradle_Vonnegut+Kurt_.fb2)
+# english Cat's Cradle Vonnegut Kurt
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：328.4 KB
+- MD5：40204241a62b08f6f33b89952d85e71a
 
-## 名称(book name)
-979、_english_Cat's Cradle_Vonnegut Kurt_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-40204241a62b08f6f33b89952d85e71a
-
-## 大小(filesize)
-328.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=17037%E3%80%81_english_Lover%27s+Knot_Louise+Clark_ePublishing+Works%21.mobi)
+# english Lover's Knot Louise Clark ePublishing Works!
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：599.2 KB
+- MD5：ddee9c69f6ee148a6c5271ec0ae0334c
 
-## 名称(book name)
-17037、_english_Lover's Knot_Louise Clark_ePublishing Works!.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-ddee9c69f6ee148a6c5271ec0ae0334c
-
-## 大小(filesize)
-599.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

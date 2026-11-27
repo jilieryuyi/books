@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%98%BF%E6%96%AF%E6%BB%A1+%E9%9B%AA%E5%9F%9F%E6%83%85+DSD+WAV%E6%95%B4%E8%BD%A8+..rar)
+# 阿斯满 雪域情 DSD WAV整轨
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：429.4 MB
 
-## 名称(book name)
-阿斯满 雪域情 DSD WAV整轨 ..rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-429.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

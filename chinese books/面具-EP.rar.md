@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%9D%A2%E5%85%B7+-+EP.rar)
+# 面具 - EP
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：44.3 MB
 
-## 名称(book name)
-面具 - EP.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-44.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

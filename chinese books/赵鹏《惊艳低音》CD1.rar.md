@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E8%B5%B5%E9%B9%8F%E3%80%8A%E6%83%8A%E8%89%B3%E4%BD%8E%E9%9F%B3%E3%80%8BCD1.rar)
+# 惊艳低音
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：438.4 MB
 
-## 名称(book name)
-赵鹏《惊艳低音》CD1.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-438.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

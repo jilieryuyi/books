@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E8%A5%BF%E9%83%A8%E8%B1%AA%E7%88%BDDJCD3%5BWAV%2BCUE%5D.zip)
+# 西部豪爽DJCD3
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：727.9 MB
 
-## 名称(book name)
-西部豪爽DJCD3[WAV+CUE].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-727.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

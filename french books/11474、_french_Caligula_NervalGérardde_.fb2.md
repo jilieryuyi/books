@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=11474%E3%80%81_french_Caligula_Nerval+G%C3%A9rard+de_.fb2)
+# french Caligula Nerval Gérard de
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：531.1 KB
+- MD5：22213a3ec071422afbe6af260ac8ea3c
 
-## 名称(book name)
-11474、_french_Caligula_Nerval Gérard de_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-22213a3ec071422afbe6af260ac8ea3c
-
-## 大小(filesize)
-531.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

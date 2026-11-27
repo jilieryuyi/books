@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=DTS-%E5%8F%91%E7%83%A7%E9%87%91%E5%97%93%E5%AD%90-HIFI%E7%BB%9D%E4%BD%B3%E4%BA%BA%E5%A3%B03CD2%5BWAV%E5%88%86%E8%BD%A8%5D.zip)
+# DTS-发烧金嗓子-HIFI绝佳人声3CD2
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：632.6 MB
 
-## 名称(book name)
-DTS-发烧金嗓子-HIFI绝佳人声3CD2[WAV分轨].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-632.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

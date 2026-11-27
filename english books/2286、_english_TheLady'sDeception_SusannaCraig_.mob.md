@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2286%E3%80%81_english_The+Lady%27s+Deception_Susanna+Craig_.mobi)
+# english The Lady's Deception Susanna Craig
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：1.2 MB
+- MD5：8a93cefc5b3cd646bbaa7dbbfeda85a3
 
-## 名称(book name)
-2286、_english_The Lady's Deception_Susanna Craig_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-8a93cefc5b3cd646bbaa7dbbfeda85a3
-
-## 大小(filesize)
-1.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

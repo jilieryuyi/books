@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=84022%E3%80%81_russian_%D0%9B%D0%95%D0%93%D0%95%D0%9D%D0%94%D0%AB+%D0%98+%D0%A1%D0%9A%D0%90%D0%97%D0%90%D0%9D%D0%98%D0%AF+%D0%9A%D0%A0%D0%AB%D0%9C%D0%90__.fb2)
+# ЛЕГЕНДЫ И СКАЗАНИЯ КРЫМА
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：276.4 KB
 
-## 名称(book name)
-84022、_russian_ЛЕГЕНДЫ И СКАЗАНИЯ КРЫМА__.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-276.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=6410%E3%80%81_english_Lady+Eleanor%27s+Seventh+Suitor_Anna+Bradley_.mobi)
+# english Lady Eleanor's Seventh Suitor Anna Bradley
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：555 KB
+- MD5：bf64645db39cf1df4cab208c82457b34
 
-## 名称(book name)
-6410、_english_Lady Eleanor's Seventh Suitor_Anna Bradley_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-bf64645db39cf1df4cab208c82457b34
-
-## 大小(filesize)
-555 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

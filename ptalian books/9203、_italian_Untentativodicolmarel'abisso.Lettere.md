@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9203%E3%80%81_italian_Un+tentativo+di+colmare+l%27abisso.+Lettere+1968-1996_Sergio+Quinzio+Guido+Ceronetti_.epub)
+# italian Un tentativo di colmare l'abisso. Lettere 1968-1996 Sergio Quinzio Guido Ceronetti
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：EPUB
+- 大小：1.9 MB
+- MD5：4361becea2ed0fc35a2ae233566f0575
 
-## 名称(book name)
-9203、_italian_Un tentativo di colmare l'abisso. Lettere 1968-1996_Sergio Quinzio Guido Ceronetti_.epub.epub
-
-## 语言(language)
-ptalian
-
-## MD5
-4361becea2ed0fc35a2ae233566f0575
-
-## 大小(filesize)
-1.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

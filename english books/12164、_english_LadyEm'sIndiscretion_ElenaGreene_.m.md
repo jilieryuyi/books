@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=12164%E3%80%81_english_Lady+Em%27s+Indiscretion_Elena+Greene_.mobi)
+# english Lady Em's Indiscretion Elena Greene
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：148.2 KB
+- MD5：39da32a732dcfa7e4c8fe912f7d632d2
 
-## 名称(book name)
-12164、_english_Lady Em's Indiscretion_Elena Greene_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-39da32a732dcfa7e4c8fe912f7d632d2
-
-## 大小(filesize)
-148.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

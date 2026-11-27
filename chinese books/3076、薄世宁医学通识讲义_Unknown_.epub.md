@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=3076%E3%80%81%E8%96%84%E4%B8%96%E5%AE%81%E5%8C%BB%E5%AD%A6%E9%80%9A%E8%AF%86%E8%AE%B2%E4%B9%89_Unknown_.epub)
+# 薄世宁医学通识讲义 Unknown
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：8.9 MB
 
-## 名称(book name)
-3076、薄世宁医学通识讲义_Unknown_.epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-8.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

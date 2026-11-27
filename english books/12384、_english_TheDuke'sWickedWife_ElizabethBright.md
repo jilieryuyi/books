@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12384%E3%80%81_english_The+Duke%27s+Wicked+Wife_Elizabeth+Bright_.mobi)
+# english The Duke's Wicked Wife Elizabeth Bright
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：528.3 KB
+- MD5：b676f503e584235787cc417fc54da164
 
-## 名称(book name)
-12384、_english_The Duke's Wicked Wife_Elizabeth Bright_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-b676f503e584235787cc417fc54da164
-
-## 大小(filesize)
-528.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

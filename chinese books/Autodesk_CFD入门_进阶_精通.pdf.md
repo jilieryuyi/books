@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=Autodesk_CFD%E5%85%A5%E9%97%A8_%E8%BF%9B%E9%98%B6_%E7%B2%BE%E9%80%9A.pdf)
+# Autodesk CFD入门 进阶 精通
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：144.6 MB
 
-## 名称(book name)
-Autodesk_CFD入门_进阶_精通.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-144.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

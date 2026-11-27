@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16452%E3%80%81_english_Cherished+Protector+of+Her+Heart_Laurel+O%27Donnell_.mobi)
+# english Cherished Protector of Her Heart Laurel O'Donnell
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：460.9 KB
+- MD5：463f7b9ee7eb1f212739246d2b97cf60
 
-## 名称(book name)
-16452、_english_Cherished Protector of Her Heart_Laurel O'Donnell_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-463f7b9ee7eb1f212739246d2b97cf60
-
-## 大小(filesize)
-460.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

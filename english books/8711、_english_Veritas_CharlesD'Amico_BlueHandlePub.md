@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=8711%E3%80%81_english_Veritas_Charles+D%27Amico+_Blue+Handle+Publishing.epub)
+# english Veritas Charles D'Amico Blue Handle Publishing
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：288 KB
+- MD5：09ead866eb074ec21572dd61875fe376
 
-## 名称(book name)
-8711、_english_Veritas_Charles D'Amico _Blue Handle Publishing.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-09ead866eb074ec21572dd61875fe376
-
-## 大小(filesize)
-288 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

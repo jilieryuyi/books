@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%99%88%E7%91%9E+%E7%88%B1%E7%9D%80%E4%BD%A0%E6%9C%80%E5%A5%BD+%5BDTS+%2BWAV%5D.rar)
+# 陈瑞 爱着你最好
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：510.1 MB
 
-## 名称(book name)
-陈瑞 爱着你最好 [DTS +WAV].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-510.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

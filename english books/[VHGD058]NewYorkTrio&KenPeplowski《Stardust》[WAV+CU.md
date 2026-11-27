@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%5BVHGD058%5D+New+York+Trio+%26+Ken+Peplowski%E3%80%8AStardust%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# Stardust
 
-## 下载密码(download password)
-1866
+- 语言：english
+- 格式：RAR
+- 大小：448 MB
 
-## 名称(book name)
-[VHGD058] New York Trio & Ken Peplowski《Stardust》[WAV+CUE].rar.rar
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-448 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1861%E3%80%81_english_Devin%27s+Dilemma_Simone+Beaudelaire_.mobi)
+# english Devin's Dilemma Simone Beaudelaire
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：367.4 KB
+- MD5：113a821b3d0bd2b7c372af7c2a6278b9
 
-## 名称(book name)
-1861、_english_Devin's Dilemma_Simone Beaudelaire_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-113a821b3d0bd2b7c372af7c2a6278b9
-
-## 大小(filesize)
-367.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

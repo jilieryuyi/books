@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%B8%8C%E6%8B%89%E9%87%8C-%E6%9B%BC%E7%89%B9%E5%B0%94%E7%9A%84%E5%8D%8F%E5%95%86-Hilary+Mantel%E2%80%99s+Negotiations_+A+new+historicist+approach+to+the+reconstruction+of+Thomas+Cromwell_Xi-hua+Meng__2380424_5557fb20d16a313923785e0858662af0.pdf)
+# 希拉里-曼特尔的协商-Hilary Mantel’s Negotiations A new historicist approach to the reconstruction of Thomas Cromwell Xi-hua Meng 2380424 5557fb20d16a313923785e0858662af0
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：3.5 MB
 
-## 名称(book name)
-希拉里-曼特尔的协商-Hilary Mantel’s Negotiations_ A new historicist approach to the reconstruction of Thomas Cromwell_Xi-hua Meng__2380424_5557fb20d16a313923785e0858662af0.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-3.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

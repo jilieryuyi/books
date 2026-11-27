@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E8%87%B3%E5%B0%8A%E6%9E%81%E5%93%81%E8%AF%95%E9%9F%B3%E5%A4%A9%E7%A2%9F%E3%80%8A24K%E9%87%91%E8%80%B3%E6%9C%B5-%E5%8F%91%E7%83%A7%E8%80%81%E6%AD%8C%E7%AF%87+3CD%E3%80%8B%5BWAV%2BCUE%5DCD3.rar)
+# 24K金耳朵-发烧老歌篇 3CD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：460.1 MB
 
-## 名称(book name)
-至尊极品试音天碟《24K金耳朵-发烧老歌篇 3CD》[WAV+CUE]CD3.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-460.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7122%E3%80%81_english_Stolen_Armstrong+Kelley_.fb2)
+# english Stolen Armstrong Kelley
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：3 MB
+- MD5：429bc74bed8dce47d89c84a6d5ffcd5a
 
-## 名称(book name)
-7122、_english_Stolen_Armstrong Kelley_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-429bc74bed8dce47d89c84a6d5ffcd5a
-
-## 大小(filesize)
-3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

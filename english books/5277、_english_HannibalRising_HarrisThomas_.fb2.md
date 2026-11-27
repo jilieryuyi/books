@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=5277%E3%80%81_english_Hannibal+Rising_Harris+Thomas_.fb2)
+# english Hannibal Rising Harris Thomas
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：1.1 MB
+- MD5：c02c1d5784f86d0ec4b711f58418b048
 
-## 名称(book name)
-5277、_english_Hannibal Rising_Harris Thomas_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-c02c1d5784f86d0ec4b711f58418b048
-
-## 大小(filesize)
-1.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

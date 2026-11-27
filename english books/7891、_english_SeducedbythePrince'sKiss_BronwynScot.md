@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7891%E3%80%81_english_Seduced+by+the+Prince%27s+Kiss_Bronwyn+Scott_Harlequin.mobi)
+# english Seduced by the Prince's Kiss Bronwyn Scott Harlequin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：362.7 KB
+- MD5：25bb58b874fb405148595c277c58b8a3
 
-## 名称(book name)
-7891、_english_Seduced by the Prince's Kiss_Bronwyn Scott_Harlequin.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-25bb58b874fb405148595c277c58b8a3
-
-## 大小(filesize)
-362.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

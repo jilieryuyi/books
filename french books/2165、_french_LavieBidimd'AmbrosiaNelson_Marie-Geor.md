@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2165%E3%80%81_french_La+vie+Bidim+d%27Ambrosia+Nelson_Marie-George+Thebia+%5BThebia%2C+Marie-George%5D_L%27Harmattan.epub)
+# french La vie Bidim d'Ambrosia Nelson Marie-George Thebia L'Harmattan
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：749.2 KB
+- MD5：af0d61f598b629ee08e0ad56b78a533b
 
-## 名称(book name)
-2165、_french_La vie Bidim d'Ambrosia Nelson_Marie-George Thebia [Thebia, Marie-George]_L'Harmattan.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-af0d61f598b629ee08e0ad56b78a533b
-
-## 大小(filesize)
-749.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

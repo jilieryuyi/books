@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=14589%E3%80%81_french_Nuit+Magique-T1.5-Caramel+%26+Chocolat_EL%2C+LAUR%27+%5BEL%2C+LAUR%5D_.epub)
+# french Nuit Magique-T1.5-Caramel & Chocolat EL LAUR'
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：234.4 KB
+- MD5：13ed91e272dbea1a4a1d049fa721284d
 
-## 名称(book name)
-14589、_french_Nuit Magique-T1.5-Caramel & Chocolat_EL, LAUR' [EL, LAUR]_.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-13ed91e272dbea1a4a1d049fa721284d
-
-## 大小(filesize)
-234.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

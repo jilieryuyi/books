@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=33922%E3%80%81_french_Les+rivi%C3%A8res+pourpres_Grang%C3%A9+Jean-Christophe_.fb2)
+# french Les rivières pourpres Grangé Jean-Christophe
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：285.4 KB
 
-## 名称(book name)
-33922、_french_Les rivières pourpres_Grangé Jean-Christophe_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-
-
-## 大小(filesize)
-285.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

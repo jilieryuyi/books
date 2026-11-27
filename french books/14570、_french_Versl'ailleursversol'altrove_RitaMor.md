@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=14570%E3%80%81_french_Vers+l%27ailleurs+verso+l%27altrove_Rita+Morandi+%5BMorandi%2C+Rita%5D_L%27Harmattan.epub)
+# french Vers l'ailleurs verso l'altrove Rita Morandi L'Harmattan
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：678.3 KB
+- MD5：edb2a983fc8d3bec9ba636f69516e78a
 
-## 名称(book name)
-14570、_french_Vers l'ailleurs verso l'altrove_Rita Morandi [Morandi, Rita]_L'Harmattan.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-edb2a983fc8d3bec9ba636f69516e78a
-
-## 大小(filesize)
-678.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

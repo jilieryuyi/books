@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7495%E3%80%81_english_Lady+Theodora%27s+Christmas+Wish_Arietta+Richmond_.mobi)
+# english Lady Theodora's Christmas Wish Arietta Richmond
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：1.4 MB
+- MD5：4acc8b46ab709081b2d1a347aeebfd9c
 
-## 名称(book name)
-7495、_english_Lady Theodora's Christmas Wish_Arietta Richmond_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-4acc8b46ab709081b2d1a347aeebfd9c
-
-## 大小(filesize)
-1.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

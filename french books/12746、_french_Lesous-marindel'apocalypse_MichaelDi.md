@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=12746%E3%80%81_french_Le+sous-marin+de+l%27apocalypse_Michael+Dimercurio_.epub)
+# french Le sous-marin de l'apocalypse Michael Dimercurio
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：493.6 KB
+- MD5：355ad8a99c828141eab65bcef55da479
 
-## 名称(book name)
-12746、_french_Le sous-marin de l'apocalypse_Michael Dimercurio_.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-355ad8a99c828141eab65bcef55da479
-
-## 大小(filesize)
-493.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

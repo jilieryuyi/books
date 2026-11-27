@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=9048%E3%80%81_english_The+Rogue%27s+Wager_Christi+Caldwell_Montlake+Romance.mobi)
+# english The Rogue's Wager Christi Caldwell Montlake Romance
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：605.5 KB
+- MD5：770a0a905d61a4d80d6ef0c1a148f4db
 
-## 名称(book name)
-9048、_english_The Rogue's Wager_Christi Caldwell_Montlake Romance.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-770a0a905d61a4d80d6ef0c1a148f4db
-
-## 大小(filesize)
-605.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

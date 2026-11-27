@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=40003%E3%80%81_english_Jedi+Quest+1_+The+Way+of+the+Apprentice_Watson+Jude__.fb2)
+# english Jedi Quest 1 The Way of the Apprentice Watson Jude
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：580 KB
 
-## 名称(book name)
-40003、_english_Jedi Quest 1_ The Way of the Apprentice_Watson Jude__.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-580 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

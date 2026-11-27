@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-%E5%BC%A0%E7%8E%AE%E4%BC%BD%E3%80%8A%E6%97%A0%E6%83%85%E4%BC%BD%E9%9F%B3%E3%80%8B2CD1.zip)
+# 无情伽音
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：664.7 MB
 
-## 名称(book name)
-DTS-张玮伽《无情伽音》2CD1.zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-664.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

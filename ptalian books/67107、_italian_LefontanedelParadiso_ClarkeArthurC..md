@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=67107%E3%80%81_italian_Le+fontane+del+Paradiso_Clarke+Arthur+C._.fb2)
+# italian Le fontane del Paradiso Clarke Arthur C
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：FB2
+- 大小：191.3 KB
 
-## 名称(book name)
-67107、_italian_Le fontane del Paradiso_Clarke Arthur C._.fb2.fb2
-
-## 语言(language)
-ptalian
-
-## MD5
-
-
-## 大小(filesize)
-191.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13537%E3%80%81_english_The+Duke%27s+Inconvenient+Bride_Eva+Grace_.mobi)
+# english The Duke's Inconvenient Bride Eva Grace
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：273.8 KB
+- MD5：b5b4e3420902432b6bf37de216a1b7ff
 
-## 名称(book name)
-13537、_english_The Duke's Inconvenient Bride_Eva Grace_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-b5b4e3420902432b6bf37de216a1b7ff
-
-## 大小(filesize)
-273.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

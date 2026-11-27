@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=5733%E3%80%81_german_Stella_Peter+Wyden_Steidl.mobi)
+# german Stella Peter Wyden Steidl
 
-## 下载密码(download password)
-8078
+- 语言：german
+- 格式：MOBI
+- 大小：611.1 KB
+- MD5：a00a5df974371f3f2dac6948bbe8691b
 
-## 名称(book name)
-5733、_german_Stella_Peter Wyden_Steidl.mobi.mobi
-
-## 语言(language)
-german
-
-## MD5
-a00a5df974371f3f2dac6948bbe8691b
-
-## 大小(filesize)
-611.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

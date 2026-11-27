@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E8%8E%AB%E6%96%87%E8%94%9A1993-KAREN%5B%E9%A6%99%E6%B8%AF%5D%5BWAV%E6%95%B4%E8%BD%A8%5D.rar)
+# 莫文蔚1993-KAREN
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：298.2 MB
 
-## 名称(book name)
-莫文蔚1993-KAREN[香港][WAV整轨].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-298.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

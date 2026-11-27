@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=6570%E3%80%81_spanish_El+Laberinto_Mosse+Kate_.fb2)
+# spanish ElLaberinto MosseKate
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：1.8 MB
 
-## 名称(book name)
-6570、_spanish_El Laberinto_Mosse Kate_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-5f767fc37a9f7e0a9afa96e83254aef8
-
-## 大小(filesize)
-1.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

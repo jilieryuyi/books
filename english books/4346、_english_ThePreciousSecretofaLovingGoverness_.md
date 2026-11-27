@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4346%E3%80%81_english_The+Precious+Secret+of+a+Loving+Governess_Abigail+Agar_.mobi)
+# english The Precious Secret of a Loving Governess Abigail Agar
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：645.3 KB
+- MD5：b802ce28b19b0a05e844e907ffb3bdef
 
-## 名称(book name)
-4346、_english_The Precious Secret of a Loving Governess_Abigail Agar_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-b802ce28b19b0a05e844e907ffb3bdef
-
-## 大小(filesize)
-645.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

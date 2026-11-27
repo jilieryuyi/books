@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=8372%E3%80%81_polish_Wybra%C5%84cy+bog%C3%B3w_Ziemkiewicz+Rafa_+A._.fb2)
+# polish Wybrańcy bogów Ziemkiewicz Rafa A
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：610.6 KB
+- MD5：72865c32ac7dba62e3d7779e4b0a0bf9
 
-## 名称(book name)
-8372、_polish_Wybrańcy bogów_Ziemkiewicz Rafa_ A._.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-72865c32ac7dba62e3d7779e4b0a0bf9
-
-## 大小(filesize)
-610.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

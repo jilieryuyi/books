@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=10505%E3%80%81_english_Water%27s+Edge_G+R+Jordan+_G+R+Jordan.epub)
+# english Water's Edge G R Jordan G R Jordan
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：794 KB
+- MD5：4e10b12ddd47ae3e8aad9f52f461f1dc
 
-## 名称(book name)
-10505、_english_Water's Edge_G R Jordan _G R Jordan.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-4e10b12ddd47ae3e8aad9f52f461f1dc
-
-## 大小(filesize)
-794 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

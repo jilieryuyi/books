@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4324%E3%80%81_english_Highlander%27s+Perilous+Love_Adamina+Young_.mobi)
+# english Highlander's Perilous Love Adamina Young
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：289.5 KB
+- MD5：4f6088d334e609f1e5c7030e7a9116ac
 
-## 名称(book name)
-4324、_english_Highlander's Perilous Love_Adamina Young_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-4f6088d334e609f1e5c7030e7a9116ac
-
-## 大小(filesize)
-289.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

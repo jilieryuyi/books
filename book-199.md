@@ -1,4 +1,3 @@
-[下载地址](https://voluble-croquembouche-d321dc.netlify.app)
 ````
 1、56255、_russian_Плыви Человек!_Брэдбери Рэй_.fb2__pilimi-zlib-0-119999
 2、56256、_russian_Бремя пророка_Амнуэль Песах_.fb2__pilimi-zlib-0-119999

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%83%91%E6%99%BA%E5%8C%962008-%E7%8F%8D%E8%97%8F%E7%89%88+2CD%5BEQ+Music%5D%5BWAV%E6%95%B4%E8%BD%A8%5D.rar)
+# 郑智化2008-珍藏版 2CD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：607.5 MB
 
-## 名称(book name)
-郑智化2008-珍藏版 2CD[EQ Music][WAV整轨].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-607.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

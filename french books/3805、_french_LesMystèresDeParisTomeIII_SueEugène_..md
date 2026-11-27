@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=3805%E3%80%81_french_Les+Myst%C3%A8res+De+Paris+Tome+III_Sue+Eug%C3%A8ne_.fb2)
+# french Les Mystères De Paris Tome III Sue Eugène
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：274.8 KB
+- MD5：5a655c37f11f22f228442812ad102bc9
 
-## 名称(book name)
-3805、_french_Les Mystères De Paris Tome III_Sue Eugène_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-5a655c37f11f22f228442812ad102bc9
-
-## 大小(filesize)
-274.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

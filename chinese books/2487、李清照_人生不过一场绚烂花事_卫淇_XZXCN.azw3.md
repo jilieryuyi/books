@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2487%E3%80%81%E6%9D%8E%E6%B8%85%E7%85%A7_%E4%BA%BA%E7%94%9F%E4%B8%8D%E8%BF%87%E4%B8%80%E5%9C%BA%E7%BB%9A%E7%83%82%E8%8A%B1%E4%BA%8B_%E5%8D%AB%E6%B7%87_XZXCN.azw3)
+# 李清照 人生不过一场绚烂花事 卫淇 XZXCN
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：AZW3
+- 大小：232.2 KB
 
-## 名称(book name)
-2487、李清照_人生不过一场绚烂花事_卫淇_XZXCN.azw3.azw3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-232.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9686%E3%80%81_english_Valmiki%27s+Ramayana_+Daily+Readings_Swami+Venkatesananda_Chiltern+Yoga+Trust.pdf)
+# english Valmiki's Ramayana Daily Readings Swami Venkatesananda Chiltern Yoga Trust
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：121.8 MB
+- MD5：176adf42b7ffa928f75fec131aa7647b
 
-## 名称(book name)
-9686、_english_Valmiki's Ramayana_ Daily Readings_Swami Venkatesananda_Chiltern Yoga Trust.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-176adf42b7ffa928f75fec131aa7647b
-
-## 大小(filesize)
-121.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

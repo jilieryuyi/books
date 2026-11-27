@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14902%E3%80%81_italian_Non+C%27_+Pi%C3%B9+Scampo_Agatha+Christie+%5BChristie%2C+Agatha%5D_.epub)
+# italian Non C' Più Scampo Agatha Christie
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：EPUB
+- 大小：663.2 KB
+- MD5：1d23d4602deee506589033d6a4e374e7
 
-## 名称(book name)
-14902、_italian_Non C'_ Più Scampo_Agatha Christie [Christie, Agatha]_.epub.epub
-
-## 语言(language)
-ptalian
-
-## MD5
-1d23d4602deee506589033d6a4e374e7
-
-## 大小(filesize)
-663.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

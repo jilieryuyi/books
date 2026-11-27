@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13573%E3%80%81_english_The+Earl%27s+Regret_G.L.+Snodgrass_.mobi)
+# english The Earl's Regret G.L. Snodgrass
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：325 KB
+- MD5：4a08c21d71843a2938805b17c72325fa
 
-## 名称(book name)
-13573、_english_The Earl's Regret_G.L. Snodgrass_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-4a08c21d71843a2938805b17c72325fa
-
-## 大小(filesize)
-325 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

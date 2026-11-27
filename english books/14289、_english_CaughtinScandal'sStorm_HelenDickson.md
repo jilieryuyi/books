@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=14289%E3%80%81_english_Caught+in+Scandal%27s+Storm_Helen+Dickson_Harlequin.mobi)
+# english Caught in Scandal's Storm Helen Dickson Harlequin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：458.4 KB
+- MD5：bb88a9f03ab47f4c82fa688180d10f33
 
-## 名称(book name)
-14289、_english_Caught in Scandal's Storm_Helen Dickson_Harlequin.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-bb88a9f03ab47f4c82fa688180d10f33
-
-## 大小(filesize)
-458.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

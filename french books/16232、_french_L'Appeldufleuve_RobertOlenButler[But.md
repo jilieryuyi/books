@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16232%E3%80%81_french_L%27Appel+du+fleuve_Robert+Olen+Butler+%5BButler%2C+Robert+Olen%5D__ditions+Actes+Sud.epub)
+# french L'Appel du fleuve Robert Olen Butler ditions Actes Sud
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：2.4 MB
+- MD5：f5b5f6b47f4de298106a29352a71f235
 
-## 名称(book name)
-16232、_french_L'Appel du fleuve_Robert Olen Butler [Butler, Robert Olen]__ditions Actes Sud.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-f5b5f6b47f4de298106a29352a71f235
-
-## 大小(filesize)
-2.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

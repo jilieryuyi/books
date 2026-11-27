@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=17063%E3%80%81_english_The+Duke%27s+Tempting+Bride_Lucy+Langton_.mobi)
+# english The Duke's Tempting Bride Lucy Langton
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：667.3 KB
+- MD5：77df70ef317a8dcb121e492857e2ad3d
 
-## 名称(book name)
-17063、_english_The Duke's Tempting Bride_Lucy Langton_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-77df70ef317a8dcb121e492857e2ad3d
-
-## 大小(filesize)
-667.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

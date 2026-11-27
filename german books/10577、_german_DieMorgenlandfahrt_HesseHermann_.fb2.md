@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=10577%E3%80%81_german_Die+Morgenlandfahrt_Hesse+Hermann_.fb2)
+# german Die Morgenlandfahrt Hesse Hermann
 
-## 下载密码(download password)
-8078
+- 语言：german
+- 格式：FB2
+- 大小：342.5 KB
+- MD5：3699f3fc63907ffa70ac9d190cf37d45
 
-## 名称(book name)
-10577、_german_Die Morgenlandfahrt_Hesse Hermann_.fb2.fb2
-
-## 语言(language)
-german
-
-## MD5
-3699f3fc63907ffa70ac9d190cf37d45
-
-## 大小(filesize)
-342.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

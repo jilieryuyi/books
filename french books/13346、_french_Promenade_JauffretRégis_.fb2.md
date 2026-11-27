@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=13346%E3%80%81_french_Promenade_Jauffret+R%C3%A9gis_.fb2)
+# french Promenade Jauffret Régis
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：502.5 KB
+- MD5：2b74146a27aad0704d0d1af14c1626bd
 
-## 名称(book name)
-13346、_french_Promenade_Jauffret Régis_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-2b74146a27aad0704d0d1af14c1626bd
-
-## 大小(filesize)
-502.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

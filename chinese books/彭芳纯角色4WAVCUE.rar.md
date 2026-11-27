@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%BD%AD%E8%8A%B3+%E7%BA%AF%E8%A7%92%E8%89%B24+WAV+CUE+.rar)
+# 彭芳 纯角色4 WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：416.6 MB
 
-## 名称(book name)
-彭芳 纯角色4 WAV CUE .rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-416.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

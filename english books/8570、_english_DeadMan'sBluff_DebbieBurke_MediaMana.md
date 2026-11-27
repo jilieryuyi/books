@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8570%E3%80%81_english_Dead+Man%27s+Bluff_Debbie+Burke+_Media+Management+LLC.epub)
+# english Dead Man's Bluff Debbie Burke Media Management LLC
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：236.9 KB
+- MD5：2b9eb14315edda127a7c59b29b839599
 
-## 名称(book name)
-8570、_english_Dead Man's Bluff_Debbie Burke _Media Management LLC.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-2b9eb14315edda127a7c59b29b839599
-
-## 大小(filesize)
-236.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

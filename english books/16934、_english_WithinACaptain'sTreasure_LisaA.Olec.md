@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16934%E3%80%81_english_Within+A+Captain%27s+Treasure_Lisa+A.+Olech_Kensington.mobi)
+# english Within A Captain's Treasure Lisa A. Olech Kensington
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：450.9 KB
+- MD5：f87bc43f1d290119fedea07aecd93db8
 
-## 名称(book name)
-16934、_english_Within A Captain's Treasure_Lisa A. Olech_Kensington.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-f87bc43f1d290119fedea07aecd93db8
-
-## 大小(filesize)
-450.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

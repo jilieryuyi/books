@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2011-%E9%BE%9A%E7%8E%A5%E3%80%8A%E6%A2%B5%E9%9F%B3%E4%BD%9B%E4%B9%90%28HQCD%29%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# 梵音佛乐
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：595.1 MB
 
-## 名称(book name)
-2011-龚玥《梵音佛乐(HQCD)》[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-595.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

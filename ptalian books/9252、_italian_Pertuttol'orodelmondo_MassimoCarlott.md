@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9252%E3%80%81_italian_Per+tutto+l%27oro+del+mondo_Massimo+Carlotto_Emmebooks.mobi)
+# italian Per tutto l'oro del mondo Massimo Carlotto Emmebooks
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：MOBI
+- 大小：385.2 KB
+- MD5：5d4c42cb17ab2055f7c96acfa01723ad
 
-## 名称(book name)
-9252、_italian_Per tutto l'oro del mondo_Massimo Carlotto_Emmebooks.mobi.mobi
-
-## 语言(language)
-ptalian
-
-## MD5
-5d4c42cb17ab2055f7c96acfa01723ad
-
-## 大小(filesize)
-385.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

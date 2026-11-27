@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2066%E3%80%81_english_A+Rake%27s+Vow_Stephanie+Laurens_.mobi)
+# english A Rake's Vow Stephanie Laurens
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：517.3 KB
+- MD5：fee39b2c1f303bd59931b1526b489f7a
 
-## 名称(book name)
-2066、_english_A Rake's Vow_Stephanie Laurens_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-fee39b2c1f303bd59931b1526b489f7a
-
-## 大小(filesize)
-517.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

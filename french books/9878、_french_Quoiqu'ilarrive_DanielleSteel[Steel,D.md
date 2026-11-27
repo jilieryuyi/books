@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=9878%E3%80%81_french_Quoi+qu%27il+arrive_Danielle+Steel+%5BSteel%2C+Danielle%5D_Place+des+%C3%A9diteurs.epub)
+# french Quoi qu'il arrive Danielle Steel Place des éditeurs
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：378 KB
+- MD5：b26636b73c6c35f0d38a1f7326bcef5b
 
-## 名称(book name)
-9878、_french_Quoi qu'il arrive_Danielle Steel [Steel, Danielle]_Place des éditeurs.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-b26636b73c6c35f0d38a1f7326bcef5b
-
-## 大小(filesize)
-378 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4461%E3%80%81_french_Le+Grand+Testament_Villon+Fran_ois_.fb2)
+# french Le Grand Testament Villon Fran ois
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：303.8 KB
+- MD5：821a9c521f7bd367760253870a9a5269
 
-## 名称(book name)
-4461、_french_Le Grand Testament_Villon Fran_ois_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-821a9c521f7bd367760253870a9a5269
-
-## 大小(filesize)
-303.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

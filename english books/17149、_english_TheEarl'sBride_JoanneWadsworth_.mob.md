@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=17149%E3%80%81_english_The+Earl%27s+Bride_Joanne+Wadsworth_.mobi)
+# english The Earl's Bride Joanne Wadsworth
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：892.4 KB
+- MD5：9d413e1a778c6097cf8f65f892e481b8
 
-## 名称(book name)
-17149、_english_The Earl's Bride_Joanne Wadsworth_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-9d413e1a778c6097cf8f65f892e481b8
-
-## 大小(filesize)
-892.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

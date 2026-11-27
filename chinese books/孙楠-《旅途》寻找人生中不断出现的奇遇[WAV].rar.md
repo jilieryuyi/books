@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%AD%99%E6%A5%A0+-+%E3%80%8A%E6%97%85%E9%80%94%E3%80%8B%E5%AF%BB%E6%89%BE%E4%BA%BA%E7%94%9F%E4%B8%AD%E4%B8%8D%E6%96%AD%E5%87%BA%E7%8E%B0%E7%9A%84%E5%A5%87%E9%81%87%5BWAV%5D.rar)
+# 旅途
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：408.4 MB
 
-## 名称(book name)
-孙楠 - 《旅途》寻找人生中不断出现的奇遇[WAV].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-408.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

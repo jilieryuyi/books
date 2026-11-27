@@ -1,4 +1,3 @@
-[下载地址](https://voluble-croquembouche-d321dc.netlify.app)
 ````
 1、30697、_russian_Философ в мире_Маритен Жак_.fb2__pilimi-zlib-0-119999
 2、30698、_english_Empress of Eternity_Modesitt L E_.fb2__pilimi-zlib-0-119999

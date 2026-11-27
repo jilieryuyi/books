@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=31974%E3%80%81_english_AVOID+BORING+PEOPLE_+Lessons+from+a+Life+in+Science_Watson+James__.fb2)
+# english AVOID BORING PEOPLE Lessons from a Life in Science Watson James
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：54.4 KB
 
-## 名称(book name)
-31974、_english_AVOID BORING PEOPLE_ Lessons from a Life in Science_Watson James__.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-54.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

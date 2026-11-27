@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=12185%E3%80%81_english_A+Wager+for+the+Widow_Elisabeth+Hobbes_.mobi)
+# english A Wager for the Widow Elisabeth Hobbes
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：457.6 KB
+- MD5：6fab4b906dd9b772bad5a9d59ab2d04b
 
-## 名称(book name)
-12185、_english_A Wager for the Widow_Elisabeth Hobbes_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-6fab4b906dd9b772bad5a9d59ab2d04b
-
-## 大小(filesize)
-457.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

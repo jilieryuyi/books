@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=76043%E3%80%81_spanish_El+maestro+y+Margarita_Bulg%C3%A1kov+Mija%C3%ADl+A._.fb2)
+# spanish ElmaestroyMargarita BulgákovMijaílA
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：305.1 KB
 
-## 名称(book name)
-76043、_spanish_El maestro y Margarita_Bulgákov Mijaíl A._.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-
-
-## 大小(filesize)
-305.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

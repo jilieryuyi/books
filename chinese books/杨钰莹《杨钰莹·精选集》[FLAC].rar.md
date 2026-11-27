@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E6%9D%A8%E9%92%B0%E8%8E%B9%E3%80%8A%E6%9D%A8%E9%92%B0%E8%8E%B9%C2%B7%E7%B2%BE%E9%80%89%E9%9B%86%E3%80%8B%5BFLAC%5D.rar)
+# 杨钰莹·精选集
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：2.5 MB
 
-## 名称(book name)
-杨钰莹《杨钰莹·精选集》[FLAC].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

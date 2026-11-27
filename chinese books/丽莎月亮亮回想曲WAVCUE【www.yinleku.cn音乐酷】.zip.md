@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E4%B8%BD%E8%8E%8E+%E6%9C%88%E4%BA%AE%E4%BA%AE+%E5%9B%9E%E6%83%B3%E6%9B%B2+WAV+CUE+%E3%80%90www.yinleku.cn%E9%9F%B3%E4%B9%90%E9%85%B7%E3%80%91.zip)
+# 丽莎 月亮亮 回想曲 WAV CUE www.yinleku.cn音乐酷
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：284.2 MB
 
-## 名称(book name)
-丽莎 月亮亮 回想曲 WAV CUE 【www.yinleku.cn音乐酷】.zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-284.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

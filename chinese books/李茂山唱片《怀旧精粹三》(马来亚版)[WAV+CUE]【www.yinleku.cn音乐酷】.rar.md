@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%9D%8E%E8%8C%82%E5%B1%B1%E5%94%B1%E7%89%87%E3%80%8A%E6%80%80%E6%97%A7%E7%B2%BE%E7%B2%B9%E4%B8%89%E3%80%8B%28%E9%A9%AC%E6%9D%A5%E4%BA%9A%E7%89%88%29%5BWAV%2BCUE%5D%E3%80%90www.yinleku.cn%E9%9F%B3%E4%B9%90%E9%85%B7%E3%80%91.rar)
+# 怀旧精粹三
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：349.4 MB
 
-## 名称(book name)
-李茂山唱片《怀旧精粹三》(马来亚版)[WAV+CUE]【www.yinleku.cn音乐酷】.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-349.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

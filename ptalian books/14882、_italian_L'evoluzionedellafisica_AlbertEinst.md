@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14882%E3%80%81_italian_L%27evoluzione+della+fisica_Albert+Einstein+%5BEinstein%2C+Albert%5D_.epub)
+# italian L'evoluzione della fisica Albert Einstein
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：EPUB
+- 大小：577.1 KB
+- MD5：2f8b635f15840287873ff7dd1adbfc48
 
-## 名称(book name)
-14882、_italian_L'evoluzione della fisica_Albert Einstein [Einstein, Albert]_.epub.epub
-
-## 语言(language)
-ptalian
-
-## MD5
-2f8b635f15840287873ff7dd1adbfc48
-
-## 大小(filesize)
-577.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

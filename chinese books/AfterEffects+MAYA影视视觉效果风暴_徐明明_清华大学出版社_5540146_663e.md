@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=After+Effects%2BMAYA+%E5%BD%B1%E8%A7%86%E8%A7%86%E8%A7%89%E6%95%88%E6%9E%9C%E9%A3%8E%E6%9A%B4_%E5%BE%90%E6%98%8E%E6%98%8E_%E6%B8%85%E5%8D%8E%E5%A4%A7%E5%AD%A6%E5%87%BA%E7%89%88%E7%A4%BE_5540146_663e05b2ff5ab208d076e285dd910528.pdf)
+# After Effects+MAYA 影视视觉效果风暴 徐明明 清华大学出版社 5540146 663e05b2ff5ab208d076e285dd910528
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：78.7 MB
 
-## 名称(book name)
-After Effects+MAYA 影视视觉效果风暴_徐明明_清华大学出版社_5540146_663e05b2ff5ab208d076e285dd910528.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-78.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

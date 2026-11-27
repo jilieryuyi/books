@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-w%E5%BF%98%E8%AE%B0%E4%BD%A0.dat)
+# beyond-w忘记你.dat.dat
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：52.8 MB
 
-## 名称(book name)
-beyond-w忘记你.dat.dat
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-52.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1255%E3%80%81%E6%9C%AA%E4%BA%86%E4%B8%AD%E5%9B%BD%E7%BC%98%EF%BC%9A%E4%B8%80%E9%83%A8%E8%87%AA%E4%BC%A0_DAVIES_.pdf)
+# 未了中国缘：一部自传 DAVIES
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：64 MB
 
-## 名称(book name)
-1255、未了中国缘：一部自传_DAVIES_.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-64 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15694%E3%80%81_english_The+Adventurer%27s+Bride_June+Francis_Harlequin.mobi)
+# english The Adventurer's Bride June Francis Harlequin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：484.4 KB
+- MD5：8d8bad3daa374cfb561a419562d2be7b
 
-## 名称(book name)
-15694、_english_The Adventurer's Bride_June Francis_Harlequin.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-8d8bad3daa374cfb561a419562d2be7b
-
-## 大小(filesize)
-484.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7531%E3%80%81_other_Murdo+en+la+Orienta+ekspreso_Christie+Agatha_.fb2)
+# other Murdo en la Orienta ekspreso Christie Agatha
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：19.7 MB
+- MD5：71b934dd5c4beaffa2e5a0923faec9c0
 
-## 名称(book name)
-7531、_other_Murdo en la Orienta ekspreso_Christie Agatha_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-71b934dd5c4beaffa2e5a0923faec9c0
-
-## 大小(filesize)
-19.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

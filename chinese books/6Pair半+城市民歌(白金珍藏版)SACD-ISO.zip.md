@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=6Pair%E5%8D%8A%2B%E5%9F%8E%E5%B8%82%E6%B0%91%E6%AD%8C%28%E7%99%BD%E9%87%91%E7%8F%8D%E8%97%8F%E7%89%88%29SACD-ISO.zip)
+# 6Pair半+城市民歌SACD-ISO
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：940.8 MB
 
-## 名称(book name)
-6Pair半+城市民歌(白金珍藏版)SACD-ISO.zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-940.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

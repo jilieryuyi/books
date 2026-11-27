@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1201%E3%80%81_english_Vampire%27s+Kiss+%28Mafia+Monsters+Series+Book+1%29_Atlas+Rose+%26+Kim+Faulks+%5BRose%2C+Atlas+%26+Faulks%2C+Kim%5D_Atlas+Rose.epub)
+# english Vampire's Kiss Atlas Rose & Kim Faulks Atlas Rose
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：420.9 KB
+- MD5：8fa9962e150b2afc2b7c9b1e729d0961
 
-## 名称(book name)
-1201、_english_Vampire's Kiss (Mafia Monsters Series Book 1)_Atlas Rose & Kim Faulks [Rose, Atlas & Faulks, Kim]_Atlas Rose.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-8fa9962e150b2afc2b7c9b1e729d0961
-
-## 大小(filesize)
-420.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

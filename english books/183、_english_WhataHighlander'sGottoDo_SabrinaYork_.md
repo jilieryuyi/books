@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=183%E3%80%81_english_What+a+Highlander%27s+Got+to+Do_Sabrina+York_.mobi)
+# english What a Highlander's Got to Do Sabrina York
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：506.8 KB
+- MD5：6ab1f5959e4d2fdd055f8b0ac2995eb1
 
-## 名称(book name)
-183、_english_What a Highlander's Got to Do_Sabrina York_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-6ab1f5959e4d2fdd055f8b0ac2995eb1
-
-## 大小(filesize)
-506.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

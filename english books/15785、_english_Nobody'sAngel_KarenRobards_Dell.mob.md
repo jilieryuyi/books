@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15785%E3%80%81_english_Nobody%27s+Angel_Karen+Robards_Dell.mobi)
+# english Nobody's Angel Karen Robards Dell
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：622.2 KB
+- MD5：a164dd607f6ce5ae28b9a4001ab2be32
 
-## 名称(book name)
-15785、_english_Nobody's Angel_Karen Robards_Dell.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-a164dd607f6ce5ae28b9a4001ab2be32
-
-## 大小(filesize)
-622.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

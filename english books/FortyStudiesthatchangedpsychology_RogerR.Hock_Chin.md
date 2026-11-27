@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=Forty+Studies+that+changed+psychology_Roger+R.+Hock_China+Light+Industry+Press_5351958_5c9be9126834a4379ecf466080064994.pdf)
+# Forty Studies that changed psychology Roger R. Hock China Light Industry Press 5351958 5c9be9126834a4379ecf466080064994
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：9.4 MB
 
-## 名称(book name)
-Forty Studies that changed psychology_Roger R. Hock_China Light Industry Press_5351958_5c9be9126834a4379ecf466080064994.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-9.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

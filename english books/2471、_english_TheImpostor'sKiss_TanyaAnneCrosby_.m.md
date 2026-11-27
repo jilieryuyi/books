@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2471%E3%80%81_english_The+Impostor%27s+Kiss_Tanya+Anne+Crosby_.mobi)
+# english The Impostor's Kiss Tanya Anne Crosby
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：343.7 KB
+- MD5：665d65456d401aa803cc4e73b7861803
 
-## 名称(book name)
-2471、_english_The Impostor's Kiss_Tanya Anne Crosby_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-665d65456d401aa803cc4e73b7861803
-
-## 大小(filesize)
-343.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

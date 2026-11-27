@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-%E5%B0%8F%E5%B3%B6_-_%E5%8F%88%E6%98%AF%E9%BB%83%E6%98%8F-wav.rar)
+# beyond-小島 - 又是黃昏-wav
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：RAR
+- 大小：29.7 MB
 
-## 名称(book name)
-beyond-小島_-_又是黃昏-wav.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-29.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=897%E3%80%81_spanish_Madame+Mao_Min+Anchee_.fb2)
+# spanish MadameMao MinAnchee
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：514.5 KB
 
-## 名称(book name)
-897、_spanish_Madame Mao_Min Anchee_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-1aef770a9cd32bd868641c0f4b30ecb4
-
-## 大小(filesize)
-514.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

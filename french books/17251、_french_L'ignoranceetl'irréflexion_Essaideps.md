@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=17251%E3%80%81_french_L%27ignorance+et+l%27irr%C3%A9flexion+_+Essai+de+psychologie+objective_Louis+G%C3%A9rard-Varet_F%C3%A9lix+Alcan.pdf)
+# french L'ignorance et l'irréflexion Essai de psychologie objective Louis Gérard-Varet Félix Alcan
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：PDF
+- 大小：31.2 MB
+- MD5：acdce2e214dcec3392ac8a689e756b6e
 
-## 名称(book name)
-17251、_french_L'ignorance et l'irréflexion _ Essai de psychologie objective_Louis Gérard-Varet_Félix Alcan.pdf.pdf
-
-## 语言(language)
-french
-
-## MD5
-acdce2e214dcec3392ac8a689e756b6e
-
-## 大小(filesize)
-31.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

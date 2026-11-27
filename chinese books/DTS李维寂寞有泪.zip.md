@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS+%E6%9D%8E%E7%BB%B4%E5%AF%82%E5%AF%9E%E6%9C%89%E6%B3%AA.zip)
+# DTS 李维寂寞有泪
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：499.6 MB
 
-## 名称(book name)
-DTS 李维寂寞有泪.zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-499.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

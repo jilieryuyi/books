@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2826%E3%80%81_english_TRUEL1F3_Jay+Kristoff+_Random+House+Children%27s+Books.epub)
+# english TRUEL1F3 Jay Kristoff Random House Children's Books
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：1.2 MB
+- MD5：5585152bf6c5dad33e40373ade3f070c
 
-## 名称(book name)
-2826、_english_TRUEL1F3_Jay Kristoff _Random House Children's Books.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-5585152bf6c5dad33e40373ade3f070c
-
-## 大小(filesize)
-1.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

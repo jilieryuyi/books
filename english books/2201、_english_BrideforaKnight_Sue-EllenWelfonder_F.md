@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2201%E3%80%81_english_Bride+for+a+Knight_Sue-Ellen+Welfonder_Forever.mobi)
+# english Bride for a Knight Sue-Ellen Welfonder Forever
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：487.7 KB
+- MD5：64a8ba9831cad685e48f31ad4c05acc0
 
-## 名称(book name)
-2201、_english_Bride for a Knight_Sue-Ellen Welfonder_Forever.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-64a8ba9831cad685e48f31ad4c05acc0
-
-## 大小(filesize)
-487.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

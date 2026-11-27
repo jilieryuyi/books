@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%88%B1%E9%BB%98%E7%94%9F%E9%9A%8F%E7%AC%94+%28%E8%AF%91%E6%96%87%E9%9A%8F%E7%AC%94%29_R.W.%E7%88%B1%E9%BB%98%E7%94%9F%28R.W.Emerson%29__5476521_2a69f7b21349188e80221bba5ab54446.azw3)
+# 爱默生随笔 R.W.爱默生 5476521 2a69f7b21349188e80221bba5ab54446
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：AZW3
+- 大小：932.4 KB
 
-## 名称(book name)
-爱默生随笔 (译文随笔)_R.W.爱默生(R.W.Emerson)__5476521_2a69f7b21349188e80221bba5ab54446.azw3.azw3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-932.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

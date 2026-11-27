@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=9795%E3%80%81_english_Living+at+the+Feet+of+the+Guru_+A+Season%27s+Harvest+77_Swami+Venkatesananda_Chiltern+Yoga+Trust.pdf)
+# english Living at the Feet of the Guru A Season's Harvest 77 Swami Venkatesananda Chiltern Yoga Trust
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：29.7 MB
+- MD5：68c845d08659ae9e09fe8de36633259c
 
-## 名称(book name)
-9795、_english_Living at the Feet of the Guru_ A Season's Harvest 77_Swami Venkatesananda_Chiltern Yoga Trust.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-68c845d08659ae9e09fe8de36633259c
-
-## 大小(filesize)
-29.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

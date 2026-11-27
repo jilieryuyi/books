@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=100%E3%80%81_english_Beware+A+Scot%27s+Revenge_Sabrina+Jeffries_Pocket.mobi)
+# english Beware A Scot's Revenge Sabrina Jeffries Pocket
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：505.3 KB
+- MD5：36d0d7a0f4b2e195b3d91068bbdffc5c
 
-## 名称(book name)
-100、_english_Beware A Scot's Revenge_Sabrina Jeffries_Pocket.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-36d0d7a0f4b2e195b3d91068bbdffc5c
-
-## 大小(filesize)
-505.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

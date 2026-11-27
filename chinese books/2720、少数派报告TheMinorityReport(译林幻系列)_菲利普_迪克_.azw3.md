@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2720%E3%80%81%E5%B0%91%E6%95%B0%E6%B4%BE%E6%8A%A5%E5%91%8AThe+Minority+Report+%28%E8%AF%91%E6%9E%97%E5%B9%BB%E7%B3%BB%E5%88%97%29_%E8%8F%B2%E5%88%A9%E6%99%AE_%E8%BF%AA%E5%85%8B_.azw3)
+# 少数派报告The Minority Report 菲利普 迪克
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：AZW3
+- 大小：763.5 KB
 
-## 名称(book name)
-2720、少数派报告The Minority Report (译林幻系列)_菲利普_迪克_.azw3.azw3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-763.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=6972%E3%80%81_english_Fatal+Cure_Cook+Robin_.fb2)
+# english Fatal Cure Cook Robin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：653.3 KB
+- MD5：3a8133c8c78d9d05e1121c37fc047fa4
 
-## 名称(book name)
-6972、_english_Fatal Cure_Cook Robin_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-3a8133c8c78d9d05e1121c37fc047fa4
-
-## 大小(filesize)
-653.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

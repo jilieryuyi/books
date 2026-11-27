@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E3%80%90%E4%B8%AD%E5%9B%BD%E6%B0%91%E6%AD%8C%E3%80%91%E9%98%8E%E7%BB%B4%E6%96%87%E3%80%8A%E4%B8%AD%E5%9B%BD%E6%96%B0%E6%B0%91%E6%AD%8C%E5%A4%A7%E5%85%A8-%E9%98%8E%E7%BB%B4%E6%96%87%E3%80%8B+1999+%5BWAV%2BCUE%5D.rar)
+# 中国新民歌大全-阎维文
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：432.4 MB
 
-## 名称(book name)
-【中国民歌】阎维文《中国新民歌大全-阎维文》 1999 [WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-432.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

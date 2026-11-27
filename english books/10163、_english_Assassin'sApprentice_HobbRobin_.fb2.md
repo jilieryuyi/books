@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=10163%E3%80%81_english_Assassin%27s+Apprentice_Hobb+Robin_.fb2)
+# english Assassin's Apprentice Hobb Robin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：249.6 KB
+- MD5：88faeaf83afb3817bdecc324195c76c1
 
-## 名称(book name)
-10163、_english_Assassin's Apprentice_Hobb Robin_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-88faeaf83afb3817bdecc324195c76c1
-
-## 大小(filesize)
-249.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

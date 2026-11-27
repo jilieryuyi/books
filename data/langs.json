@@ -1,0 +1,110 @@
+[
+ {
+  "key": "chinese",
+  "label": "中文",
+  "order": 1,
+  "count": 37317
+ },
+ {
+  "key": "english",
+  "label": "英文",
+  "order": 2,
+  "count": 16286
+ },
+ {
+  "key": "russian",
+  "label": "俄文",
+  "order": 3,
+  "count": 234845
+ },
+ {
+  "key": "japanese",
+  "label": "日文",
+  "order": 4,
+  "count": 75
+ },
+ {
+  "key": "korean",
+  "label": "韩文",
+  "order": 5,
+  "count": 1
+ },
+ {
+  "key": "german",
+  "label": "德文",
+  "order": 6,
+  "count": 285
+ },
+ {
+  "key": "french",
+  "label": "法文",
+  "order": 7,
+  "count": 783
+ },
+ {
+  "key": "spanish",
+  "label": "西班牙文",
+  "order": 8,
+  "count": 1566
+ },
+ {
+  "key": "italian",
+  "label": "意大利文",
+  "order": 9,
+  "count": 339
+ },
+ {
+  "key": "portuguese",
+  "label": "葡萄牙文",
+  "order": 10,
+  "count": 52
+ },
+ {
+  "key": "polish",
+  "label": "波兰文",
+  "order": 11,
+  "count": 856
+ },
+ {
+  "key": "romanian",
+  "label": "罗马尼亚文",
+  "order": 12,
+  "count": 83
+ },
+ {
+  "key": "danish",
+  "label": "丹麦文",
+  "order": 13,
+  "count": 1
+ },
+ {
+  "key": "arabic",
+  "label": "阿拉伯文",
+  "order": 14,
+  "count": 1
+ },
+ {
+  "key": "hindi",
+  "label": "印地文",
+  "order": 15,
+  "count": 1
+ },
+ {
+  "key": "persian",
+  "label": "波斯文",
+  "order": 16,
+  "count": 1
+ },
+ {
+  "key": "unknown",
+  "label": "未分类",
+  "order": 90,
+  "count": 22
+ },
+ {
+  "key": "other",
+  "label": "其他",
+  "order": 95,
+  "count": 27
+ }
+]

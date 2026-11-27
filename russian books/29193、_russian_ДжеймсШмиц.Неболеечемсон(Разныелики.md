@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=29193%E3%80%81_russian_%D0%94%D0%B6%D0%B5%D0%B9%D0%BC%D1%81+%D0%A8%D0%BC%D0%B8%D1%86.+%D0%9D%D0%B5+%D0%B1%D0%BE%D0%BB%D0%B5%D0%B5+%D1%87%D0%B5%D0%BC+%D1%81%D0%BE%D0%BD+%28%D0%A0%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5+%D0%BB%D0%B8%D0%BA%D0%B8+%D0%9F%D1%81%D0%B8+%235%29___.txt)
+# Джеймс Шмиц. Не более чем сон
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：TXT
+- 大小：59.9 KB
 
-## 名称(book name)
-29193、_russian_Джеймс Шмиц. Не более чем сон (Разные лики Пси #5)___.txt.txt
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-59.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

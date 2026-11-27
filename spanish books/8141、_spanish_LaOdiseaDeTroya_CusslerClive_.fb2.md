@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8141%E3%80%81_spanish_La+Odisea+De+Troya_Cussler+Clive_.fb2)
+# spanish LaOdiseaDeTroya CusslerClive
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：1.3 MB
 
-## 名称(book name)
-8141、_spanish_La Odisea De Troya_Cussler Clive_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-2336f4f53825a51075a4e389eed33187
-
-## 大小(filesize)
-1.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

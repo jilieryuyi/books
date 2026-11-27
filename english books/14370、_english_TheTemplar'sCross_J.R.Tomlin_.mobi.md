@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14370%E3%80%81_english_The+Templar%27s+Cross_J.R.+Tomlin_.mobi)
+# english The Templar's Cross J.R. Tomlin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：402.1 KB
+- MD5：bf969e4891236760748adfc09637dde1
 
-## 名称(book name)
-14370、_english_The Templar's Cross_J.R. Tomlin_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-bf969e4891236760748adfc09637dde1
-
-## 大小(filesize)
-402.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

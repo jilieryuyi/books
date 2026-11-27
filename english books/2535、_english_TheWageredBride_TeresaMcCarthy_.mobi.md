@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2535%E3%80%81_english_The+Wagered+Bride_Teresa+McCarthy_.mobi)
+# english The Wagered Bride Teresa McCarthy
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：466.9 KB
+- MD5：5f61b9084720129c0f2a5e3ef5b86c52
 
-## 名称(book name)
-2535、_english_The Wagered Bride_Teresa McCarthy_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-5f61b9084720129c0f2a5e3ef5b86c52
-
-## 大小(filesize)
-466.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

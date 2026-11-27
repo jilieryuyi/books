@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10481%E3%80%81_english_The+Crusader%27s+Bride_Claire+Delacroix_.mobi)
+# english The Crusader's Bride Claire Delacroix
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：694.9 KB
+- MD5：12c1917e3a38ee47fadbb940371e4bd1
 
-## 名称(book name)
-10481、_english_The Crusader's Bride_Claire Delacroix_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-12c1917e3a38ee47fadbb940371e4bd1
-
-## 大小(filesize)
-694.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

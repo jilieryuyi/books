@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-%E8%BF%90%E8%B4%A2%E6%99%BA%E5%8A%9B%E6%98%9F%E5%90%88%E9%9B%86.part04.rar)
+# beyond-运财智力星合集.part04
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：RAR
+- 大小：47.7 MB
 
-## 名称(book name)
-beyond-运财智力星合集.part04.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-47.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

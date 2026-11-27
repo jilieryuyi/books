@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%5B%E9%9A%8F%E8%AE%B0%5D%E4%BD%BF%E7%94%A8CAB%E6%96%87%E4%BB%B6%E5%8C%85%E8%BF%9B%E8%A1%8CActiveX%E6%8E%A7%E4%BB%B6%E5%8F%91%E5%B8%83.pdf)
+# 使用CAB文件包进行ActiveX控件发布
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：69.9 KB
 
-## 名称(book name)
-[随记]使用CAB文件包进行ActiveX控件发布.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-69.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

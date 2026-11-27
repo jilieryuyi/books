@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8503%E3%80%81_russian_%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D1%8C+%D0%B8+%D1%83%D1%85%D0%BE%D0%B4+%D0%B7%D0%B0+%D0%BD%D0%B5%D0%B9_%D0%90%D1%82%D0%BA%D0%B8%D0%BD%D1%81%D0%BE%D0%BD+%D0%92%D0%B8%D0%BB%D1%8C%D1%8F%D0%BC+%D0%92%D0%BE%D0%BB%D0%BA%D0%B5%D1%80_.fb2)
+# Память и уход за ней
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：288.6 KB
+- MD5：40ae6c273dd04d99d6d2bef0633b3928
 
-## 名称(book name)
-8503、_russian_Память и уход за ней_Аткинсон Вильям Волкер_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-40ae6c273dd04d99d6d2bef0633b3928
-
-## 大小(filesize)
-288.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

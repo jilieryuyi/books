@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10480%E3%80%81_english_The+Crusader%27s+Handfast_Claire+Delacroix_.mobi)
+# english The Crusader's Handfast Claire Delacroix
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：597 KB
+- MD5：07f10d7b741b142474496a889d6fbbfe
 
-## 名称(book name)
-10480、_english_The Crusader's Handfast_Claire Delacroix_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-07f10d7b741b142474496a889d6fbbfe
-
-## 大小(filesize)
-597 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

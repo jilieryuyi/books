@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=4532%E3%80%81__PGSEkim.pdf_maya_011_.pdf)
+# PGSEkim.pdf maya 011
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：25.2 MB
+- MD5：92b6dda7fcf5eba3af2d608040cf2b0a
 
-## 名称(book name)
-4532、__PGSEkim.pdf_maya_011_.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-92b6dda7fcf5eba3af2d608040cf2b0a
-
-## 大小(filesize)
-25.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

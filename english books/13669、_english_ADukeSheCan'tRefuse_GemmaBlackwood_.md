@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=13669%E3%80%81_english_A+Duke+She+Can%27t+Refuse_Gemma+Blackwood_.mobi)
+# english A Duke She Can't Refuse Gemma Blackwood
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：352.2 KB
+- MD5：e2bca06a4502000a8d1dd285bb839547
 
-## 名称(book name)
-13669、_english_A Duke She Can't Refuse_Gemma Blackwood_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-e2bca06a4502000a8d1dd285bb839547
-
-## 大小(filesize)
-352.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

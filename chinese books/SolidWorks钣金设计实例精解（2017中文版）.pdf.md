@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=SolidWorks%E9%92%A3%E9%87%91%E8%AE%BE%E8%AE%A1%E5%AE%9E%E4%BE%8B%E7%B2%BE%E8%A7%A3%EF%BC%882017%E4%B8%AD%E6%96%87%E7%89%88%EF%BC%89.pdf)
+# SolidWorks钣金设计实例精解（2017中文版）
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：17.5 MB
 
-## 名称(book name)
-SolidWorks钣金设计实例精解（2017中文版）.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-17.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

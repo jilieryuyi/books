@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=109895%E3%80%81_spanish_P%C3%ADo+Baroja_Mendoza+Eduardo_.fb2)
+# spanish PíoBaroja MendozaEduardo
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：62.8 KB
 
-## 名称(book name)
-109895、_spanish_Pío Baroja_Mendoza Eduardo_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-
-
-## 大小(filesize)
-62.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

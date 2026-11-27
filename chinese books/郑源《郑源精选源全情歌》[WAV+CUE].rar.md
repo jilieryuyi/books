@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%83%91%E6%BA%90%E3%80%8A%E9%83%91%E6%BA%90%E7%B2%BE%E9%80%89%E6%BA%90%E5%85%A8%E6%83%85%E6%AD%8C%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# 郑源精选源全情歌
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：496.1 MB
 
-## 名称(book name)
-郑源《郑源精选源全情歌》[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-496.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

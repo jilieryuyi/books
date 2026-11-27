@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%96%87%E7%AB%A02008-%E6%83%85%E4%BC%A4%E6%83%85%E6%B7%B1%E5%B2%81%E6%9C%88%E9%9B%86+CD2%5BEQ%E7%BB%9D%E7%89%88%5D%5BWAV%2BCUE%5D.rar)
+# 文章2008-情伤情深岁月集 CD2
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：525.5 MB
 
-## 名称(book name)
-文章2008-情伤情深岁月集 CD2[EQ绝版][WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-525.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

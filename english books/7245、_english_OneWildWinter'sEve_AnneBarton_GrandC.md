@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7245%E3%80%81_english_One+Wild+Winter%27s+Eve_Anne+Barton_Grand+Central+Publishing.mobi)
+# english One Wild Winter's Eve Anne Barton Grand Central Publishing
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：639.3 KB
+- MD5：99529a9113c34bd100c644096099a462
 
-## 名称(book name)
-7245、_english_One Wild Winter's Eve_Anne Barton_Grand Central Publishing.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-99529a9113c34bd100c644096099a462
-
-## 大小(filesize)
-639.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

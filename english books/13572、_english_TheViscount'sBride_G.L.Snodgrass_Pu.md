@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=13572%E3%80%81_english_The+Viscount%27s+Bride_G.L.+Snodgrass_Purple+Herb.mobi)
+# english The Viscount's Bride G.L. Snodgrass Purple Herb
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：402.8 KB
+- MD5：7e5f4269fd8e222b25f16da195cd6277
 
-## 名称(book name)
-13572、_english_The Viscount's Bride_G.L. Snodgrass_Purple Herb.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-7e5f4269fd8e222b25f16da195cd6277
-
-## 大小(filesize)
-402.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

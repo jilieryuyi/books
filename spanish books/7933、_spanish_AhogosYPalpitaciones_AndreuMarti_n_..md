@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7933%E3%80%81_spanish_Ahogos+Y+Palpitaciones_Andreu+Marti_n_.fb2)
+# spanish AhogosYPalpitaciones AndreuMarti n
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：379.7 KB
 
-## 名称(book name)
-7933、_spanish_Ahogos Y Palpitaciones_Andreu Marti_n_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-5a89ef4a37bc58c8407f61b5536551b4
-
-## 大小(filesize)
-379.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=43123%E3%80%81_english_Dead+in+the+Water_Stabenow+Dana_.fb2)
+# english Dead in the Water Stabenow Dana
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：217.6 KB
 
-## 名称(book name)
-43123、_english_Dead in the Water_Stabenow Dana_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-217.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

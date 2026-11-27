@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E3%80%90%E4%B8%AD%E5%8C%BB%E3%80%91%E4%B8%AD%E5%8C%BB%E8%AF%8A%E6%96%AD%E5%AD%A6+%EF%BC%88%E4%BE%9B%E4%B8%AD%E5%8C%BB%E7%B1%BB%E4%B8%93%E4%B8%9A%E7%94%A8%EF%BC%89%28OCR%29.pdf)
+# 中医 中医诊断学 （供中医类专业用）
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：PDF
+- 大小：6.8 MB
 
-## 名称(book name)
-【中医】中医诊断学 （供中医类专业用）(OCR).pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-6.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

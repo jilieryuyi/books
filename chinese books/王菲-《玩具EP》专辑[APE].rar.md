@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%8E%8B%E8%8F%B2-%E3%80%8A%E7%8E%A9%E5%85%B7+EP%E3%80%8B%E4%B8%93%E8%BE%91%5BAPE%5D.rar)
+# 玩具 EP
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：2.5 MB
 
-## 名称(book name)
-王菲-《玩具 EP》专辑[APE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

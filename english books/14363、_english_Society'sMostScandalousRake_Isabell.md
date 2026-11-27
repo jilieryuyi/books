@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14363%E3%80%81_english_Society%27s+Most+Scandalous+Rake_Isabelle+Goddard_Harlequin.mobi)
+# english Society's Most Scandalous Rake Isabelle Goddard Harlequin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：325.2 KB
+- MD5：f9e478d19d280708da7a2a9ed56f18b2
 
-## 名称(book name)
-14363、_english_Society's Most Scandalous Rake_Isabelle Goddard_Harlequin.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-f9e478d19d280708da7a2a9ed56f18b2
-
-## 大小(filesize)
-325.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

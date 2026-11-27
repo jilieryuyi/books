@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1996+BEYOND%E6%9C%80%E7%8F%8D%E8%97%8F-ape.rar)
+# 1996 BEYOND最珍藏-ape
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：RAR
+- 大小：525.8 MB
 
-## 名称(book name)
-1996 BEYOND最珍藏-ape.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-525.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

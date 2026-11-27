@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%5BOracle.Database.11g.Performance.Tuning.Recipes%28%E7%AC%AC1%E7%89%88%29%5D.%28Oracle.Database.11g.Performance.Tuning.Recipes%29.Sam.Alapati.%E6%96%87%E5%AD%97%E7%89%88.pdf)
+# Sam.Alapati.文字版
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：31.5 MB
 
-## 名称(book name)
-[Oracle.Database.11g.Performance.Tuning.Recipes(第1版)].(Oracle.Database.11g.Performance.Tuning.Recipes).Sam.Alapati.文字版.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-31.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

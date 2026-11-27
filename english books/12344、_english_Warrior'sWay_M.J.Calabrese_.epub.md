@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12344%E3%80%81_english_Warrior%27s+Way_M.J.+Calabrese_.epub)
+# english Warrior's Way M.J. Calabrese
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：230.3 KB
+- MD5：e0a059a50fe78f7877053ad03c88cce5
 
-## 名称(book name)
-12344、_english_Warrior's Way_M.J. Calabrese_.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-e0a059a50fe78f7877053ad03c88cce5
-
-## 大小(filesize)
-230.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

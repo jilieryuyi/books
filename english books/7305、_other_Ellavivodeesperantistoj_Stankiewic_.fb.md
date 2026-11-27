@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7305%E3%80%81_other_El+la+vivo+de+esperantistoj_Stankiewic_.fb2)
+# other El la vivo de esperantistoj Stankiewic
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：789.4 KB
+- MD5：57f34dd03d668d1e6a18152f7c12a84d
 
-## 名称(book name)
-7305、_other_El la vivo de esperantistoj_Stankiewic_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-57f34dd03d668d1e6a18152f7c12a84d
-
-## 大小(filesize)
-789.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

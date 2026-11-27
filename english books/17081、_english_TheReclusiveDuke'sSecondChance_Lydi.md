@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=17081%E3%80%81_english_The+Reclusive+Duke%27s+Second+Chance_Lydia+Pembroke_.mobi)
+# english The Reclusive Duke's Second Chance Lydia Pembroke
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：577.8 KB
+- MD5：d60eed02241e98819a9e464490062001
 
-## 名称(book name)
-17081、_english_The Reclusive Duke's Second Chance_Lydia Pembroke_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-d60eed02241e98819a9e464490062001
-
-## 大小(filesize)
-577.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

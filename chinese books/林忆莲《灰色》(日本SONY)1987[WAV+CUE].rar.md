@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%9E%97%E5%BF%86%E8%8E%B2%E3%80%8A%E7%81%B0%E8%89%B2%E3%80%8B%28%E6%97%A5%E6%9C%ACSONY%291987%5BWAV%2BCUE%5D.rar)
+# 灰色
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：295 MB
 
-## 名称(book name)
-林忆莲《灰色》(日本SONY)1987[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-295 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

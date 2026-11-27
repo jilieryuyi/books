@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=8395%E3%80%81_english_Flight+of+Fancy_Catherine+Gayle_Night+Shift+Publishing.mobi)
+# english Flight of Fancy Catherine Gayle Night Shift Publishing
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：143.6 KB
+- MD5：5d8b35270d6993f2b4bf6c98adb8ec43
 
-## 名称(book name)
-8395、_english_Flight of Fancy_Catherine Gayle_Night Shift Publishing.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-5d8b35270d6993f2b4bf6c98adb8ec43
-
-## 大小(filesize)
-143.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=3850%E3%80%81_english_The+Burglar+In+The+Closet_Block+Lawrence_.fb2)
+# english The Burglar In The Closet Block Lawrence
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：496.4 KB
+- MD5：f8dc711500088d54eea6ad231fecb61b
 
-## 名称(book name)
-3850、_english_The Burglar In The Closet_Block Lawrence_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-f8dc711500088d54eea6ad231fecb61b
-
-## 大小(filesize)
-496.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

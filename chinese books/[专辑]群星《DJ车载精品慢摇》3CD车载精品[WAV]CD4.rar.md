@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%5B%E4%B8%93%E8%BE%91%5D%E7%BE%A4%E6%98%9F%E3%80%8ADJ%E8%BD%A6%E8%BD%BD%E7%B2%BE%E5%93%81%E6%85%A2%E6%91%87%E3%80%8B3CD%E8%BD%A6%E8%BD%BD%E7%B2%BE%E5%93%81%5BWAV%5DCD4.rar)
+# DJ车载精品慢摇
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：515.9 MB
 
-## 名称(book name)
-[专辑]群星《DJ车载精品慢摇》3CD车载精品[WAV]CD4.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-515.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

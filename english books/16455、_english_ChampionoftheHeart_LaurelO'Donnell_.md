@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=16455%E3%80%81_english_Champion+of+the+Heart_Laurel+O%27Donnell_Laurel+O%27Donnell.mobi)
+# english Champion of the Heart Laurel O'Donnell Laurel O'Donnell
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：1.1 MB
+- MD5：bc353e7e3abf655ce37590de8409f38c
 
-## 名称(book name)
-16455、_english_Champion of the Heart_Laurel O'Donnell_Laurel O'Donnell.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-bc353e7e3abf655ce37590de8409f38c
-
-## 大小(filesize)
-1.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

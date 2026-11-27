@@ -1,5 +1,14 @@
-# books
-[Millions of free e-book downloads](https://tutu365.netlify.app/)
+# books · 书库
 
+多语种电子书**书目索引站**（静态站，`.nojekyll` 关闭 Jekyll 构建）。
 
-[百万+电子书免费下载](https://tutu365.netlify.app/)
+- 总览 `index.html` / 全部书目 `catalog.html` / 关于 `about.html`
+- 书目数据 `data/books-<语种>.json`，页面按语种懒加载
+- 重新生成：`python tools/build_site.py --all`
+
+## 说明
+
+- 仓库里只有书目信息（书名、语言、格式、大小、MD5），没有书籍文件本体。
+- 历史上所有下载地址与解压密码已全部从仓库删除，站点不做任何外链跳转。
+- 因此本站不提供在线阅读与下载；找书请扫码联系。
+- 收录 292,541 册 / 18 个语种（打包清单清理 0 个文件）。

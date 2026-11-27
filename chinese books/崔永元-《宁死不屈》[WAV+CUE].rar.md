@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%B4%94%E6%B0%B8%E5%85%83+-%E3%80%8A%E5%AE%81%E6%AD%BB%E4%B8%8D%E5%B1%88%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# 宁死不屈
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：358.1 MB
 
-## 名称(book name)
-崔永元 -《宁死不屈》[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-358.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2521%E3%80%81_english_The+Highlander%27s+Improper+Wife_Tarah+Scott+%26+KyAnn+Waters_Drakon+Press.mobi)
+# english The Highlander's Improper Wife Tarah Scott & KyAnn Waters Drakon Press
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：450.4 KB
+- MD5：387d8c734f626794f1dceeb709712220
 
-## 名称(book name)
-2521、_english_The Highlander's Improper Wife_Tarah Scott & KyAnn Waters_Drakon Press.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-387d8c734f626794f1dceeb709712220
-
-## 大小(filesize)
-450.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

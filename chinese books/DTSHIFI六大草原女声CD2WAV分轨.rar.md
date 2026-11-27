@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS+HIFI%E5%85%AD%E5%A4%A7%E8%8D%89%E5%8E%9F%E5%A5%B3%E5%A3%B0CD2+WAV%E5%88%86%E8%BD%A8.rar)
+# DTS HIFI六大草原女声CD2 WAV分轨
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：607 MB
 
-## 名称(book name)
-DTS HIFI六大草原女声CD2 WAV分轨.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-607 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

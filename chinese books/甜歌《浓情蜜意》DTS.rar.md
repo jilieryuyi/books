@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%94%9C%E6%AD%8C%E3%80%8A%E6%B5%93%E6%83%85%E8%9C%9C%E6%84%8F%E3%80%8BDTS.rar)
+# 浓情蜜意
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：507 MB
 
-## 名称(book name)
-甜歌《浓情蜜意》DTS.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-507 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

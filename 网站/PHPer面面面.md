@@ -1,6 +1,7 @@
-[PHPer 面试指南-扩展阅读资源整理](https://laravel-china.org/articles/7651/phper-interview-guide-expanded-reading-resources-collation)
+# PHPer面面面
 
-[PHP 代码简洁之道 （ PHP Clean Code）](https://laravel-china.org/topics/7774/the-conciseness-of-the-php-code-php-clean-code)
+- 语言：未标注
+- 格式：未知
+- 大小：未标注
 
-
-
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

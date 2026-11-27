@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=12823%E3%80%81_english_A+Breath+of+Scandal_Elizabeth+Essex_St.+Martin%27s+Paperbacks.mobi)
+# english A Breath of Scandal Elizabeth Essex St. Martin's Paperbacks
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：555.5 KB
+- MD5：9fb08cac374c8e3e1ec00004271272e1
 
-## 名称(book name)
-12823、_english_A Breath of Scandal_Elizabeth Essex_St. Martin's Paperbacks.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-9fb08cac374c8e3e1ec00004271272e1
-
-## 大小(filesize)
-555.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

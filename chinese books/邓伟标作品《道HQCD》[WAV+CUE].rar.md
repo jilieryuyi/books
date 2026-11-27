@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%82%93%E4%BC%9F%E6%A0%87%E4%BD%9C%E5%93%81%E3%80%8A%E9%81%93+HQCD%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# 道 HQCD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：282.9 MB
 
-## 名称(book name)
-邓伟标作品《道 HQCD》[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-282.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

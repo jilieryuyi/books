@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=40863%E3%80%81_romanian_Sf_r_itul+Eternit__ii_Asimov+Isaac_.fb2)
+# romanian Sf r itul Eternit ii Asimov Isaac
 
-## 下载密码(download password)
-8078
+- 语言：romanian
+- 格式：FB2
+- 大小：184.2 KB
 
-## 名称(book name)
-40863、_romanian_Sf_r_itul Eternit__ii_Asimov Isaac_.fb2.fb2
-
-## 语言(language)
-romanian
-
-## MD5
-
-
-## 大小(filesize)
-184.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

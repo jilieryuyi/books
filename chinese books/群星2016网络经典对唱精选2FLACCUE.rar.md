@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%BE%A4%E6%98%9F+2016+%E7%BD%91%E7%BB%9C%E7%BB%8F%E5%85%B8%E5%AF%B9%E5%94%B1%E7%B2%BE%E9%80%89+2+FLAC+CUE+.rar)
+# 群星 2016 网络经典对唱精选 2 FLAC CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：533.6 MB
 
-## 名称(book name)
-群星 2016 网络经典对唱精选 2 FLAC CUE .rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-533.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4467%E3%80%81_english_How+to+Steal+a+Pirate%27s+Heart_Alexandra+Benedict_.mobi)
+# english How to Steal a Pirate's Heart Alexandra Benedict
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：329 KB
+- MD5：98b97e6c04764e539c526806f5f934b7
 
-## 名称(book name)
-4467、_english_How to Steal a Pirate's Heart_Alexandra Benedict_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-98b97e6c04764e539c526806f5f934b7
-
-## 大小(filesize)
-329 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

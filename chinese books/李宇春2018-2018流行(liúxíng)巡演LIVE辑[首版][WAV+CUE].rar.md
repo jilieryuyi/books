@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%9D%8E%E5%AE%87%E6%98%A52018+-+2018%E6%B5%81%E8%A1%8C%28li%C3%BA+x%C3%ADng%29%E5%B7%A1%E6%BC%94LIVE%E8%BE%91%5B%E9%A6%96%E7%89%88%5D%5BWAV%2BCUE%5D.rar)
+# 李宇春2018 - 2018流行巡演LIVE辑
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：414.1 MB
 
-## 名称(book name)
-李宇春2018 - 2018流行(liú xíng)巡演LIVE辑[首版][WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-414.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%9F%A9%E5%AE%9D%E4%BB%AA%E3%80%8A%E7%94%9C%E6%AD%8C%E5%A4%A9%E5%90%8E%C2%B7%E9%9F%A9%E5%AE%9D%E4%BB%AA%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# 甜歌天后·韩宝仪
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：447.9 MB
 
-## 名称(book name)
-韩宝仪《甜歌天后·韩宝仪》[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-447.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

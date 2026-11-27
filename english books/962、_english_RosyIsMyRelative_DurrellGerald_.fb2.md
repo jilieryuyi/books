@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=962%E3%80%81_english_Rosy+Is+My+Relative_Durrell+Gerald_.fb2)
+# english Rosy Is My Relative Durrell Gerald
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：426.7 KB
+- MD5：ae3807d20137445436428eb0028b4b1e
 
-## 名称(book name)
-962、_english_Rosy Is My Relative_Durrell Gerald_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-ae3807d20137445436428eb0028b4b1e
-
-## 大小(filesize)
-426.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

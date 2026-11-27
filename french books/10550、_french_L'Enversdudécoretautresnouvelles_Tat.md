@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10550%E3%80%81_french_L%27Envers+du+d%C3%A9cor+et+autres+nouvelles_Tatiana+de++Rosnay_12-21.epub)
+# french L'Envers du décor et autres nouvelles Tatiana de Rosnay 12-21
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：198.5 KB
+- MD5：f8d6d2c4527220e5df7c03ac82451511
 
-## 名称(book name)
-10550、_french_L'Envers du décor et autres nouvelles_Tatiana de  Rosnay_12-21.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-f8d6d2c4527220e5df7c03ac82451511
-
-## 大小(filesize)
-198.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

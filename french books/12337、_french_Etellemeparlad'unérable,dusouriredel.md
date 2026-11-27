@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12337%E3%80%81_french_Et+elle+me+parla+d%27un+%C3%A9rable%2C+du+sourire+de+l%27eau+et+de+l%27%C3%A9ternit%C3%A9_Antoine+PAJE_UNIVERS+POCHE.epub)
+# french Et elle me parla d'un érable du sourire de l'eau et de l'éternité Antoine PAJE UNIVERS POCHE
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：303.9 KB
+- MD5：593350c995d1cd9db015a7a2af11e5de
 
-## 名称(book name)
-12337、_french_Et elle me parla d'un érable, du sourire de l'eau et de l'éternité_Antoine PAJE_UNIVERS POCHE.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-593350c995d1cd9db015a7a2af11e5de
-
-## 大小(filesize)
-303.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

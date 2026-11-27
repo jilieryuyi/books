@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=23394%E3%80%81_english_Boy-craving+wife_Egan+Norma_.fb2)
+# english Boy-craving wife Egan Norma
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：149 KB
 
-## 名称(book name)
-23394、_english_Boy-craving wife_Egan Norma_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-149 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=14509%E3%80%81_english_The+Widow%27s+Kiss_Jane+Feather_Bantam.mobi)
+# english The Widow's Kiss Jane Feather Bantam
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：599.5 KB
+- MD5：59d384469549b742e4437db4fdad5f59
 
-## 名称(book name)
-14509、_english_The Widow's Kiss_Jane Feather_Bantam.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-59d384469549b742e4437db4fdad5f59
-
-## 大小(filesize)
-599.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

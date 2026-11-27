@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2432%E3%80%81_english_Stealing+A+Lady%27s+Heart_Tammy+Andresen_.mobi)
+# english Stealing A Lady's Heart Tammy Andresen
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：346.2 KB
+- MD5：97ae8d7bd3718f34b6275f5d25adbebf
 
-## 名称(book name)
-2432、_english_Stealing A Lady's Heart_Tammy Andresen_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-97ae8d7bd3718f34b6275f5d25adbebf
-
-## 大小(filesize)
-346.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

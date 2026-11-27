@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7096%E3%80%81_russian_%D0%92%D1%81%D0%B5+%D0%BE+%D1%80%D0%BE%D0%BC%D0%B5_%D0%94%D1%83%D0%B1%D1%80%D0%BE%D0%B2%D0%B8%D0%BD+%D0%98%D0%B2%D0%B0%D0%BD_.fb2)
+# Все о роме
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：894.3 KB
+- MD5：dbe5ed6d8f44815d277c28be8eac2896
 
-## 名称(book name)
-7096、_russian_Все о роме_Дубровин Иван_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-dbe5ed6d8f44815d277c28be8eac2896
-
-## 大小(filesize)
-894.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

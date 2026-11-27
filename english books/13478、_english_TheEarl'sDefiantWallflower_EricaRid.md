@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=13478%E3%80%81_english_The+Earl%27s+Defiant+Wallflower_Erica+Ridley_Intrepid+Reads.mobi)
+# english The Earl's Defiant Wallflower Erica Ridley Intrepid Reads
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：932.4 KB
+- MD5：2040505e513026958f65532b3113e8f2
 
-## 名称(book name)
-13478、_english_The Earl's Defiant Wallflower_Erica Ridley_Intrepid Reads.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-2040505e513026958f65532b3113e8f2
-
-## 大小(filesize)
-932.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

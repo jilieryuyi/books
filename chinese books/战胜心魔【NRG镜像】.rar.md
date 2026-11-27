@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%88%98%E8%83%9C%E5%BF%83%E9%AD%94%E3%80%90NRG%E9%95%9C%E5%83%8F%E3%80%91.rar)
+# 战胜心魔 NRG镜像
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：103.5 MB
 
-## 名称(book name)
-战胜心魔【NRG镜像】.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-103.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

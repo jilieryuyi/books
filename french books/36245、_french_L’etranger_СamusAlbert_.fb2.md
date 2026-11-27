@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=36245%E3%80%81_french_L%E2%80%99etranger_%D0%A1amus+Albert_.fb2)
+# french L’etranger Сamus Albert
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：150.6 KB
 
-## 名称(book name)
-36245、_french_L’etranger_Сamus Albert_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-
-
-## 大小(filesize)
-150.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

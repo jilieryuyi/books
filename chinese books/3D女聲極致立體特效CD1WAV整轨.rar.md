@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=3D%E5%A5%B3%E8%81%B2+%E6%A5%B5%E8%87%B4%E7%AB%8B%E9%AB%94%E7%89%B9%E6%95%88CD1+WAV%E6%95%B4%E8%BD%A8.rar)
+# 3D女聲 極致立體特效CD1 WAV整轨
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：532.1 MB
 
-## 名称(book name)
-3D女聲 極致立體特效CD1 WAV整轨.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-532.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

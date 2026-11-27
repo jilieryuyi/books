@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%A4%BE%E4%BC%9A%E6%80%A7%E5%8A%A8%E7%89%A9_Elliot+Aronson+%5BAronson%2C+Elliot%5D__5288222_ea03812ce8ade4c575954f47cd75177c.epub)
+# 社会性动物 Elliot Aronson 5288222 ea03812ce8ade4c575954f47cd75177c
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：478.3 KB
 
-## 名称(book name)
-社会性动物_Elliot Aronson [Aronson, Elliot]__5288222_ea03812ce8ade4c575954f47cd75177c.epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-478.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

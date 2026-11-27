@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=14596%E3%80%81_english_Return+of+Scandal%27s+Son_Janice+Preston_Harlequin.mobi)
+# english Return of Scandal's Son Janice Preston Harlequin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：538.6 KB
+- MD5：9e9d6b0fd21574310fb634c6f8979ce8
 
-## 名称(book name)
-14596、_english_Return of Scandal's Son_Janice Preston_Harlequin.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-9e9d6b0fd21574310fb634c6f8979ce8
-
-## 大小(filesize)
-538.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

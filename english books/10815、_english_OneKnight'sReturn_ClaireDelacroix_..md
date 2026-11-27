@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=10815%E3%80%81_english_One+Knight%27s+Return_Claire+Delacroix_.mobi)
+# english One Knight's Return Claire Delacroix
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：752 KB
+- MD5：8c7f262f0fe582d6fa7bd3f51f38ae47
 
-## 名称(book name)
-10815、_english_One Knight's Return_Claire Delacroix_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-8c7f262f0fe582d6fa7bd3f51f38ae47
-
-## 大小(filesize)
-752 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

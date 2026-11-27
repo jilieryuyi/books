@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=DTS-%E7%99%BE%E5%B9%B4%E5%A5%BD%E6%AD%8C2+%E5%9B%BD%E8%AF%AD%E8%80%81%E6%AD%8C2CD1%5BWAV%5D.zip)
+# DTS-百年好歌2 国语老歌2CD1
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：638 MB
 
-## 名称(book name)
-DTS-百年好歌2 国语老歌2CD1[WAV].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-638 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

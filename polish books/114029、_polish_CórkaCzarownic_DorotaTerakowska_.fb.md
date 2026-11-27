@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=114029%E3%80%81_polish_C%C3%B3rka+Czarownic_Dorota+Terakowska_.fb2)
+# polish Córka Czarownic Dorota Terakowska
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：250 KB
 
-## 名称(book name)
-114029、_polish_Córka Czarownic_Dorota Terakowska_.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-
-
-## 大小(filesize)
-250 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

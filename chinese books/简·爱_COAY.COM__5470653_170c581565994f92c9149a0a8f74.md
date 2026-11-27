@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E7%AE%80%C2%B7%E7%88%B1_COAY.COM__5470653_170c581565994f92c9149a0a8f74333a.epub)
+# 简·爱 COAY.COM 5470653 170c581565994f92c9149a0a8f74333a
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：565.5 KB
 
-## 名称(book name)
-简·爱_COAY.COM__5470653_170c581565994f92c9149a0a8f74333a.epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-565.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

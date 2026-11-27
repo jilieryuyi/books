@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=10310%E3%80%81_french_L%27ARMES+tome+3_Celina+Rose_Rouge+Noir+Editions.epub)
+# french L'ARMES tome 3 Celina Rose Rouge Noir Editions
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：1.6 MB
+- MD5：faf73a3db28747f0e26e95d7a5e1765d
 
-## 名称(book name)
-10310、_french_L'ARMES tome 3_Celina Rose_Rouge Noir Editions.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-faf73a3db28747f0e26e95d7a5e1765d
-
-## 大小(filesize)
-1.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

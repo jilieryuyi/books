@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=12370%E3%80%81_english_Pretend+You%27re+Mine_Hailey+Smoke+_.epub)
+# english Pretend You're Mine Hailey Smoke
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：160.4 KB
+- MD5：8ae120ecad4dd47347115c4b9af2fe78
 
-## 名称(book name)
-12370、_english_Pretend You're Mine_Hailey Smoke _.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-8ae120ecad4dd47347115c4b9af2fe78
-
-## 大小(filesize)
-160.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

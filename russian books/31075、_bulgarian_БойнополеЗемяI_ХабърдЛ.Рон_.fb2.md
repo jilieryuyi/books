@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=31075%E3%80%81_bulgarian_%D0%91%D0%BE%D0%B9%D0%BD%D0%BE+%D0%BF%D0%BE%D0%BB%D0%B5+%D0%97%D0%B5%D0%BC%D1%8F+I_%D0%A5%D0%B0%D0%B1%D1%8A%D1%80%D0%B4+%D0%9B.+%D0%A0%D0%BE%D0%BD_.fb2)
+# bulgarian Бойно поле Земя I Хабърд Л. Рон
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：835 KB
 
-## 名称(book name)
-31075、_bulgarian_Бойно поле Земя I_Хабърд Л. Рон_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-835 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

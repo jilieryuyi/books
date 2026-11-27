@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=37628%E3%80%81_russian_%D0%9C%D0%BE%D1%80%D0%B5+%D0%98%D0%BC%D0%B5%D0%BD_%D0%9E%D0%BD%D0%BE%D0%B9%D0%BA%D0%BE+%D0%9E%D0%BB%D1%8C%D0%B3%D0%B0__.fb2)
+# Море Имен
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：608.2 KB
 
-## 名称(book name)
-37628、_russian_Море Имен_Онойко Ольга__.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-608.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

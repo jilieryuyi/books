@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2069%E3%80%81_english_Horse+Heaven+Hill_Zane+Grey_Distributed+Proofreaders+Canada.epub)
+# english Horse Heaven Hill Zane Grey Distributed Proofreaders Canada
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：510.1 KB
+- MD5：3d9274ce07ad53f05427f78533fbd598
 
-## 名称(book name)
-2069、_english_Horse Heaven Hill_Zane Grey_Distributed Proofreaders Canada.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-3d9274ce07ad53f05427f78533fbd598
-
-## 大小(filesize)
-510.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

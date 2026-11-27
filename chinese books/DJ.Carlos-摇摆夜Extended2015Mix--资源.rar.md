@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DJ.Carlos-%E6%91%87%E6%91%86%E5%A4%9CExtended2015Mix--%E8%B5%84%E6%BA%90.rar)
+# DJ.Carlos-摇摆夜Extended2015Mix--资源
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：132.4 MB
 
-## 名称(book name)
-DJ.Carlos-摇摆夜Extended2015Mix--资源.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-132.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

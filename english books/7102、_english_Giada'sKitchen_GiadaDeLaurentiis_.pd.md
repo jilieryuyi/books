@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7102%E3%80%81_english_Giada%27s+Kitchen_Giada+De+Laurentiis_.pdf)
+# english Giada's Kitchen Giada De Laurentiis
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：10.6 MB
+- MD5：9cf6743fc3e63b6aa8a0ce3e3c69a443
 
-## 名称(book name)
-7102、_english_Giada's Kitchen_Giada De Laurentiis_.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-9cf6743fc3e63b6aa8a0ce3e3c69a443
-
-## 大小(filesize)
-10.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

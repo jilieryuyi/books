@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=beyond-amani+%E7%BA%A2%E9%98%B3%E7%94%B5%E8%A7%86%E5%8F%B0.avi)
+# beyond-amani 红阳电视台.avi.avi
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：11.2 MB
 
-## 名称(book name)
-beyond-amani 红阳电视台.avi.avi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-11.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

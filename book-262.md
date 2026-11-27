@@ -1,4 +1,3 @@
-[下载地址](https://voluble-croquembouche-d321dc.netlify.app)
 ````
 1、【中医】伤寒论校注 刘渡舟主编.pdf__books
 2、【中医】伤寒论现代研究丛刊  伤寒论文献通考（钱超尘）.pdf__books

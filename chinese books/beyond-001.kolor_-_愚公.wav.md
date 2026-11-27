@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-001.kolor_-_%E6%84%9A%E5%85%AC.wav)
+# beyond-001.kolor - 愚公.wav.wav
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：55.7 MB
 
-## 名称(book name)
-beyond-001.kolor_-_愚公.wav.wav
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-55.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

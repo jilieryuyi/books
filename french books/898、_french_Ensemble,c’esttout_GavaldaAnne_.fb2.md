@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=898%E3%80%81_french_Ensemble%2C+c%E2%80%99est+tout_Gavalda+Anne_.fb2)
+# french Ensemble c’est tout Gavalda Anne
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：470.7 KB
+- MD5：6b61cdab51ed3a7959ae1dbec7cc6b74
 
-## 名称(book name)
-898、_french_Ensemble, c’est tout_Gavalda Anne_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-6b61cdab51ed3a7959ae1dbec7cc6b74
-
-## 大小(filesize)
-470.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

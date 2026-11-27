@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8880%E3%80%81_english_Lady+Varney%27s+Risque+Business_Cerise+DeLand_.mobi)
+# english Lady Varney's Risque Business Cerise DeLand
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：207.8 KB
+- MD5：ae59483b9774863d08cdd280ea1cf1ef
 
-## 名称(book name)
-8880、_english_Lady Varney's Risque Business_Cerise DeLand_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-ae59483b9774863d08cdd280ea1cf1ef
-
-## 大小(filesize)
-207.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

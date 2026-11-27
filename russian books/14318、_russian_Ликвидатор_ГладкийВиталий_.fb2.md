@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14318%E3%80%81_russian_%D0%9B%D0%B8%D0%BA%D0%B2%D0%B8%D0%B4%D0%B0%D1%82%D0%BE%D1%80_%D0%93%D0%BB%D0%B0%D0%B4%D0%BA%D0%B8%D0%B9+%D0%92%D0%B8%D1%82%D0%B0%D0%BB%D0%B8%D0%B9_.fb2)
+# Ликвидатор
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：13.1 MB
+- MD5：959c6703f95a0727d10881867db99c66
 
-## 名称(book name)
-14318、_russian_Ликвидатор_Гладкий Виталий_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-959c6703f95a0727d10881867db99c66
-
-## 大小(filesize)
-13.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

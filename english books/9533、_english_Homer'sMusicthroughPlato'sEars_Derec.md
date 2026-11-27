@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9533%E3%80%81_english_Homer%27s+Music+through+Plato%27s+Ears_Dereck+Wayne+Basinger_.pdf)
+# english Homer's Music through Plato's Ears Dereck Wayne Basinger
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：674 KB
+- MD5：ee734b8dd1ffa922ffebfb8df1675aa7
 
-## 名称(book name)
-9533、_english_Homer's Music through Plato's Ears_Dereck Wayne Basinger_.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-ee734b8dd1ffa922ffebfb8df1675aa7
-
-## 大小(filesize)
-674 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

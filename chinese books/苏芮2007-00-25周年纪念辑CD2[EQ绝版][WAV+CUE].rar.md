@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E8%8B%8F%E8%8A%AE2007-00-25%E5%91%A8%E5%B9%B4%E7%BA%AA%E5%BF%B5%E8%BE%91+CD2%5BEQ%E7%BB%9D%E7%89%88%5D%5BWAV%2BCUE%5D.rar)
+# 苏芮2007-00-25周年纪念辑 CD2
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：384.9 MB
 
-## 名称(book name)
-苏芮2007-00-25周年纪念辑 CD2[EQ绝版][WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-384.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

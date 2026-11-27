@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14399%E3%80%81_english_Whirlwind+Affair_Jacquie+D%27Alessandro_.mobi)
+# english Whirlwind Affair Jacquie D'Alessandro
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：465.9 KB
+- MD5：c0921d7393ec36a3d5c4b82722ac7dc7
 
-## 名称(book name)
-14399、_english_Whirlwind Affair_Jacquie D'Alessandro_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-c0921d7393ec36a3d5c4b82722ac7dc7
-
-## 大小(filesize)
-465.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

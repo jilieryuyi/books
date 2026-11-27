@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7645%E3%80%81_english_Slave+of+Sarma_Lord+Jeffrey_.fb2)
+# english Slave of Sarma Lord Jeffrey
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：1.4 MB
+- MD5：f470dc0fc8501c241d08d5dc37e21ed7
 
-## 名称(book name)
-7645、_english_Slave of Sarma_Lord Jeffrey_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-f470dc0fc8501c241d08d5dc37e21ed7
-
-## 大小(filesize)
-1.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

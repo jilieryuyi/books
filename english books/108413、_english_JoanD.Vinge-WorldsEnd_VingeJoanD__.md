@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=108413%E3%80%81_english_Joan+D.+Vinge+-+Worlds+End_Vinge+Joan+D__.txt)
+# english Joan D. Vinge - Worlds End Vinge Joan D
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：TXT
+- 大小：365.8 KB
 
-## 名称(book name)
-108413、_english_Joan D. Vinge - Worlds End_Vinge Joan D__.txt.txt
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-365.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

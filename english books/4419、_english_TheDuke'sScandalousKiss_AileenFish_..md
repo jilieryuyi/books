@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4419%E3%80%81_english_The+Duke%27s+Scandalous+Kiss_Aileen+Fish_.mobi)
+# english The Duke's Scandalous Kiss Aileen Fish
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：171.2 KB
+- MD5：5da5ce136077e0e192cfa8d787225419
 
-## 名称(book name)
-4419、_english_The Duke's Scandalous Kiss_Aileen Fish_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-5da5ce136077e0e192cfa8d787225419
-
-## 大小(filesize)
-171.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7907%E3%80%81_english_Compromised+by+the+Prince%27s+Touch_Bronwyn+Scott_.mobi)
+# english Compromised by the Prince's Touch Bronwyn Scott
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：863.1 KB
+- MD5：133d978a678ef16e3672c6216d023018
 
-## 名称(book name)
-7907、_english_Compromised by the Prince's Touch_Bronwyn Scott_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-133d978a678ef16e3672c6216d023018
-
-## 大小(filesize)
-863.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

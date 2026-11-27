@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2009-%E9%BE%9A%E7%8E%A5%E3%80%8A%E9%9D%93%E5%A3%B0%E6%AD%8C%E5%90%8E%28DSD%29%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# 靓声歌后
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：469.2 MB
 
-## 名称(book name)
-2009-龚玥《靓声歌后(DSD)》[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-469.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=12512%E3%80%81__Aristotle%27s+School_+A+Study+of+a+Greek+Education+Institution_John+Patrick+Lynch_.pdf)
+# Aristotle's School A Study of a Greek Education Institution John Patrick Lynch
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：46.1 MB
+- MD5：8bd1dd57a11c36420e336e7c09caaac2
 
-## 名称(book name)
-12512、__Aristotle's School_ A Study of a Greek Education Institution_John Patrick Lynch_.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-8bd1dd57a11c36420e336e7c09caaac2
-
-## 大小(filesize)
-46.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

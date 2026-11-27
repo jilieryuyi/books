@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7419%E3%80%81_english_The+Rebel+Captain%27s+Royalist+Bride_Anne+Herries_.mobi)
+# english The Rebel Captain's Royalist Bride Anne Herries
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：324.6 KB
+- MD5：31cf600ce1d3471ab90d6e502be623bf
 
-## 名称(book name)
-7419、_english_The Rebel Captain's Royalist Bride_Anne Herries_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-31cf600ce1d3471ab90d6e502be623bf
-
-## 大小(filesize)
-324.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

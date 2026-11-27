@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=16265%E3%80%81_english_Deer+_%26+Deer+Hunting_%27s+Guide+to+Better+Bow-Hunting+-+PDFDrive.com_Editors+of+Deer+%26+Deer+Hunting+Magazine_F%2BW+Media%2C+Inc..pdf)
+# english Deer & Deer Hunting 's Guide to Better Bow-Hunting - PDFDrive.com Editors of Deer & Deer Hunting Magazine F+W Media Inc
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：2.8 MB
+- MD5：a514a04e173cab3990026643a0d1d237
 
-## 名称(book name)
-16265、_english_Deer _& Deer Hunting_'s Guide to Better Bow-Hunting - PDFDrive.com_Editors of Deer & Deer Hunting Magazine_F+W Media, Inc..pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-a514a04e173cab3990026643a0d1d237
-
-## 大小(filesize)
-2.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

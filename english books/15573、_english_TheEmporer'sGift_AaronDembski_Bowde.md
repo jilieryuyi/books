@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15573%E3%80%81_english_The+Emporer%27s+Gift_Aaron+Dembski_Bowden+%5BDembski_Bowden%2C+Aaron%5D_Black+Library.epub)
+# english The Emporer's Gift Aaron Dembski Bowden Black Library
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：489.2 KB
+- MD5：23ebf86ae7cc80e6eb58db70fd90c167
 
-## 名称(book name)
-15573、_english_The Emporer's Gift_Aaron Dembski_Bowden [Dembski_Bowden, Aaron]_Black Library.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-23ebf86ae7cc80e6eb58db70fd90c167
-
-## 大小(filesize)
-489.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

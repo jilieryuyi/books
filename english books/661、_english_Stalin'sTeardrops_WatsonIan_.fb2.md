@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=661%E3%80%81_english_Stalin%27s+Teardrops_Watson+Ian_.fb2)
+# english Stalin's Teardrops Watson Ian
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：5.5 MB
+- MD5：4af719e8b576f5be42be845fcb5b1290
 
-## 名称(book name)
-661、_english_Stalin's Teardrops_Watson Ian_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-4af719e8b576f5be42be845fcb5b1290
-
-## 大小(filesize)
-5.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

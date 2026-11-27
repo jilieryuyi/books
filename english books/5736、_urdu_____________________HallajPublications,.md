@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=5736%E3%80%81_urdu____+__+___+_______+_____Hallaj+Publications%2C+Karachi..pdf)
+# urdu Hallaj Publications Karachi
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：2.6 MB
+- MD5：7f8b0519e7757b64defa45a105e3d6ed
 
-## 名称(book name)
-5736、_urdu____ __ ___ _______ _____Hallaj Publications, Karachi..pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-7f8b0519e7757b64defa45a105e3d6ed
-
-## 大小(filesize)
-2.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

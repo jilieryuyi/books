@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=beyond_%E6%94%BE%E6%9A%91%E5%81%87CH06.rmvb)
+# beyond 放暑假CH06.rmvb.rmvb
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：159.1 MB
 
-## 名称(book name)
-beyond_放暑假CH06.rmvb.rmvb
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-159.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

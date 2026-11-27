@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=422%E3%80%81_english_New+World+Inferno_Jennifer+Wilson_.pdf)
+# english New World Inferno Jennifer Wilson
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：1.4 MB
+- MD5：6ce4aa5c34b0f0aed5f04df8f91ebf40
 
-## 名称(book name)
-422、_english_New World Inferno_Jennifer Wilson_.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-6ce4aa5c34b0f0aed5f04df8f91ebf40
-
-## 大小(filesize)
-1.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

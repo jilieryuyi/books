@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2496%E3%80%81%E6%8A%89%E6%8B%A9%E6%97%B6%E5%88%BB_%E4%B9%94%E6%B2%BB_%E6%B2%83%E5%85%8B_%E5%B8%83%E4%BB%80%E8%87%AA%E4%BC%A0%EF%BC%88%E7%B2%BE%E7%BC%96%E5%9B%BE%E6%96%87%E7%89%88%EF%BC%89_%E4%B9%94%E6%B2%BB_%E6%B2%83%E5%85%8B_%E5%B8%83%E4%BB%80_CTCCN.azw3)
+# 抉择时刻 乔治 沃克 布什自传（精编图文版） 乔治 沃克 布什 CTCCN
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：AZW3
+- 大小：822.9 KB
 
-## 名称(book name)
-2496、抉择时刻_乔治_沃克_布什自传（精编图文版）_乔治_沃克_布什_CTCCN.azw3.azw3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-822.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

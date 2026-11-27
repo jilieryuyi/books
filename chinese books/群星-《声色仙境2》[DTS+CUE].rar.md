@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%BE%A4%E6%98%9F+-%E3%80%8A%E5%A3%B0%E8%89%B2%E4%BB%99%E5%A2%832%E3%80%8B%5BDTS%2BCUE%5D.rar)
+# 声色仙境2
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：446.5 MB
 
-## 名称(book name)
-群星 -《声色仙境2》[DTS+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-446.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

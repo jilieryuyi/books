@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4603%E3%80%81_english_The+Rogue%27s+Last+Scandal_Alina+K.+Field_.mobi)
+# english The Rogue's Last Scandal Alina K. Field
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：484.2 KB
+- MD5：8e17192f309ad743faa0443ac194f585
 
-## 名称(book name)
-4603、_english_The Rogue's Last Scandal_Alina K. Field_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-8e17192f309ad743faa0443ac194f585
-
-## 大小(filesize)
-484.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

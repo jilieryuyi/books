@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15684%E3%80%81_french_Un+go_t+d%27Angleterre+%28MM%29+%28French+Edition%29_K.J.+Charles+%5BCharles%2C+K.J.%5D_MxM+Bookmark.epub)
+# french Un go t d'Angleterre K.J. Charles MxM Bookmark
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：323.3 KB
+- MD5：f6538154196fa24f3d05c22dacc9c0d3
 
-## 名称(book name)
-15684、_french_Un go_t d'Angleterre (MM) (French Edition)_K.J. Charles [Charles, K.J.]_MxM Bookmark.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-f6538154196fa24f3d05c22dacc9c0d3
-
-## 大小(filesize)
-323.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=XML%E6%8C%87%E5%8D%97.chm)
+# XML指南
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：CHM
+- 大小：185 KB
 
-## 名称(book name)
-XML指南.chm.chm
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-185 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

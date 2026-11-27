@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E6%AD%A6%E6%B1%89%E6%96%B0%E5%86%A0%E4%B9%8B%E7%96%AB%E5%8F%B2%E4%BA%8B%E6%97%A5%E5%BF%97%EF%BC%88%E5%88%9D%E7%A8%BF%EF%BC%89_Honglei+Cheng__5459037_c6afcdc56b6659bcb123688660e49eec.pdf)
+# 武汉新冠之疫史事日志（初稿） Honglei Cheng 5459037 c6afcdc56b6659bcb123688660e49eec
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：11 MB
 
-## 名称(book name)
-武汉新冠之疫史事日志（初稿）_Honglei Cheng__5459037_c6afcdc56b6659bcb123688660e49eec.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-11 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

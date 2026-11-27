@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=44446%E3%80%81_russian_%D0%A1%D0%B2%D0%B0%D1%82_%D0%A1%D0%B0%D0%BA%D0%B8__.fb2)
+# Сват
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：714.4 KB
 
-## 名称(book name)
-44446、_russian_Сват_Саки__.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-714.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

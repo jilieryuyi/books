@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13406%E3%80%81_french_Ballade+d%27un+amour+inachev%C3%A9_Louis-Philippe+Dalembert+%28Ha_ti%29+%5BDalembert%2C+Louis-Philippe%5D_Mercure+de+France.epub)
+# french Ballade d'un amour inachevé Louis-Philippe Dalembert Mercure de France
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：251.2 KB
+- MD5：6addce02ddc1f4e4873785abc1a05ceb
 
-## 名称(book name)
-13406、_french_Ballade d'un amour inachevé_Louis-Philippe Dalembert (Ha_ti) [Dalembert, Louis-Philippe]_Mercure de France.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-6addce02ddc1f4e4873785abc1a05ceb
-
-## 大小(filesize)
-251.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

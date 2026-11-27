@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%AD%99%E6%82%A6%E3%80%8A%E5%A5%BD%E4%BA%BA%E5%A5%BD%E6%A2%A6%E3%80%8BAPE%E6%95%B4%E8%BD%A8.rar)
+# 好人好梦
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：2.5 MB
 
-## 名称(book name)
-孙悦《好人好梦》APE整轨.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

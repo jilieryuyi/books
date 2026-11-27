@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2804%E3%80%81_english_The+Discerning+Gentleman%27s+Guide_Virginia+Heath_.mobi)
+# english The Discerning Gentleman's Guide Virginia Heath
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：615.2 KB
+- MD5：c55ff60cc4ba41cfcc7f6ddb74d1b995
 
-## 名称(book name)
-2804、_english_The Discerning Gentleman's Guide_Virginia Heath_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-c55ff60cc4ba41cfcc7f6ddb74d1b995
-
-## 大小(filesize)
-615.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

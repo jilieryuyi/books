@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14404%E3%80%81_english_Seduced+at+Midnight_Jacquie+D%27+Alessandro_Berkley.mobi)
+# english Seduced at Midnight Jacquie D' Alessandro Berkley
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：567 KB
+- MD5：fbffa7572026535de6f398ae8739a622
 
-## 名称(book name)
-14404、_english_Seduced at Midnight_Jacquie D' Alessandro_Berkley.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-fbffa7572026535de6f398ae8739a622
-
-## 大小(filesize)
-567 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

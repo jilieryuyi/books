@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=51714%E3%80%81_polish_Zagubiona+Przysz_o___Boru%C5%84+Krzysztof+Trepka+Andrzej_.fb2)
+# polish Zagubiona Przysz o Boruń Krzysztof Trepka Andrzej
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：403.6 KB
 
-## 名称(book name)
-51714、_polish_Zagubiona Przysz_o___Boruń Krzysztof Trepka Andrzej_.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-
-
-## 大小(filesize)
-403.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

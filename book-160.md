@@ -1,4 +1,3 @@
-[下载地址](https://tutu365.netlify.app)
 ````
 1、38256、_english_The Judas gate_Higgins Jack_.fb2__pilimi-zlib-0-119999
 2、38257、_english_The wolf at the door_Higgins Jack_.fb2__pilimi-zlib-0-119999

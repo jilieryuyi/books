@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%99%88%E7%91%9E%E3%80%8A%E8%AF%95%E6%9C%BA%E9%99%88%E7%91%9E%E3%80%8B%5BDTS+%2BWAV%5D.rar)
+# 试机陈瑞
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：647.6 MB
 
-## 名称(book name)
-陈瑞《试机陈瑞》[DTS +WAV].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-647.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

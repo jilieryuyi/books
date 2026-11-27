@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8093%E3%80%81_russian_%D0%A7%D1%83%D0%B4%D0%B0%D0%BA%D0%B8+%D0%B8+%D0%BF%D1%80%D0%B8%D0%B4%D1%83%D1%80%D0%BA%D0%B8%21+%D0%9F%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D0%B9+%D0%B4%D0%B0%D0%BB%D1%8C%D1%88%D0%B5%21_%D0%A8%D0%B5%D0%BF%D0%B5%D0%BB%D0%B5%D0%B2+%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80_.fb2)
+# Чудаки и придурки! Передай дальше!
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：4.6 MB
+- MD5：3c6a7b931f9167f03c9f6f14c2ef08d8
 
-## 名称(book name)
-8093、_russian_Чудаки и придурки! Передай дальше!_Шепелев Виктор_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-3c6a7b931f9167f03c9f6f14c2ef08d8
-
-## 大小(filesize)
-4.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

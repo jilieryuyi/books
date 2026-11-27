@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=6115%E3%80%81_english_The+Cold+Moon_Deaver+Jeffery_.fb2)
+# english The Cold Moon Deaver Jeffery
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：437.7 KB
+- MD5：4b00c9da596184e9694b11921f4a53a4
 
-## 名称(book name)
-6115、_english_The Cold Moon_Deaver Jeffery_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-4b00c9da596184e9694b11921f4a53a4
-
-## 大小(filesize)
-437.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

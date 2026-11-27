@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=202%E3%80%81_english_Discovering+Grace_Sally+Britton_.mobi)
+# english Discovering Grace Sally Britton
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：421.9 KB
+- MD5：0c21353e70368c51656678a531f25e36
 
-## 名称(book name)
-202、_english_Discovering Grace_Sally Britton_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-0c21353e70368c51656678a531f25e36
-
-## 大小(filesize)
-421.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

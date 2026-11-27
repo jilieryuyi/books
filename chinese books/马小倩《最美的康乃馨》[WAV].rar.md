@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%A9%AC%E5%B0%8F%E5%80%A9%E3%80%8A%E6%9C%80%E7%BE%8E%E7%9A%84%E5%BA%B7%E4%B9%83%E9%A6%A8%E3%80%8B%5BWAV%5D.rar)
+# 最美的康乃馨
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：395.1 MB
 
-## 名称(book name)
-马小倩《最美的康乃馨》[WAV].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-395.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7273%E3%80%81_french_C%27est+quoi+la+s%C3%A9rendipit%C3%A9+__Daniele+Bourcier+%26+Pek+van+Andel+%5BBourcier%2C+Daniele%5D_Le+Courrier+du+Livre.epub)
+# french C'est quoi la sérendipité Daniele Bourcier & Pek van Andel Le Courrier du Livre
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：8.8 MB
+- MD5：569abf943a675650bd349b8e47ed3d7e
 
-## 名称(book name)
-7273、_french_C'est quoi la sérendipité __Daniele Bourcier & Pek van Andel [Bourcier, Daniele]_Le Courrier du Livre.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-569abf943a675650bd349b8e47ed3d7e
-
-## 大小(filesize)
-8.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

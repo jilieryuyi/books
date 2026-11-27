@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E6%9E%97%E5%BF%86%E8%8E%B2-%E3%80%8ASANDY%26ME%28K2HD%29%E9%BB%91%E8%83%B6+2CD%E3%80%8B%5BWAV%2BCUE%5DCD2.rar)
+# SANDY&ME黑胶 2CD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：459.3 MB
 
-## 名称(book name)
-林忆莲-《SANDY&ME(K2HD)黑胶 2CD》[WAV+CUE]CD2.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-459.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

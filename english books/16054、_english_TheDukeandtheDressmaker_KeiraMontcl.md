@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16054%E3%80%81_english_The+Duke+and+the+Dressmaker_Keira+Montclair_Keira+Montclair.mobi)
+# english The Duke and the Dressmaker Keira Montclair Keira Montclair
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：391.6 KB
+- MD5：6bd995f50f00c93259364dec519c401c
 
-## 名称(book name)
-16054、_english_The Duke and the Dressmaker_Keira Montclair_Keira Montclair.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-6bd995f50f00c93259364dec519c401c
-
-## 大小(filesize)
-391.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

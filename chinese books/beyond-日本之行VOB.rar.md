@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=beyond-%E6%97%A5%E6%9C%AC%E4%B9%8B%E8%A1%8CVOB.rar)
+# beyond-日本之行VOB
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：RAR
+- 大小：4.1 GB
 
-## 名称(book name)
-beyond-日本之行VOB.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-4.1 GB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

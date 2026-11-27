@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2642%E3%80%81_english_Dark+Obsession_Lynette+Eason+%5BEason%2C+Lynette%5D_Harlequin.epub)
+# english Dark Obsession Lynette Eason Harlequin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：175.9 KB
+- MD5：e5df8e7ff524d09c13be65ca4b10c222
 
-## 名称(book name)
-2642、_english_Dark Obsession_Lynette Eason [Eason, Lynette]_Harlequin.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-e5df8e7ff524d09c13be65ca4b10c222
-
-## 大小(filesize)
-175.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

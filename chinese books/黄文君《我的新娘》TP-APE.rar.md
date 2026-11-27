@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%BB%84%E6%96%87%E5%90%9B%E3%80%8A%E6%88%91%E7%9A%84%E6%96%B0%E5%A8%98%E3%80%8BTP-APE.rar)
+# 我的新娘
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：265.4 MB
 
-## 名称(book name)
-黄文君《我的新娘》TP-APE.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-265.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

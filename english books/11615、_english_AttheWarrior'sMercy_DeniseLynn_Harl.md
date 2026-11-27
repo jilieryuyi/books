@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=11615%E3%80%81_english_At+the+Warrior%27s+Mercy_Denise+Lynn_Harlequin.mobi)
+# english At the Warrior's Mercy Denise Lynn Harlequin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：773.2 KB
+- MD5：4dd7cb081f29eda2b1dedb3bbc17de8a
 
-## 名称(book name)
-11615、_english_At the Warrior's Mercy_Denise Lynn_Harlequin.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-4dd7cb081f29eda2b1dedb3bbc17de8a
-
-## 大小(filesize)
-773.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

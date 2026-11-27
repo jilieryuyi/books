@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%97%93%E9%9F%B3%E6%95%A3%E5%8F%91%E7%81%B5%E5%BC%8F%E5%A3%B0%E9%A2%91+Sia+1000+Forms+of+Fear+WAV+CUE.rar)
+# 嗓音散发灵式声频 Sia 1000 Forms of Fear WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：387.9 MB
 
-## 名称(book name)
-嗓音散发灵式声频 Sia 1000 Forms of Fear WAV CUE.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-387.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

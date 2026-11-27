@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-%E4%B8%96%E7%95%8C%E8%91%97%E5%90%8D%E6%80%80%E6%97%A7%E5%92%96%E5%95%A1%E9%9F%B3%E4%B9%90%E3%80%8A%E4%BC%9A%E5%8F%8B%E3%80%8B.rar)
+# 会友
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：432.2 MB
 
-## 名称(book name)
-DTS-世界著名怀旧咖啡音乐《会友》.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-432.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=770%E3%80%81_english_Sapphires+Are+an+Earl%27s+Best+Friend_Shana+Galen_Sourcebooks%2C+Inc..mobi)
+# english Sapphires Are an Earl's Best Friend Shana Galen Sourcebooks Inc
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：589.6 KB
+- MD5：09c454da90e426af56c23ff41ca30eae
 
-## 名称(book name)
-770、_english_Sapphires Are an Earl's Best Friend_Shana Galen_Sourcebooks, Inc..mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-09c454da90e426af56c23ff41ca30eae
-
-## 大小(filesize)
-589.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

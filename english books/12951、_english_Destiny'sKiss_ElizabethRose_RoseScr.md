@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12951%E3%80%81_english_Destiny%27s+Kiss_Elizabeth+Rose_RoseScribe+Media+Inc.mobi)
+# english Destiny's Kiss Elizabeth Rose RoseScribe Media Inc
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：338.9 KB
+- MD5：77de8c7d1ace38bebbf5dda3690b5438
 
-## 名称(book name)
-12951、_english_Destiny's Kiss_Elizabeth Rose_RoseScribe Media Inc.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-77de8c7d1ace38bebbf5dda3690b5438
-
-## 大小(filesize)
-338.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

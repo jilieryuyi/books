@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%BE%A4%E6%98%9F+-+HD-Mastering+CD%EF%BC%88%E8%AF%95%E9%9F%B3%E7%A2%9F-%E9%9D%9E%E5%8D%96%E5%93%81%EF%BC%89%E3%80%90WAV%E6%95%B4%E8%BD%A8%E3%80%91.rar)
+# 群星 - HD-Mastering CD（试音碟-非卖品） WAV整轨
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：474.1 MB
 
-## 名称(book name)
-群星 - HD-Mastering CD（试音碟-非卖品）【WAV整轨】.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-474.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

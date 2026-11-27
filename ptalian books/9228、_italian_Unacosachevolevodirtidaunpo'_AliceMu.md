@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9228%E3%80%81_italian_Una+cosa+che+volevo+dirti+da+un+po%27_Alice+Munro_Einaudi.mobi)
+# italian Una cosa che volevo dirti da un po' Alice Munro Einaudi
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：MOBI
+- 大小：454.2 KB
+- MD5：94d4495270db2ab33800c72dd378d484
 
-## 名称(book name)
-9228、_italian_Una cosa che volevo dirti da un po'_Alice Munro_Einaudi.mobi.mobi
-
-## 语言(language)
-ptalian
-
-## MD5
-94d4495270db2ab33800c72dd378d484
-
-## 大小(filesize)
-454.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

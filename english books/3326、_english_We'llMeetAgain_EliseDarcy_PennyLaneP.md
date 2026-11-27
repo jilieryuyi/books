@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=3326%E3%80%81_english_We%27ll+Meet+Again_Elise+Darcy+_Penny+Lane+Press.epub)
+# english We'll Meet Again Elise Darcy Penny Lane Press
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：423.1 KB
+- MD5：ce624dcdd11988f28ea62695f37b9f33
 
-## 名称(book name)
-3326、_english_We'll Meet Again_Elise Darcy _Penny Lane Press.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-ce624dcdd11988f28ea62695f37b9f33
-
-## 大小(filesize)
-423.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

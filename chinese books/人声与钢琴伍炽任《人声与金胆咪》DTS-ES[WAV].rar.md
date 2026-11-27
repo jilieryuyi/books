@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E4%BA%BA%E5%A3%B0%E4%B8%8E%E9%92%A2%E7%90%B4+%E4%BC%8D%E7%82%BD%E4%BB%BB%E3%80%8A%E4%BA%BA%E5%A3%B0%E4%B8%8E%E9%87%91%E8%83%86%E5%92%AA%E3%80%8BDTS-ES%5BWAV%5D.rar)
+# 人声与金胆咪
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：497.8 MB
 
-## 名称(book name)
-人声与钢琴 伍炽任《人声与金胆咪》DTS-ES[WAV].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-497.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

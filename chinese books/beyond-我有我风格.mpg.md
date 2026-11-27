@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=beyond-%E6%88%91%E6%9C%89%E6%88%91%E9%A3%8E%E6%A0%BC.mpg)
+# beyond-我有我风格.mpg.mpg
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：168.5 MB
 
-## 名称(book name)
-beyond-我有我风格.mpg.mpg
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-168.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

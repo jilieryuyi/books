@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2168%E3%80%81_french_La+guerre+des+Millions+%28French+Edition%29_Paul+Ivoire+%5BIvoire%2C+Paul%5D_Librinova.epub)
+# french La guerre des Millions Paul Ivoire Librinova
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：204.5 KB
+- MD5：0fc9e6125082da05121926212dcd96da
 
-## 名称(book name)
-2168、_french_La guerre des Millions (French Edition)_Paul Ivoire [Ivoire, Paul]_Librinova.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-0fc9e6125082da05121926212dcd96da
-
-## 大小(filesize)
-204.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

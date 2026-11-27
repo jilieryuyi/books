@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=14402%E3%80%81_english_Tempted+At+Midnight_Jacquie+D%27+Alessandro_PENGUIN+group.mobi)
+# english Tempted At Midnight Jacquie D' Alessandro PENGUIN group
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：613.1 KB
+- MD5：452f972b2df9b65152a7894070d5eacf
 
-## 名称(book name)
-14402、_english_Tempted At Midnight_Jacquie D' Alessandro_PENGUIN group.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-452f972b2df9b65152a7894070d5eacf
-
-## 大小(filesize)
-613.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

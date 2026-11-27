@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-%E5%A4%9C%E5%BA%97%E9%85%92%E5%90%A7%E5%BF%85%E5%A4%87%E7%A2%9F+%E8%AF%95%E9%9F%B3%E6%85%A2%E6%91%87%5BWAV%5D.rar)
+# DTS-夜店酒吧必备碟 试音慢摇
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：689.6 MB
 
-## 名称(book name)
-DTS-夜店酒吧必备碟 试音慢摇[WAV].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-689.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

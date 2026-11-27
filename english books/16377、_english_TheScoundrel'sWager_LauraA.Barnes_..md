@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16377%E3%80%81_english_The+Scoundrel%27s+Wager_Laura+A.+Barnes_.mobi)
+# english The Scoundrel's Wager Laura A. Barnes
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：300.6 KB
+- MD5：2989ef616b26c30d2836b429238dc720
 
-## 名称(book name)
-16377、_english_The Scoundrel's Wager_Laura A. Barnes_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-2989ef616b26c30d2836b429238dc720
-
-## 大小(filesize)
-300.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

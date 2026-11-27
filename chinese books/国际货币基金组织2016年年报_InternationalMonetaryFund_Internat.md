@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%9B%BD%E9%99%85%E8%B4%A7%E5%B8%81%E5%9F%BA%E9%87%91%E7%BB%84%E7%BB%872016%E5%B9%B4%E5%B9%B4%E6%8A%A5_International+Monetary+Fund_International+Monetary+Fund.pdf)
+# 国际货币基金组织2016年年报 International Monetary Fund International Monetary Fund
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：11.3 MB
 
-## 名称(book name)
-国际货币基金组织2016年年报_International Monetary Fund_International Monetary Fund.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-11.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

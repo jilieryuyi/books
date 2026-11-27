@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=44%E3%80%81_english_The+Earl%27s+Secret+Bargain_Ruth+Ann+Nordin_.mobi)
+# english The Earl's Secret Bargain Ruth Ann Nordin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：671.7 KB
+- MD5：d1f1475cb8f018b90f5cb478f59bce8a
 
-## 名称(book name)
-44、_english_The Earl's Secret Bargain_Ruth Ann Nordin_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-d1f1475cb8f018b90f5cb478f59bce8a
-
-## 大小(filesize)
-671.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

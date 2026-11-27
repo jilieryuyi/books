@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%B4%94%E8%8B%94%E8%8F%81+%E8%90%BD%E5%8F%B6%E7%9A%84%E7%83%A6%E6%81%BC+WAV+CUE.rar)
+# 崔苔菁 落叶的烦恼 WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：218.8 MB
 
-## 名称(book name)
-崔苔菁 落叶的烦恼 WAV CUE.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-218.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

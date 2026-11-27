@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=225%E3%80%81_english_What+Ales+the+Earl_Sally+MacKenzie_.mobi)
+# english What Ales the Earl Sally MacKenzie
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：1.3 MB
+- MD5：b28acb077f5853d3fb4dd0b93698aa96
 
-## 名称(book name)
-225、_english_What Ales the Earl_Sally MacKenzie_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-b28acb077f5853d3fb4dd0b93698aa96
-
-## 大小(filesize)
-1.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

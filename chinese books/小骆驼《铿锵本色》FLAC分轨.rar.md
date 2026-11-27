@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%B0%8F%E9%AA%86%E9%A9%BC%E3%80%8A%E9%93%BF%E9%94%B5%E6%9C%AC%E8%89%B2%E3%80%8BFLAC%E5%88%86%E8%BD%A8.rar)
+# 铿锵本色
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：2.5 MB
 
-## 名称(book name)
-小骆驼《铿锵本色》FLAC分轨.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

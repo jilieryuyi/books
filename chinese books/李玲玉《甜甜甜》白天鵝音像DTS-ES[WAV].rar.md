@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%9D%8E%E7%8E%B2%E7%8E%89%E3%80%8A%E7%94%9C%E7%94%9C%E7%94%9C%E3%80%8B%E7%99%BD%E5%A4%A9%E9%B5%9D%E9%9F%B3%E5%83%8FDTS-ES%5BWAV%5D.rar)
+# 甜甜甜
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：374.7 MB
 
-## 名称(book name)
-李玲玉《甜甜甜》白天鵝音像DTS-ES[WAV].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-374.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11568%E3%80%81_english_Devil%27s+Honor_Debra+Dier_.mobi)
+# english Devil's Honor Debra Dier
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：362.2 KB
+- MD5：b67b05758001576e91e5b95e806af056
 
-## 名称(book name)
-11568、_english_Devil's Honor_Debra Dier_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-b67b05758001576e91e5b95e806af056
-
-## 大小(filesize)
-362.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

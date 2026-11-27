@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=15980%E3%80%81_english_Heart%27s+Ransom_Kathryn+Loch_.mobi)
+# english Heart's Ransom Kathryn Loch
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：486.8 KB
+- MD5：f4ccbd9b32de7892fca8bc51a3fda4dd
 
-## 名称(book name)
-15980、_english_Heart's Ransom_Kathryn Loch_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-f4ccbd9b32de7892fca8bc51a3fda4dd
-
-## 大小(filesize)
-486.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

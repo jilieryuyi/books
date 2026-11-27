@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%AD%99%E6%A5%A0%E3%80%8A%E6%A5%A0%E5%BE%97%E7%B2%BE%E9%80%89%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# 楠得精选
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：379.6 MB
 
-## 名称(book name)
-孙楠《楠得精选》[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-379.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

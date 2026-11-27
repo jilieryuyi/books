@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=66534%E3%80%81_english_The+Pirate+King_Salvatore+Robert+Anthony_.fb2)
+# english The Pirate King Salvatore Robert Anthony
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：282 KB
 
-## 名称(book name)
-66534、_english_The Pirate King_Salvatore Robert Anthony_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-282 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

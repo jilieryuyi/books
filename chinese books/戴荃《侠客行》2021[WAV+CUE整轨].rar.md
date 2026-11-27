@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%88%B4%E8%8D%83%E3%80%8A%E4%BE%A0%E5%AE%A2%E8%A1%8C%E3%80%8B+2021+%5BWAV%2BCUE%E6%95%B4%E8%BD%A8%5D.rar)
+# 侠客行
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：303.2 MB
 
-## 名称(book name)
-戴荃《侠客行》 2021 [WAV+CUE整轨].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-303.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

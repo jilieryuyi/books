@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13660%E3%80%81_english_The+Duke%27s+Defiant+Debutante_Gemma+Blackwood_.mobi)
+# english The Duke's Defiant Debutante Gemma Blackwood
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：339.3 KB
+- MD5：96618932da0ecdfeb14328c8a5f8d5f7
 
-## 名称(book name)
-13660、_english_The Duke's Defiant Debutante_Gemma Blackwood_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-96618932da0ecdfeb14328c8a5f8d5f7
-
-## 大小(filesize)
-339.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=Rich+Text+Format+%28RTF%29+Version+1.5+Specification.docx)
+# Rich Text Format Version 1.5 Specification
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：DOCX
+- 大小：541 KB
 
-## 名称(book name)
-Rich Text Format (RTF) Version 1.5 Specification.docx.docx
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-541 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

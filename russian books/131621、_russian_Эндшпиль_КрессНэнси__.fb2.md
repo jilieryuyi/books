@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=131621%E3%80%81_russian_%D0%AD%D0%BD%D0%B4%D1%88%D0%BF%D0%B8%D0%BB%D1%8C_%D0%9A%D1%80%D0%B5%D1%81%D1%81+%D0%9D%D1%8D%D0%BD%D1%81%D0%B8__.fb2)
+# Эндшпиль
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：227.9 KB
 
-## 名称(book name)
-131621、_russian_Эндшпиль_Кресс Нэнси__.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-227.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%88%80%E9%83%8E%E3%80%8A%E5%8C%97%E6%96%B9%E7%9A%84%E6%83%85%E4%BA%BA%E3%80%8B2CD-1%5BWAV%2BCUE%5D.zip)
+# 北方的情人
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：636.8 MB
 
-## 名称(book name)
-刀郎《北方的情人》2CD-1[WAV+CUE].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-636.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

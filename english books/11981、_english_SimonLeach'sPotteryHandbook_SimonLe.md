@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11981%E3%80%81_english_Simon+Leach%27s+Pottery+Handbook_Simon+Leach_Abrams.pdf)
+# english Simon Leach's Pottery Handbook Simon Leach Abrams
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：65.3 MB
+- MD5：bcd5a418954ebff9a1ae9622e4fb96d2
 
-## 名称(book name)
-11981、_english_Simon Leach's Pottery Handbook_Simon Leach_Abrams.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-bcd5a418954ebff9a1ae9622e4fb96d2
-
-## 大小(filesize)
-65.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

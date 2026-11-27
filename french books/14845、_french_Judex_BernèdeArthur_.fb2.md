@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14845%E3%80%81_french_Judex_Bern%C3%A8de+Arthur_.fb2)
+# french Judex Bernède Arthur
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：302.6 KB
 
-## 名称(book name)
-14845、_french_Judex_Bernède Arthur_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-
-
-## 大小(filesize)
-302.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=Beyond_1998_%E6%83%8A%E5%96%9C_Limited_Edition-FLAC%2B%E5%86%85%E9%A1%B5.rar)
+# Beyond 1998 惊喜 Limited Edition-FLAC+内页
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：RAR
+- 大小：302.1 MB
 
-## 名称(book name)
-Beyond_1998_惊喜_Limited_Edition-FLAC+内页.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-302.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

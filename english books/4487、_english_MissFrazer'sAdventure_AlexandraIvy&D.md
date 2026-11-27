@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4487%E3%80%81_english_Miss+Frazer%27s+Adventure_Alexandra+Ivy+%26+Debbie+Raleigh_Kensington.mobi)
+# english Miss Frazer's Adventure Alexandra Ivy & Debbie Raleigh Kensington
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：516.3 KB
+- MD5：dd102ee60deb96f2d5a5b010343f04b1
 
-## 名称(book name)
-4487、_english_Miss Frazer's Adventure_Alexandra Ivy & Debbie Raleigh_Kensington.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-dd102ee60deb96f2d5a5b010343f04b1
-
-## 大小(filesize)
-516.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

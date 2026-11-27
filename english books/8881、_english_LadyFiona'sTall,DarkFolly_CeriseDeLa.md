@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=8881%E3%80%81_english_Lady+Fiona%27s+Tall%2C+Dark+Folly_Cerise+DeLand_.mobi)
+# english Lady Fiona's Tall Dark Folly Cerise DeLand
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：431.8 KB
+- MD5：e24d19cfdd1897457528fddadf2841cf
 
-## 名称(book name)
-8881、_english_Lady Fiona's Tall, Dark Folly_Cerise DeLand_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-e24d19cfdd1897457528fddadf2841cf
-
-## 大小(filesize)
-431.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

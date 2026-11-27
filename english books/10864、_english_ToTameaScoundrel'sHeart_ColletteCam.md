@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=10864%E3%80%81_english_To+Tame+a+Scoundrel%27s+Heart_Collette+Cameron_.mobi)
+# english To Tame a Scoundrel's Heart Collette Cameron
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：579.6 KB
+- MD5：010fc81333c70af4ff7b141e85b8ae68
 
-## 名称(book name)
-10864、_english_To Tame a Scoundrel's Heart_Collette Cameron_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-010fc81333c70af4ff7b141e85b8ae68
-
-## 大小(filesize)
-579.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

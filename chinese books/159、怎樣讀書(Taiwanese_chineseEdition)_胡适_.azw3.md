@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=159%E3%80%81%E6%80%8E%E6%A8%A3%E8%AE%80%E6%9B%B8+%28Taiwanese_chinese+Edition%29_%E8%83%A1%E9%80%82_.azw3)
+# 怎樣讀書 胡适
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：AZW3
+- 大小：1.3 MB
 
-## 名称(book name)
-159、怎樣讀書 (Taiwanese_chinese Edition)_胡适_.azw3.azw3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

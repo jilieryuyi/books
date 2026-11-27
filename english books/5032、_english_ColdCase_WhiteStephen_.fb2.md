@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=5032%E3%80%81_english_Cold+Case_White+Stephen_.fb2)
+# english Cold Case White Stephen
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：8.4 MB
+- MD5：c29080b72bdc91ed1fc3c7b112a795b9
 
-## 名称(book name)
-5032、_english_Cold Case_White Stephen_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-c29080b72bdc91ed1fc3c7b112a795b9
-
-## 大小(filesize)
-8.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

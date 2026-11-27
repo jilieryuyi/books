@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=3340%E3%80%81_english_Love%27s+Second+Chance_Patty+H+Scott+_.epub)
+# english Love's Second Chance Patty H Scott
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：196.3 KB
+- MD5：8bb90dc9d93b1a34a3cbe8a2dce3ba99
 
-## 名称(book name)
-3340、_english_Love's Second Chance_Patty H Scott _.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-8bb90dc9d93b1a34a3cbe8a2dce3ba99
-
-## 大小(filesize)
-196.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

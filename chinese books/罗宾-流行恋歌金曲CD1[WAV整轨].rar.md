@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E7%BD%97%E5%AE%BE+-+%E6%B5%81%E8%A1%8C%E6%81%8B%E6%AD%8C%E9%87%91%E6%9B%B2+CD1%5BWAV%E6%95%B4%E8%BD%A8%5D.rar)
+# 罗宾 - 流行恋歌金曲 CD1
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：458.5 MB
 
-## 名称(book name)
-罗宾 - 流行恋歌金曲 CD1[WAV整轨].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-458.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

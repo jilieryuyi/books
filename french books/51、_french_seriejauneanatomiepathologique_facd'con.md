@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=51%E3%80%81_french_serie+jaune+anatomie+pathologique_fac+d%27constantine_.pdf)
+# french serie jaune anatomie pathologique fac d'constantine
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：PDF
+- 大小：19.6 MB
+- MD5：195f6b1f203713cb1383c6f09d557e13
 
-## 名称(book name)
-51、_french_serie jaune anatomie pathologique_fac d'constantine_.pdf.pdf
-
-## 语言(language)
-french
-
-## MD5
-195f6b1f203713cb1383c6f09d557e13
-
-## 大小(filesize)
-19.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

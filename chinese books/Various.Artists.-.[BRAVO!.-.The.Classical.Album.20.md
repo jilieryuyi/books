@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=Various.Artists.-.%5BBRAVO%21.-.The.Classical.Album.2014.%28CD.2%29%5D.%E4%B8%93%E8%BE%91.%28Flac%29.zip)
+# Various.Artists.-..专辑
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：343.9 MB
 
-## 名称(book name)
-Various.Artists.-.[BRAVO!.-.The.Classical.Album.2014.(CD.2)].专辑.(Flac).zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-343.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

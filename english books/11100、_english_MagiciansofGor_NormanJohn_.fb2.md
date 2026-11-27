@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=11100%E3%80%81_english_Magicians+of+Gor_Norman+John_.fb2)
+# english Magicians of Gor Norman John
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：196.6 MB
+- MD5：357d9ecea24562fcc7ef33a0f1b4515b
 
-## 名称(book name)
-11100、_english_Magicians of Gor_Norman John_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-357d9ecea24562fcc7ef33a0f1b4515b
-
-## 大小(filesize)
-196.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

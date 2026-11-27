@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1782%E3%80%81%E4%BC%97%E7%97%85%E4%B9%8B%E7%8E%8B%EF%BC%9A%E7%99%8C%E7%97%87%E4%BC%A0_Siddhartha+Mukherjee_.mobi)
+# 众病之王：癌症传 Siddhartha Mukherjee
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：MOBI
+- 大小：2.3 MB
 
-## 名称(book name)
-1782、众病之王：癌症传_Siddhartha Mukherjee_.mobi.mobi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

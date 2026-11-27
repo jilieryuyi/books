@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=26390%E3%80%81_french_Manon+Lescaut_Pr%C3%A9vost+Abb%C3%A9_.fb2)
+# french Manon Lescaut Prévost Abbé
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：142.2 KB
 
-## 名称(book name)
-26390、_french_Manon Lescaut_Prévost Abbé_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-
-
-## 大小(filesize)
-142.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

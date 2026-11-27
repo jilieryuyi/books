@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=AKB48+TEAM+B+B%E6%8E%A8+.mp4)
+# AKB48 TEAM B B推 .mp4.mp4
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：未知
+- 大小：243.9 MB
 
-## 名称(book name)
-AKB48 TEAM B B推 .mp4.mp4
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-243.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

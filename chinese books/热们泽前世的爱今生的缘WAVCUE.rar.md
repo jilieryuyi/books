@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E7%83%AD%E4%BB%AC%E6%B3%BD+%E5%89%8D%E4%B8%96%E7%9A%84%E7%88%B1%E4%BB%8A%E7%94%9F%E7%9A%84%E7%BC%98+WAV+CUE.rar)
+# 热们泽 前世的爱今生的缘 WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：324.6 MB
 
-## 名称(book name)
-热们泽 前世的爱今生的缘 WAV CUE.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-324.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=14852%E3%80%81_english_Buckaroo%27s+code_Overholser%2C+Wayne+D.%2C+1906-1996_.epub)
+# english Buckaroo's code Overholser Wayne D. 1906-1996
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：386.3 KB
+- MD5：6f1f59a1873069c826edbc1d9ca5cc8e
 
-## 名称(book name)
-14852、_english_Buckaroo's code_Overholser, Wayne D., 1906-1996_.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-6f1f59a1873069c826edbc1d9ca5cc8e
-
-## 大小(filesize)
-386.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

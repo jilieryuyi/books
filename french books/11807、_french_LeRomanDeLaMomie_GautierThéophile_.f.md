@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=11807%E3%80%81_french_Le+Roman+De+La+Momie_Gautier+Th%C3%A9ophile_.fb2)
+# french Le Roman De La Momie Gautier Théophile
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：496.6 KB
+- MD5：dd5c893a64d8b5fb3afc9a1a4e1ebef7
 
-## 名称(book name)
-11807、_french_Le Roman De La Momie_Gautier Théophile_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-dd5c893a64d8b5fb3afc9a1a4e1ebef7
-
-## 大小(filesize)
-496.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,4 +1,3 @@
-[下载地址](https://voluble-croquembouche-d321dc.netlify.app)
 ````
 1、【中医】567-脉因证治.txt__books
 2、【中医】566-校注医醇剩义.txt__books

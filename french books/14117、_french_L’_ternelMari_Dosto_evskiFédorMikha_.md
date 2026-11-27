@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14117%E3%80%81_french_L%E2%80%99_ternel+Mari_Dosto_evski+F%C3%A9dor+Mikha_lovitch_.fb2)
+# french L’ ternel Mari Dosto evski Fédor Mikha lovitch
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：33.3 KB
+- MD5：e84847f043ac39cb28fc07184f352d8a
 
-## 名称(book name)
-14117、_french_L’_ternel Mari_Dosto_evski Fédor Mikha_lovitch_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-e84847f043ac39cb28fc07184f352d8a
-
-## 大小(filesize)
-33.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

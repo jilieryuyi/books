@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12165%E3%80%81_english_Lady+Dearing%27s+Masquerade_+Elena+Greene_.mobi)
+# english Lady Dearing's Masquerade Elena Greene
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：330.6 KB
+- MD5：85a21ec327527882e591e5088b7e3c15
 
-## 名称(book name)
-12165、_english_Lady Dearing's Masquerade_ Elena Greene_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-85a21ec327527882e591e5088b7e3c15
-
-## 大小(filesize)
-330.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

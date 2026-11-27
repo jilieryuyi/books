@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10528%E3%80%81_english_Great+Thinkers+on+Ramakrishna+Vivekananda+_Swami+Sarvabhutananda_Ramakrishna+Mission+.pdf)
+# english Great Thinkers on Ramakrishna Vivekananda Swami Sarvabhutananda Ramakrishna Mission
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：1.2 MB
+- MD5：0796f57af4dc47cf955d491a81d6286e
 
-## 名称(book name)
-10528、_english_Great Thinkers on Ramakrishna Vivekananda _Swami Sarvabhutananda_Ramakrishna Mission .pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-0796f57af4dc47cf955d491a81d6286e
-
-## 大小(filesize)
-1.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

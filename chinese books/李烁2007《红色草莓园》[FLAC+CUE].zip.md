@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%9D%8E%E7%83%812007+%E3%80%8A%E7%BA%A2%E8%89%B2%E8%8D%89%E8%8E%93%E5%9B%AD%E3%80%8B%5BFLAC%2BCUE%5D.zip)
+# 红色草莓园
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：274.7 MB
 
-## 名称(book name)
-李烁2007 《红色草莓园》[FLAC+CUE].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-274.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

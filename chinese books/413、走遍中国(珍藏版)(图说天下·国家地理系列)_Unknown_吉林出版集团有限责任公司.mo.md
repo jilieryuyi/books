@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=413%E3%80%81%E8%B5%B0%E9%81%8D%E4%B8%AD%E5%9B%BD%28%E7%8F%8D%E8%97%8F%E7%89%88%29+%28%E5%9B%BE%E8%AF%B4%E5%A4%A9%E4%B8%8B%C2%B7%E5%9B%BD%E5%AE%B6%E5%9C%B0%E7%90%86%E7%B3%BB%E5%88%97%29_Unknown_%E5%90%89%E6%9E%97%E5%87%BA%E7%89%88%E9%9B%86%E5%9B%A2%E6%9C%89%E9%99%90%E8%B4%A3%E4%BB%BB%E5%85%AC%E5%8F%B8.mobi)
+# 走遍中国 Unknown 吉林出版集团有限责任公司
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：MOBI
+- 大小：10.6 MB
 
-## 名称(book name)
-413、走遍中国(珍藏版) (图说天下·国家地理系列)_Unknown_吉林出版集团有限责任公司.mobi.mobi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-10.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

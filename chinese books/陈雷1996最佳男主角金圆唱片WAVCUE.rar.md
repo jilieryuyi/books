@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%99%88%E9%9B%B71996+%E6%9C%80%E4%BD%B3%E7%94%B7%E4%B8%BB%E8%A7%92+%E9%87%91%E5%9C%86%E5%94%B1%E7%89%87+WAV+CUE+.rar)
+# 陈雷1996 最佳男主角 金圆唱片 WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：295.2 MB
 
-## 名称(book name)
-陈雷1996 最佳男主角 金圆唱片 WAV CUE .rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-295.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14860%E3%80%81_english_The+Spinster%27s+Secret_Jennifer+Monroe_.mobi)
+# english The Spinster's Secret Jennifer Monroe
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：330.2 KB
+- MD5：30ec38e4294da44004792428c60b6502
 
-## 名称(book name)
-14860、_english_The Spinster's Secret_Jennifer Monroe_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-30ec38e4294da44004792428c60b6502
-
-## 大小(filesize)
-330.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

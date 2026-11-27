@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15683%E3%80%81_french_La+place+de+l%27autre+%28French+Edition%29_Emilie+Billon+%5BBillon%2C+Emilie%5D_City+Edition.epub)
+# french La place de l'autre Emilie Billon City Edition
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：195.2 KB
+- MD5：48b135387b1d028391fd93daa3bd827a
 
-## 名称(book name)
-15683、_french_La place de l'autre (French Edition)_Emilie Billon [Billon, Emilie]_City Edition.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-48b135387b1d028391fd93daa3bd827a
-
-## 大小(filesize)
-195.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

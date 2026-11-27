@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2271%E3%80%81_english_The+Baron%27s+Blunder_Susan+M.+Baganz_.mobi)
+# english The Baron's Blunder Susan M. Baganz
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：254 KB
+- MD5：7a7813bbc9e3d84d5ffc0bfa3e2dedcf
 
-## 名称(book name)
-2271、_english_The Baron's Blunder_Susan M. Baganz_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-7a7813bbc9e3d84d5ffc0bfa3e2dedcf
-
-## 大小(filesize)
-254 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

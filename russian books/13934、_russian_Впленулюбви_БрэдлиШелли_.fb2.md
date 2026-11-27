@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=13934%E3%80%81_russian_%D0%92+%D0%BF%D0%BB%D0%B5%D0%BD%D1%83+%D0%BB%D1%8E%D0%B1%D0%B2%D0%B8_%D0%91%D1%80%D1%8D%D0%B4%D0%BB%D0%B8+%D0%A8%D0%B5%D0%BB%D0%BB%D0%B8_.fb2)
+# В плену любви
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：212.1 KB
+- MD5：e64397769076f1ec6187c5d13f188d32
 
-## 名称(book name)
-13934、_russian_В плену любви_Брэдли Шелли_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-e64397769076f1ec6187c5d13f188d32
-
-## 大小(filesize)
-212.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

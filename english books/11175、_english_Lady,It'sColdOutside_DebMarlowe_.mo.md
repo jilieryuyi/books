@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11175%E3%80%81_english_Lady%2C+It%27s+Cold+Outside_Deb+Marlowe_.mobi)
+# english Lady It's Cold Outside Deb Marlowe
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：158.9 KB
+- MD5：bd38f07c198c02749737b58d6edee37a
 
-## 名称(book name)
-11175、_english_Lady, It's Cold Outside_Deb Marlowe_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-bd38f07c198c02749737b58d6edee37a
-
-## 大小(filesize)
-158.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

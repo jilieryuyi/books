@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4254%E3%80%81_russian_%D0%97%D0%B0%D0%BA%D0%BB%D1%8F%D1%82%D1%8C%D0%B5+%D0%BB%D1%83%D0%BD%D1%8B_%D0%9C%D0%B0%D0%BA%D1%84%D0%B0%D0%B7%D0%B5%D1%80+%D0%9D%D0%B5%D0%BB%D0%BB%D0%B8_.fb2)
+# Заклятье луны
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：609.8 KB
+- MD5：4d543ba3daf78c6875d75957a59f7822
 
-## 名称(book name)
-4254、_russian_Заклятье луны_Макфазер Нелли_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-4d543ba3daf78c6875d75957a59f7822
-
-## 大小(filesize)
-609.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

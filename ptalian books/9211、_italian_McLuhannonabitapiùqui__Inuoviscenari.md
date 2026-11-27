@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=9211%E3%80%81_italian_McLuhan+non+abita+pi%C3%B9+qui__+I+nuovi+scenari+della+comunicazione+nell%27era+della+costante+attenzione+parziale_Alberto+Contri_Bollati+Boringhieri.epub)
+# italian McLuhan non abita più qui I nuovi scenari della comunicazione nell'era della costante attenzione parziale Alberto Contri Bollati Boringhieri
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：EPUB
+- 大小：2.5 MB
+- MD5：faf18266b7e7ba8315bb66adde8d271a
 
-## 名称(book name)
-9211、_italian_McLuhan non abita più qui__ I nuovi scenari della comunicazione nell'era della costante attenzione parziale_Alberto Contri_Bollati Boringhieri.epub.epub
-
-## 语言(language)
-ptalian
-
-## MD5
-faf18266b7e7ba8315bb66adde8d271a
-
-## 大小(filesize)
-2.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16315%E3%80%81_english_Undressed_Kristina+Cook_.mobi)
+# english Undressed Kristina Cook
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：375.2 KB
+- MD5：1f1e293346cd486442b5d5814da85632
 
-## 名称(book name)
-16315、_english_Undressed_Kristina Cook_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-1f1e293346cd486442b5d5814da85632
-
-## 大小(filesize)
-375.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

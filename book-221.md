@@ -1,4 +1,3 @@
-[下载地址](https://voluble-croquembouche-d321dc.netlify.app)
 ````
 1、66155、_russian_Клинок выковывается_Дмитрий Дмитрий Викторович_.fb2__pilimi-zlib-0-119999
 2、66156、_russian_Белая ворона_Желязны Роджер_.fb2__pilimi-zlib-0-119999

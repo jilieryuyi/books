@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14620%E3%80%81_english_The+Outlaw%27s+Bride_Jayne+Castel_.mobi)
+# english The Outlaw's Bride Jayne Castel
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：555.4 KB
+- MD5：9781d3b8038e0eeee6d8dfe177dcfed4
 
-## 名称(book name)
-14620、_english_The Outlaw's Bride_Jayne Castel_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-9781d3b8038e0eeee6d8dfe177dcfed4
-
-## 大小(filesize)
-555.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=620%E3%80%81iPad%E7%8E%A9%E4%B9%90%E5%BF%97_%E9%99%88%E9%A3%9E%E9%A3%9E_%E7%94%B5%E5%AD%90%E9%9F%B3%E5%83%8F%E5%87%BA%E7%89%88%E7%A4%BE.pdf)
+# iPad玩乐志 陈飞飞 电子音像出版社
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：35.3 MB
 
-## 名称(book name)
-620、iPad玩乐志_陈飞飞_电子音像出版社.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-35.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

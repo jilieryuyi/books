@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=14406%E3%80%81_english_Love+and+the+Single+Heiress_Jacquie+D%27Alessandro_Avon.mobi)
+# english Love and the Single Heiress Jacquie D'Alessandro Avon
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：474.9 KB
+- MD5：ddb66d3a3163ffec0e4ecfee71748fca
 
-## 名称(book name)
-14406、_english_Love and the Single Heiress_Jacquie D'Alessandro_Avon.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-ddb66d3a3163ffec0e4ecfee71748fca
-
-## 大小(filesize)
-474.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%82%A3%E4%BA%9B%E4%BC%A4%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E8%BF%98%E6%94%BE%E4%B8%8D%E4%B8%8B_Jim+Dincalci__5437528_77f7d5d3cf195af747bdc950d8be4dd4.pdf)
+# 那些伤，为什么我还放不下 Jim Dincalci 5437528 77f7d5d3cf195af747bdc950d8be4dd4
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：1.3 MB
 
-## 名称(book name)
-那些伤，为什么我还放不下_Jim Dincalci__5437528_77f7d5d3cf195af747bdc950d8be4dd4.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

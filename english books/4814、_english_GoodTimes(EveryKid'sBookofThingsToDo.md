@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4814%E3%80%81_english_Good+Times+%28Every+Kid%27s+Book+of+Things+To+Do%29_Marilyn+Burns_.pdf)
+# english Good Times Marilyn Burns
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：23.5 MB
+- MD5：b61313ad61e7a3041ae3e1a38fb8e92b
 
-## 名称(book name)
-4814、_english_Good Times (Every Kid's Book of Things To Do)_Marilyn Burns_.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-b61313ad61e7a3041ae3e1a38fb8e92b
-
-## 大小(filesize)
-23.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

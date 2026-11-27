@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12140%E3%80%81_french_Dr_le+de+temps_Duteurtre+B%C3%A9noit_.fb2)
+# french Dr le de temps Duteurtre Bénoit
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：384.7 KB
+- MD5：529fc3bc3ba9567f1c3db91b235bcc7d
 
-## 名称(book name)
-12140、_french_Dr_le de temps_Duteurtre Bénoit_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-529fc3bc3ba9567f1c3db91b235bcc7d
-
-## 大小(filesize)
-384.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

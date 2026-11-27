@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=6260%E3%80%81_english_The+Duke%27s+Mistress_Ann+Elizabeth+Cree_.mobi)
+# english The Duke's Mistress Ann Elizabeth Cree
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：374.7 KB
+- MD5：0a4b65a87332ee8db93484f3630fc075
 
-## 名称(book name)
-6260、_english_The Duke's Mistress_Ann Elizabeth Cree_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-0a4b65a87332ee8db93484f3630fc075
-
-## 大小(filesize)
-374.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

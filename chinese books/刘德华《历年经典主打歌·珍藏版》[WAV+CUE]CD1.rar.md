@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%88%98%E5%BE%B7%E5%8D%8E%E3%80%8A%E5%8E%86%E5%B9%B4%E7%BB%8F%E5%85%B8%E4%B8%BB%E6%89%93%E6%AD%8C%C2%B7%E7%8F%8D%E8%97%8F%E7%89%88%E3%80%8B%5BWAV%2BCUE%5DCD1.rar)
+# 历年经典主打歌·珍藏版
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：559 MB
 
-## 名称(book name)
-刘德华《历年经典主打歌·珍藏版》[WAV+CUE]CD1.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-559 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

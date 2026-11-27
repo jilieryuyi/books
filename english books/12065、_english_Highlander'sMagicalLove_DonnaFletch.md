@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=12065%E3%80%81_english_Highlander%27s+Magical+Love_Donna+Fletcher_.mobi)
+# english Highlander's Magical Love Donna Fletcher
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：212.4 KB
+- MD5：31afe99cd203ea26966a2cfc7bb3b65f
 
-## 名称(book name)
-12065、_english_Highlander's Magical Love_Donna Fletcher_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-31afe99cd203ea26966a2cfc7bb3b65f
-
-## 大小(filesize)
-212.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

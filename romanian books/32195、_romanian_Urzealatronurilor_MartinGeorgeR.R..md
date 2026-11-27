@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=32195%E3%80%81_romanian_Urzeala+tronurilor_Martin+George+R.R._.fb2)
+# romanian Urzeala tronurilor Martin George R.R
 
-## 下载密码(download password)
-8078
+- 语言：romanian
+- 格式：FB2
+- 大小：706.8 KB
 
-## 名称(book name)
-32195、_romanian_Urzeala tronurilor_Martin George R.R._.fb2.fb2
-
-## 语言(language)
-romanian
-
-## MD5
-
-
-## 大小(filesize)
-706.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

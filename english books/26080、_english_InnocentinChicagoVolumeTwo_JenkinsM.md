@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=26080%E3%80%81_english_Innocent+in+Chicago+Volume+Two_Jenkins+Mary_.fb2)
+# english Innocent in Chicago Volume Two Jenkins Mary
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：115.9 KB
 
-## 名称(book name)
-26080、_english_Innocent in Chicago Volume Two_Jenkins Mary_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-115.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

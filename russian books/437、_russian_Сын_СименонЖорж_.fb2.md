@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=437%E3%80%81_russian_%D0%A1%D1%8B%D0%BD_%D0%A1%D0%B8%D0%BC%D0%B5%D0%BD%D0%BE%D0%BD+%D0%96%D0%BE%D1%80%D0%B6_.fb2)
+# Сын
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：401.1 KB
+- MD5：6fd32a048a9e92aab2374307afb996e5
 
-## 名称(book name)
-437、_russian_Сын_Сименон Жорж_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-6fd32a048a9e92aab2374307afb996e5
-
-## 大小(filesize)
-401.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

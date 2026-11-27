@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=13087%E3%80%81_english_Billionaire%27s+Island+Bride_Judy+Angelo+%5BAngelo%2C+Judy%5D_Lyons+Publishing+Limited.epub)
+# english Billionaire's Island Bride Judy Angelo Lyons Publishing Limited
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：173.3 KB
+- MD5：7bd59861aa455e781bd13e31d8dab7df
 
-## 名称(book name)
-13087、_english_Billionaire's Island Bride_Judy Angelo [Angelo, Judy]_Lyons Publishing Limited.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-7bd59861aa455e781bd13e31d8dab7df
-
-## 大小(filesize)
-173.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

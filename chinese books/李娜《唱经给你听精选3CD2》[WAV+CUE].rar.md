@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%9D%8E%E5%A8%9C%E3%80%8A%E5%94%B1%E7%BB%8F%E7%BB%99%E4%BD%A0%E5%90%AC%E7%B2%BE%E9%80%89+3CD2%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# 唱经给你听精选 3CD2
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：490.8 MB
 
-## 名称(book name)
-李娜《唱经给你听精选 3CD2》[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-490.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

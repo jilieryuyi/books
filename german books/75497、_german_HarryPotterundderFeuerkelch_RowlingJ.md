@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=75497%E3%80%81_german_Harry+Potter+und+der+Feuerkelch_Rowling+Joanne+K._.fb2)
+# german Harry Potter und der Feuerkelch Rowling Joanne K
 
-## 下载密码(download password)
-8078
+- 语言：german
+- 格式：FB2
+- 大小：471.1 KB
 
-## 名称(book name)
-75497、_german_Harry Potter und der Feuerkelch_Rowling Joanne K._.fb2.fb2
-
-## 语言(language)
-german
-
-## MD5
-
-
-## 大小(filesize)
-471.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

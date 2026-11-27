@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%8E%8B%E8%8F%B2%E3%80%8A2001+LOVING+KINGNESS+AND+WISDOM%28%E6%82%B2%E6%99%BA%E5%8F%8C%E8%BF%90%29+2CD%28%E9%A6%99%E6%B8%AF%29%E3%80%8B%5BWAV+%E6%95%B4%E8%BD%A8%5D.rar)
+# 2001 LOVING KINGNESS AND WISDOM 2CD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：497.4 MB
 
-## 名称(book name)
-王菲《2001 LOVING KINGNESS AND WISDOM(悲智双运) 2CD(香港)》[WAV 整轨].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-497.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

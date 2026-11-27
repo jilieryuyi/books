@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=html5%E6%B8%B8%E6%88%8F%E5%BC%80%E5%8F%91.pdf)
+# html5游戏开发
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：2.9 MB
 
-## 名称(book name)
-html5游戏开发.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

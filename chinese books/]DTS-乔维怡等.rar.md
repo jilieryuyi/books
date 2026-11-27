@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%5DDTS-%E4%B9%94%E7%BB%B4%E6%80%A1+%E7%AD%89.rar)
+# DTS-乔维怡 等
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：512 MB
 
-## 名称(book name)
-]DTS-乔维怡 等.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-512 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%A1%B6%E7%BA%A7%E5%85%BB%E5%BF%83%E5%AE%89%E7%A5%9E%E9%9F%B3%E4%B9%90-Wychazel+-+Arcana+%282016%29+%5BFLAC%5D.rar)
+# 顶级养心安神音乐-Wychazel - Arcana
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：259.1 MB
 
-## 名称(book name)
-顶级养心安神音乐-Wychazel - Arcana (2016) [FLAC].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-259.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

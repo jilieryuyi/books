@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14835%E3%80%81_french_Les+Cinq+P%C3%A9pins+DOrange_Doyle+Arthur+Conan_.fb2)
+# french Les Cinq Pépins DOrange Doyle Arthur Conan
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：249.5 KB
 
-## 名称(book name)
-14835、_french_Les Cinq Pépins DOrange_Doyle Arthur Conan_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-
-
-## 大小(filesize)
-249.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

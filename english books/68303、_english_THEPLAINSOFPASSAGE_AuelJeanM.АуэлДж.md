@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=68303%E3%80%81_english_THE+PLAINS+OF+PASSAGE_Auel+Jean+M.+%D0%90%D1%83%D1%8D%D0%BB+%D0%94%D0%B6%D0%B8%D0%BD+%D0%9C._.fb2)
+# english THE PLAINS OF PASSAGE Auel Jean M. Ауэл Джин М
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：1.4 MB
 
-## 名称(book name)
-68303、_english_THE PLAINS OF PASSAGE_Auel Jean M. Ауэл Джин М._.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-1.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

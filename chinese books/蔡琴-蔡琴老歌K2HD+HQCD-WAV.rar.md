@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E8%94%A1%E7%90%B4+-+%E8%94%A1%E7%90%B4%E8%80%81%E6%AD%8C+K2HD%2BHQCD-WAV.rar)
+# 蔡琴 - 蔡琴老歌 K2HD+HQCD-WAV
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：9.7 MB
 
-## 名称(book name)
-蔡琴 - 蔡琴老歌 K2HD+HQCD-WAV.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-9.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

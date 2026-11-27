@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=DJ.Carlos2015%E5%89%8D%E5%9C%BAHiphop%E8%88%9E%E6%9B%B2%E4%B8%B2%E7%83%A7--%E8%B5%84%E6%BA%90.rar)
+# DJ.Carlos2015前场Hiphop舞曲串烧--资源
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：135.6 MB
 
-## 名称(book name)
-DJ.Carlos2015前场Hiphop舞曲串烧--资源.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-135.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

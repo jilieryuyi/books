@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2352%E3%80%81_english_Angel%27s+Devil_Suzanne+Enoch_.mobi)
+# english Angel's Devil Suzanne Enoch
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：261.1 KB
+- MD5：c4e97ef50ccd4f3cb585eae64f6b54f5
 
-## 名称(book name)
-2352、_english_Angel's Devil_Suzanne Enoch_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-c4e97ef50ccd4f3cb585eae64f6b54f5
-
-## 大小(filesize)
-261.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

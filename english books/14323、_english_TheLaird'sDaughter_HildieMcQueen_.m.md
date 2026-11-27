@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=14323%E3%80%81_english_The+Laird%27s+Daughter_Hildie+McQueen_.mobi)
+# english The Laird's Daughter Hildie McQueen
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：151 KB
+- MD5：a7ebe09af9a107d43b52a6a6232ae44f
 
-## 名称(book name)
-14323、_english_The Laird's Daughter_Hildie McQueen_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-a7ebe09af9a107d43b52a6a6232ae44f
-
-## 大小(filesize)
-151 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

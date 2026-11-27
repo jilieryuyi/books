@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12217%E3%80%81_english_A+Lady%27s+Charade_Eliza+Knight_.mobi)
+# english A Lady's Charade Eliza Knight
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：561.5 KB
+- MD5：77e47bfcef9fd21ec1eedd61015a7a15
 
-## 名称(book name)
-12217、_english_A Lady's Charade_Eliza Knight_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-77e47bfcef9fd21ec1eedd61015a7a15
-
-## 大小(filesize)
-561.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

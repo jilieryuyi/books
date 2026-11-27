@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13827%E3%80%81_russian_Bash.org.ru+2008.01-12_Bash.org.ru_.fb2)
+# Bash.org.ru 2008.01-12
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：1 MB
+- MD5：14fb0374f116c7a8f2e41bc47a8af5ef
 
-## 名称(book name)
-13827、_russian_Bash.org.ru 2008.01-12_Bash.org.ru_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-14fb0374f116c7a8f2e41bc47a8af5ef
-
-## 大小(filesize)
-1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

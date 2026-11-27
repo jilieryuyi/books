@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1760%E3%80%81_english_MacLean%27s+Passion_Sharon+Cullen_Random+House+Publishing+Group.mobi)
+# english MacLean's Passion Sharon Cullen Random House Publishing Group
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：744.2 KB
+- MD5：35c23e08b273a5322649ca069fbc7a96
 
-## 名称(book name)
-1760、_english_MacLean's Passion_Sharon Cullen_Random House Publishing Group.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-35c23e08b273a5322649ca069fbc7a96
-
-## 大小(filesize)
-744.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

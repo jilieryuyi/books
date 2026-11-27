@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=247%E3%80%817%E6%AD%A5%E7%AD%BE%E5%8D%95_ePUBw.COM+%26+%5B%E7%BE%8E%5D%E5%A4%A7%E5%8D%AB%C2%B7%E6%A1%91%E5%BE%B7%E6%8B%89+%5BePUBw.COM+%26+%5B%E7%BE%8E%5D%E5%A4%A7%E5%8D%AB%C2%B7%E6%A1%91%E5%BE%B7%E6%8B%89%5D_.pdf)
+# 7步签单 ePUBw.COM & 大卫·桑德拉 大卫·桑德拉
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：2.1 MB
 
-## 名称(book name)
-247、7步签单_ePUBw.COM & [美]大卫·桑德拉 [ePUBw.COM & [美]大卫·桑德拉]_.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%A6%82%E4%BD%95%E5%88%A9%E7%94%A8PHP%E7%9B%91%E6%8E%A7%E7%BD%91%E7%AB%99%E8%BF%90%E8%A1%8C%E7%8A%B6%E6%80%81.doc)
+# 如何利用PHP监控网站运行状态
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：DOC
+- 大小：52 KB
 
-## 名称(book name)
-如何利用PHP监控网站运行状态.doc.doc
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-52 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

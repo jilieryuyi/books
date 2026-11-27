@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8607%E3%80%81_english_The+Light+of+the+Oracle_Victoria+Hanley+_Random+House+Children%27s+Books.epub)
+# english The Light of the Oracle Victoria Hanley Random House Children's Books
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：579.3 KB
+- MD5：dfc5507ced52d61a097d2da54c57cdca
 
-## 名称(book name)
-8607、_english_The Light of the Oracle_Victoria Hanley _Random House Children's Books.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-dfc5507ced52d61a097d2da54c57cdca
-
-## 大小(filesize)
-579.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

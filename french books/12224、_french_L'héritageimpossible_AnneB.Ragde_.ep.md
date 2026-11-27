@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=12224%E3%80%81_french_L%27h%C3%A9ritage+impossible_Anne+B.+Ragde_.epub)
+# french L'héritage impossible Anne B. Ragde
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：379 KB
+- MD5：2dd0a6bdadf0ff19c05d477ebf36448c
 
-## 名称(book name)
-12224、_french_L'héritage impossible_Anne B. Ragde_.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-2dd0a6bdadf0ff19c05d477ebf36448c
-
-## 大小(filesize)
-379 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1632%E3%80%81_english_Italy%27s+Most+Scandalous+Virgin_Carol+Marinelli+_HarperCollinsPublishers.epub)
+# english Italy's Most Scandalous Virgin Carol Marinelli HarperCollinsPublishers
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：267.8 KB
+- MD5：9659c8de73d231a14d8be1eccf02a9b4
 
-## 名称(book name)
-1632、_english_Italy's Most Scandalous Virgin_Carol Marinelli _HarperCollinsPublishers.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-9659c8de73d231a14d8be1eccf02a9b4
-
-## 大小(filesize)
-267.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15294%E3%80%81_english_Paradise+Valley_C.J.+Box+_St.+Martin%27s+Press.epub)
+# english Paradise Valley C.J. Box St. Martin's Press
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：488.4 KB
+- MD5：b6c0465c206f887fc000f45469067266
 
-## 名称(book name)
-15294、_english_Paradise Valley_C.J. Box _St. Martin's Press.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-b6c0465c206f887fc000f45469067266
-
-## 大小(filesize)
-488.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4227%E3%80%81_english_Emily+Post%27s+Etiquette%2C+Volume+18_Peggy+Post_HarperCollins+US.epub)
+# english Emily Post's Etiquette Volume 18 Peggy Post HarperCollins US
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：12.3 MB
+- MD5：22e5197493b0f71e96aad80a3db03adc
 
-## 名称(book name)
-4227、_english_Emily Post's Etiquette, Volume 18_Peggy Post_HarperCollins US.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-22e5197493b0f71e96aad80a3db03adc
-
-## 大小(filesize)
-12.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

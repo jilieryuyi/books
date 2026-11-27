@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=Beyond+XRCD+Special.rar)
+# Beyond XRCD Special
 
-## 下载密码(download password)
-1411
+- 语言：english
+- 格式：RAR
+- 大小：463 MB
 
-## 名称(book name)
-Beyond XRCD Special.rar.rar
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-463 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

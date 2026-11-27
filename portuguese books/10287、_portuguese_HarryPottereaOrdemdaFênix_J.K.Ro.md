@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10287%E3%80%81_portuguese_Harry+Potter+e+a+Ordem+da+F%C3%AAnix_J.+K.+Rowling_.pdf)
+# portuguese Harry Potter e a Ordem da Fênix J. K. Rowling
 
-## 下载密码(download password)
-8078
+- 语言：portuguese
+- 格式：PDF
+- 大小：2.2 MB
+- MD5：4fc6c57993279b430ad51d6775db7bc3
 
-## 名称(book name)
-10287、_portuguese_Harry Potter e a Ordem da Fênix_J. K. Rowling_.pdf.pdf
-
-## 语言(language)
-portuguese
-
-## MD5
-4fc6c57993279b430ad51d6775db7bc3
-
-## 大小(filesize)
-2.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

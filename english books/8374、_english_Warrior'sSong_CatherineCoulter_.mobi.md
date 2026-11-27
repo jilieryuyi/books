@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8374%E3%80%81_english_Warrior%27s+Song_Catherine+Coulter_.mobi)
+# english Warrior's Song Catherine Coulter
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：502.2 KB
+- MD5：31d0639a252b8aa8a8d5521d9e3404e9
 
-## 名称(book name)
-8374、_english_Warrior's Song_Catherine Coulter_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-31d0639a252b8aa8a8d5521d9e3404e9
-
-## 大小(filesize)
-502.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=54452%E3%80%81_english_A+hard+days+night+searcher_%D0%9A%D0%B5%D0%BD%D1%8C%D0%BE%D0%BD+%D0%A8%D0%B5%D1%80%D1%80%D0%B8%D0%BB%D0%B8%D0%BD__.fb2)
+# english A hard days night searcher Кеньон Шеррилин
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：39.6 KB
 
-## 名称(book name)
-54452、_english_A hard days night searcher_Кеньон Шеррилин__.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-39.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

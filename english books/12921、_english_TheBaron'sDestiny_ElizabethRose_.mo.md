@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12921%E3%80%81_english_The+Baron%27s+Destiny_Elizabeth+Rose_.mobi)
+# english The Baron's Destiny Elizabeth Rose
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：510.2 KB
+- MD5：749d0b94817a43379dd10905a08f655f
 
-## 名称(book name)
-12921、_english_The Baron's Destiny_Elizabeth Rose_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-749d0b94817a43379dd10905a08f655f
-
-## 大小(filesize)
-510.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

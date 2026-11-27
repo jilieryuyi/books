@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2049%E3%80%81_english_Eadan%27s+Vow_Stella+Knight_.mobi)
+# english Eadan's Vow Stella Knight
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：733.2 KB
+- MD5：8246d83a8b55c39e18d4a3dec42653ea
 
-## 名称(book name)
-2049、_english_Eadan's Vow_Stella Knight_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-8246d83a8b55c39e18d4a3dec42653ea
-
-## 大小(filesize)
-733.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

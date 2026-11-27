@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%BA%9C%E6%BA%9C%E7%9A%84%E5%A5%B9%E7%83%AD%E9%97%A8%E6%AD%8C%E6%9B%B2%E4%B8%B2%E5%94%B1APE.rar)
+# 溜溜的她热门歌曲串唱APE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：282.8 MB
 
-## 名称(book name)
-溜溜的她热门歌曲串唱APE.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-282.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

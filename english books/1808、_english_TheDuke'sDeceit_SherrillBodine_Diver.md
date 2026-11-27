@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=1808%E3%80%81_english_The+Duke%27s+Deceit_Sherrill+Bodine_Diversion+Books.mobi)
+# english The Duke's Deceit Sherrill Bodine Diversion Books
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：379.4 KB
+- MD5：bd3a5f3988996823fee2fd1742409ffd
 
-## 名称(book name)
-1808、_english_The Duke's Deceit_Sherrill Bodine_Diversion Books.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-bd3a5f3988996823fee2fd1742409ffd
-
-## 大小(filesize)
-379.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

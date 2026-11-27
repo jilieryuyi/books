@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%BF%81%E5%80%A9%E7%8E%89+-%E3%80%8A%E7%BF%81%E5%80%A9%E7%8E%89%E7%B2%BE%E9%80%89%E7%89%B9%E8%BE%91%E3%80%8B%5BAPE%5D.rar)
+# 翁倩玉精选特辑
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：2.5 MB
 
-## 名称(book name)
-翁倩玉 -《翁倩玉精选特辑》[APE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13514%E3%80%81_english_In+the+Devil%27s+Heart_Eva+Devon_Kindle+Worlds.mobi)
+# english In the Devil's Heart Eva Devon Kindle Worlds
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：227.4 KB
+- MD5：cf1735dad1688727c04f1484a006434e
 
-## 名称(book name)
-13514、_english_In the Devil's Heart_Eva Devon_Kindle Worlds.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-cf1735dad1688727c04f1484a006434e
-
-## 大小(filesize)
-227.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

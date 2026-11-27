@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=3041%E3%80%81The+Flowing+River+%28Chinese+Edition%29_Lin+Zhuo_Shanghai+Sanlian+Culture+Publishing+House.epub)
+# The Flowing River Lin Zhuo Shanghai Sanlian Culture Publishing House
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：227.5 KB
 
-## 名称(book name)
-3041、The Flowing River (Chinese Edition)_Lin Zhuo_Shanghai Sanlian Culture Publishing House.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-227.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

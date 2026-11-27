@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=10924%E3%80%81_english_Trial+by+Desire_Courtney+Milan_HQN.mobi)
+# english Trial by Desire Courtney Milan HQN
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：430.1 KB
+- MD5：7df897b9bb16871548cc09033a931835
 
-## 名称(book name)
-10924、_english_Trial by Desire_Courtney Milan_HQN.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-7df897b9bb16871548cc09033a931835
-
-## 大小(filesize)
-430.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

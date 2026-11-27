@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1591%E3%80%81%E5%9B%BD%E5%AF%8C%E8%AE%BA_%5B%E8%8B%B1%E5%9B%BD%5D+%E4%BA%9A%E5%BD%93%C2%B7%E6%96%AF%E5%AF%86%28Adam+Smith%29_%E9%99%95%E8%A5%BF%E5%B8%88%E8%8C%83%E5%A4%A7%E5%AD%A6%E5%87%BA%E7%89%88%E7%A4%BE.azw3)
+# 国富论 亚当·斯密 陕西师范大学出版社
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：AZW3
+- 大小：996.3 KB
 
-## 名称(book name)
-1591、国富论_[英国] 亚当·斯密(Adam Smith)_陕西师范大学出版社.azw3.azw3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-996.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

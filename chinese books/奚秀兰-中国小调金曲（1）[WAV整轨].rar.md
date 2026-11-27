@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%A5%9A%E7%A7%80%E5%85%B0-%E4%B8%AD%E5%9B%BD%E5%B0%8F%E8%B0%83%E9%87%91%E6%9B%B2%EF%BC%881%EF%BC%89%5BWAV%E6%95%B4%E8%BD%A8%5D.rar)
+# 奚秀兰-中国小调金曲（1）
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：488 MB
 
-## 名称(book name)
-奚秀兰-中国小调金曲（1）[WAV整轨].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-488 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

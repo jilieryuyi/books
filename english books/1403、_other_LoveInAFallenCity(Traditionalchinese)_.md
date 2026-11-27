@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1403%E3%80%81_other_Love+In+A+Fallen+City+%28Traditional+chinese%29_Chang+Eileen_.fb2)
+# other Love In A Fallen City Chang Eileen
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：2.9 MB
+- MD5：b91ea9865b2eefb2a7d6f1aa3a3512ac
 
-## 名称(book name)
-1403、_other_Love In A Fallen City (Traditional chinese)_Chang Eileen_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-b91ea9865b2eefb2a7d6f1aa3a3512ac
-
-## 大小(filesize)
-2.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

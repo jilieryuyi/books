@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=55056%E3%80%81_spanish_El+gato+y+el+rat%C3%B3n_Grass+G%C3%BCnter__.fb2)
+# spanish Elgatoyelratón GrassGünter
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：43 KB
 
-## 名称(book name)
-55056、_spanish_El gato y el ratón_Grass Günter__.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-
-
-## 大小(filesize)
-43 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

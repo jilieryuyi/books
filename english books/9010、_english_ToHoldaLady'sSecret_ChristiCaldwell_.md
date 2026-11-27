@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9010%E3%80%81_english_To+Hold+a+Lady%27s+Secret_Christi+Caldwell_.mobi)
+# english To Hold a Lady's Secret Christi Caldwell
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：372.2 KB
+- MD5：b6e2fc5ef83d965341a8bb8552771472
 
-## 名称(book name)
-9010、_english_To Hold a Lady's Secret_Christi Caldwell_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-b6e2fc5ef83d965341a8bb8552771472
-
-## 大小(filesize)
-372.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=758%E3%80%81_english_Third+Son%27s+a+Charm_Shana+Galen_.mobi)
+# english Third Son's a Charm Shana Galen
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：948.2 KB
+- MD5：c1f339900bc740d849e7de295d6e70f5
 
-## 名称(book name)
-758、_english_Third Son's a Charm_Shana Galen_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-c1f339900bc740d849e7de295d6e70f5
-
-## 大小(filesize)
-948.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

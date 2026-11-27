@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%BB%91%E9%B8%AD%E5%AD%90+-+%5B%E8%81%86%E5%90%AC%E6%9F%94%E6%83%85%5D%5BFLAC%E6%95%B4%E8%BD%A8%5D.rar)
+# 黑鸭子
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：261.9 MB
 
-## 名称(book name)
-黑鸭子 - [聆听柔情][FLAC整轨].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-261.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

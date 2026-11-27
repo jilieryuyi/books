@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7106%E3%80%81_english_How+Obama+Embraces+Islam%27s+Sharia+Agenda_McCarthy%2C+Andrew+C.+%5BMcCarthy%2C+Andrew+C.%5D_Perseus+Books+Group.epub)
+# english How Obama Embraces Islam's Sharia Agenda McCarthy Andrew C. Perseus Books Group
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：105.1 KB
+- MD5：b3d5d1f4782ae63987854ab68887d514
 
-## 名称(book name)
-7106、_english_How Obama Embraces Islam's Sharia Agenda_McCarthy, Andrew C. [McCarthy, Andrew C.]_Perseus Books Group.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-b3d5d1f4782ae63987854ab68887d514
-
-## 大小(filesize)
-105.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

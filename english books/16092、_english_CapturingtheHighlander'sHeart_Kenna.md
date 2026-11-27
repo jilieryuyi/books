@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16092%E3%80%81_english_Capturing+the+Highlander%27s+Heart_Kenna+Kendrick_.mobi)
+# english Capturing the Highlander's Heart Kenna Kendrick
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：706.2 KB
+- MD5：19b4b11351170bcea8bfcfeaffc889bb
 
-## 名称(book name)
-16092、_english_Capturing the Highlander's Heart_Kenna Kendrick_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-19b4b11351170bcea8bfcfeaffc889bb
-
-## 大小(filesize)
-706.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

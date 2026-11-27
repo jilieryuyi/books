@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%99%88%E7%91%9E%E3%80%8A%E5%A4%A9%E4%BA%AE%E8%AF%B4%E7%A6%BB%E5%88%AB%E3%80%8B2CD-CD2.rar)
+# 天亮说离别
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：189.8 MB
 
-## 名称(book name)
-陈瑞《天亮说离别》2CD-CD2.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-189.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

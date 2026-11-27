@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-%E8%AE%B8%E5%BF%97%E5%AE%89_-_%E5%88%AB%E8%AE%A9%E6%88%91%E5%96%9D%E5%A4%AA%E5%A4%9A.wav)
+# beyond-许志安 - 别让我喝太多.wav.wav
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：38 MB
 
-## 名称(book name)
-beyond-许志安_-_别让我喝太多.wav.wav
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-38 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

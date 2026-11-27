@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2016%E3%80%81Hadoop%E5%AE%9E%E6%88%98%E7%AC%AC2%E7%89%88_%E9%99%86%E5%98%89%E6%81%92_.mobi)
+# Hadoop实战第2版 陆嘉恒
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：MOBI
+- 大小：6.1 MB
 
-## 名称(book name)
-2016、Hadoop实战第2版_陆嘉恒_.mobi.mobi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-6.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

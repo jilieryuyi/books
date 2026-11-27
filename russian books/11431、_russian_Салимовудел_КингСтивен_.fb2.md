@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=11431%E3%80%81_russian_%D0%A1%D0%B0%D0%BB%D0%B8%D0%BC%D0%BE%D0%B2+%D1%83%D0%B4%D0%B5%D0%BB_%D0%9A%D0%B8%D0%BD%D0%B3+%D0%A1%D1%82%D0%B8%D0%B2%D0%B5%D0%BD_.fb2)
+# Салимов удел
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：5.1 MB
+- MD5：eb411b13b9b0f6a66b6d31432bec792f
 
-## 名称(book name)
-11431、_russian_Салимов удел_Кинг Стивен_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-eb411b13b9b0f6a66b6d31432bec792f
-
-## 大小(filesize)
-5.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

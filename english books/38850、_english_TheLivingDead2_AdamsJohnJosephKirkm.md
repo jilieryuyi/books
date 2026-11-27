@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=38850%E3%80%81_english_The+Living+Dead+2_Adams+John+Joseph+Kirkman+Robert+Barnes+Steven+Due+Tananarive+Stiles+Paula+R.+Castro+Adam-Troy+Sumner-Smith+Karina+London+Matt+Paoletti+Marc+Brown+Molly+Lindberg+Seth+.fb2)
+# english The Living Dead 2 Adams John Joseph Kirkman Robert Barnes Steven Due Tananarive Stiles Paula R. Castro Adam-Troy Sumner-Smith Karina London Matt Paoletti Marc Brown Molly Lindberg Seth
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：594.4 KB
 
-## 名称(book name)
-38850、_english_The Living Dead 2_Adams John Joseph Kirkman Robert Barnes Steven Due Tananarive Stiles Paula R. Castro Adam-Troy Sumner-Smith Karina London Matt Paoletti Marc Brown Molly Lindberg Seth .fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-594.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=17045%E3%80%81_russian_%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%D0%B8%D1%8F+%D0%A2%D0%BE%D0%BA%D0%B0%D1%80%D0%B5%D0%B2%D0%B0.+%D0%9F%D0%B5%D1%80%D0%B5%D0%BB%D0%BE%D0%BC+___.txt)
+# Виктория Токарева. Перелом
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：TXT
+- 大小：691.3 KB
 
-## 名称(book name)
-17045、_russian_Виктория Токарева. Перелом ___.txt.txt
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-691.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

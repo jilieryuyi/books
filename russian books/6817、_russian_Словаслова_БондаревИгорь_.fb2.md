@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=6817%E3%80%81_russian_%D0%A1%D0%BB%D0%BE%D0%B2%D0%B0+%D1%81%D0%BB%D0%BE%D0%B2%D0%B0_%D0%91%D0%BE%D0%BD%D0%B4%D0%B0%D1%80%D0%B5%D0%B2+%D0%98%D0%B3%D0%BE%D1%80%D1%8C_.fb2)
+# Слова слова
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：1.9 KB
 
-## 名称(book name)
-6817、_russian_Слова слова_Бондарев Игорь_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-1.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

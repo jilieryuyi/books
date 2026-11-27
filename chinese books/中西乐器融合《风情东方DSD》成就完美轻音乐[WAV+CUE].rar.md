@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E4%B8%AD%E8%A5%BF%E4%B9%90%E5%99%A8%E8%9E%8D%E5%90%88%E3%80%8A%E9%A3%8E%E6%83%85%E4%B8%9C%E6%96%B9DSD%E3%80%8B%E6%88%90%E5%B0%B1%E5%AE%8C%E7%BE%8E%E8%BD%BB%E9%9F%B3%E4%B9%90%5BWAV%2BCUE%5D.rar)
+# 风情东方DSD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：401.7 MB
 
-## 名称(book name)
-中西乐器融合《风情东方DSD》成就完美轻音乐[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-401.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

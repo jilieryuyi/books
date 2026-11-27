@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%BC%A0%E5%9B%BD%E8%8D%A3%E3%80%8A90+New+mix+plus+Hits+Collection+%E7%B2%BE%E9%80%89%E3%80%8B%E5%8D%8E%E6%98%9F40%E9%87%91%E7%A2%9F%5BWAV%2BCUE%5D.rar)
+# 90 New mix plus Hits Collection 精选
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：298.6 MB
 
-## 名称(book name)
-张国荣《90 New mix plus Hits Collection 精选》华星40金碟[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-298.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

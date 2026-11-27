@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2590%E3%80%81_english_Twice+Tempted+by+a+Rogue_Tessa+Dare_ePub+Bud+%28www.epubbud.com%29.mobi)
+# english Twice Tempted by a Rogue Tessa Dare ePub Bud
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：755.1 KB
+- MD5：36f7af02ba2392118253c5e6f1fe9fb5
 
-## 名称(book name)
-2590、_english_Twice Tempted by a Rogue_Tessa Dare_ePub Bud (www.epubbud.com).mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-36f7af02ba2392118253c5e6f1fe9fb5
-
-## 大小(filesize)
-755.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

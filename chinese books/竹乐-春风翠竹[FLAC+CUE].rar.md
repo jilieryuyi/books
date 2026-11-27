@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E7%AB%B9%E4%B9%90-%E6%98%A5%E9%A3%8E%E7%BF%A0%E7%AB%B9%5BFLAC%2BCUE%5D.rar)
+# 竹乐-春风翠竹
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：258.2 MB
 
-## 名称(book name)
-竹乐-春风翠竹[FLAC+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-258.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

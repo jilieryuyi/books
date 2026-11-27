@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=724%E3%80%81_english_Nobody%27s+Duke_Scarlett+Scott_.mobi)
+# english Nobody's Duke Scarlett Scott
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：487.5 KB
+- MD5：ccc8a678a1388d0d7080adcf6022195d
 
-## 名称(book name)
-724、_english_Nobody's Duke_Scarlett Scott_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-ccc8a678a1388d0d7080adcf6022195d
-
-## 大小(filesize)
-487.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

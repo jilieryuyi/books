@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12521%E3%80%81_english_9+How+to+Steal+a+Dragon%27s+Sword_Cowell%2C+Cressida_.epub)
+# english 9 How to Steal a Dragon's Sword Cowell Cressida
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：20 MB
+- MD5：05d8f6d63481f2cf4f6d239a1d385339
 
-## 名称(book name)
-12521、_english_9 How to Steal a Dragon's Sword_Cowell, Cressida_.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-05d8f6d63481f2cf4f6d239a1d385339
-
-## 大小(filesize)
-20 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

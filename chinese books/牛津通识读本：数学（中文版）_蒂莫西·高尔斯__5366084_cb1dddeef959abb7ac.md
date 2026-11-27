@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%89%9B%E6%B4%A5%E9%80%9A%E8%AF%86%E8%AF%BB%E6%9C%AC%EF%BC%9A%E6%95%B0%E5%AD%A6%EF%BC%88%E4%B8%AD%E6%96%87%E7%89%88%EF%BC%89_%E8%92%82%E8%8E%AB%E8%A5%BF%C2%B7%E9%AB%98%E5%B0%94%E6%96%AF__5366084_cb1dddeef959abb7acfd11110d0f67fc.azw3)
+# 牛津通识读本：数学（中文版） 蒂莫西·高尔斯 5366084 cb1dddeef959abb7acfd11110d0f67fc
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：AZW3
+- 大小：839.7 KB
 
-## 名称(book name)
-牛津通识读本：数学（中文版）_蒂莫西·高尔斯__5366084_cb1dddeef959abb7acfd11110d0f67fc.azw3.azw3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-839.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

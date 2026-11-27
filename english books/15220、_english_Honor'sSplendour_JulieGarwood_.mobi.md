@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15220%E3%80%81_english_Honor%27s+Splendour_Julie+Garwood_.mobi)
+# english Honor's Splendour Julie Garwood
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：688.5 KB
+- MD5：3e16cd46dc146da55c751f73f42aaadc
 
-## 名称(book name)
-15220、_english_Honor's Splendour_Julie Garwood_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-3e16cd46dc146da55c751f73f42aaadc
-
-## 大小(filesize)
-688.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

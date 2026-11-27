@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16244%E3%80%81_french_C%27est+moi+qui+%C3%A9teins+les+lumi%C3%A8res_Zoy_+Pirz_d+%5BPirz_d+Zoy_%5D_.epub)
+# french C'est moi qui éteins les lumières Zoy Pirz d
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：367 KB
+- MD5：8b85afc106ae73b0f8b5eda3b0e6e08f
 
-## 名称(book name)
-16244、_french_C'est moi qui éteins les lumières_Zoy_ Pirz_d [Pirz_d Zoy_]_.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-8b85afc106ae73b0f8b5eda3b0e6e08f
-
-## 大小(filesize)
-367 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

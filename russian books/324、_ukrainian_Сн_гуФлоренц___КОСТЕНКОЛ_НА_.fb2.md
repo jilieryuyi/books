@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=324%E3%80%81_ukrainian_%D0%A1%D0%BD_%D0%B3+%D1%83+%D0%A4%D0%BB%D0%BE%D1%80%D0%B5%D0%BD%D1%86___%D0%9A%D0%9E%D0%A1%D0%A2%D0%95%D0%9D%D0%9A%D0%9E+%D0%9B_%D0%9D%D0%90_.fb2)
+# ukrainian Сн г у Флоренц КОСТЕНКО Л НА
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：205.4 KB
+- MD5：0cc8383109a462b90d5b05d0d3dad628
 
-## 名称(book name)
-324、_ukrainian_Сн_г у Флоренц___КОСТЕНКО Л_НА_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-0cc8383109a462b90d5b05d0d3dad628
-
-## 大小(filesize)
-205.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

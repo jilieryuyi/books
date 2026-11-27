@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2032%E3%80%81iOS%E5%BA%94%E7%94%A8%E9%80%86%E5%90%91%E5%B7%A5%E7%A8%8B%28%E7%AC%AC2%E7%89%88%29pdf_%E6%B2%99%E6%A2%93%E7%A4%BE+%E5%90%B4%E8%88%AA+%E8%91%97_.mobi)
+# iOS应用逆向工程pdf 沙梓社 吴航 著
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：MOBI
+- 大小：11.7 MB
 
-## 名称(book name)
-2032、iOS应用逆向工程(第2版)pdf_沙梓社 吴航 著_.mobi.mobi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-11.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

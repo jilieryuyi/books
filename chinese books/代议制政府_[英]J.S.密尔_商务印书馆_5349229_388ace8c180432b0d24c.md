@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E4%BB%A3%E8%AE%AE%E5%88%B6%E6%94%BF%E5%BA%9C_%5B%E8%8B%B1%5DJ.S.%E5%AF%86%E5%B0%94_%E5%95%86%E5%8A%A1%E5%8D%B0%E4%B9%A6%E9%A6%86_5349229_388ace8c180432b0d24c650bddd6e8cc.mobi)
+# 代议制政府 J.S.密尔 商务印书馆 5349229 388ace8c180432b0d24c650bddd6e8cc
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：MOBI
+- 大小：598.2 KB
 
-## 名称(book name)
-代议制政府_[英]J.S.密尔_商务印书馆_5349229_388ace8c180432b0d24c650bddd6e8cc.mobi.mobi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-598.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

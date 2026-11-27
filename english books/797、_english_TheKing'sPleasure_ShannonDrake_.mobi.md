@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=797%E3%80%81_english_The+King%27s+Pleasure_Shannon+Drake_.mobi)
+# english The King's Pleasure Shannon Drake
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：1.9 MB
+- MD5：742115668769721f38b6ab8a9feb32cc
 
-## 名称(book name)
-797、_english_The King's Pleasure_Shannon Drake_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-742115668769721f38b6ab8a9feb32cc
-
-## 大小(filesize)
-1.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

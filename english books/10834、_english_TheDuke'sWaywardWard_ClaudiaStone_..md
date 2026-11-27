@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10834%E3%80%81_english_The+Duke%27s+Wayward+Ward_Claudia+Stone_.mobi)
+# english The Duke's Wayward Ward Claudia Stone
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：260.6 KB
+- MD5：75229eb5cbfa087f533763e9ab8e110d
 
-## 名称(book name)
-10834、_english_The Duke's Wayward Ward_Claudia Stone_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-75229eb5cbfa087f533763e9ab8e110d
-
-## 大小(filesize)
-260.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

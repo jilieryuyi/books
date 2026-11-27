@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8982%E3%80%81_english_Love%27s+Promise_Cheryl+Holt_BookBaby.mobi)
+# english Love's Promise Cheryl Holt BookBaby
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：519.2 KB
+- MD5：b2a0395f11d6a0f286841b48e4766d48
 
-## 名称(book name)
-8982、_english_Love's Promise_Cheryl Holt_BookBaby.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-b2a0395f11d6a0f286841b48e4766d48
-
-## 大小(filesize)
-519.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1993+%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E4%B8%8D%E6%8F%92%E7%94%B5+2dvd+beyond+unplugged+live.rar)
+# 1993 马来西亚不插电 2dvd beyond unplugged live
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：RAR
+- 大小：2.2 GB
 
-## 名称(book name)
-1993 马来西亚不插电 2dvd beyond unplugged live.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.2 GB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

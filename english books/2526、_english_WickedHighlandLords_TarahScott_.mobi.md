@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2526%E3%80%81_english_Wicked+Highland+Lords_Tarah+Scott_.mobi)
+# english Wicked Highland Lords Tarah Scott
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：2 MB
+- MD5：04af69042ffb655c41f212316398bcde
 
-## 名称(book name)
-2526、_english_Wicked Highland Lords_Tarah Scott_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-04af69042ffb655c41f212316398bcde
-
-## 大小(filesize)
-2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

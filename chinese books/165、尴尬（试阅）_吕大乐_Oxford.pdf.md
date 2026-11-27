@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=165%E3%80%81%E5%B0%B4%E5%B0%AC%EF%BC%88%E8%AF%95%E9%98%85%EF%BC%89_%E5%90%95%E5%A4%A7%E4%B9%90_Oxford.pdf)
+# 尴尬（试阅） 吕大乐 Oxford
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：2.4 MB
 
-## 名称(book name)
-165、尴尬（试阅）_吕大乐_Oxford.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

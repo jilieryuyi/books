@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=8873%E3%80%81_english_The+Duke%27s+Impetuous+Darling_Cerise+DeLand_.mobi)
+# english The Duke's Impetuous Darling Cerise DeLand
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：382.6 KB
+- MD5：3c8adf3005ca7c5775fbddceaf8e3631
 
-## 名称(book name)
-8873、_english_The Duke's Impetuous Darling_Cerise DeLand_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-3c8adf3005ca7c5775fbddceaf8e3631
-
-## 大小(filesize)
-382.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

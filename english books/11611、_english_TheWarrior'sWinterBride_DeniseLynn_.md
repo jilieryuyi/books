@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=11611%E3%80%81_english_The+Warrior%27s+Winter+Bride_Denise+Lynn_.mobi)
+# english The Warrior's Winter Bride Denise Lynn
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：449.4 KB
+- MD5：485e7460dde350665fdc7646d6a9fae5
 
-## 名称(book name)
-11611、_english_The Warrior's Winter Bride_Denise Lynn_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-485e7460dde350665fdc7646d6a9fae5
-
-## 大小(filesize)
-449.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

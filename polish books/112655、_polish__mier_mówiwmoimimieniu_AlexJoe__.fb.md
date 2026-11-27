@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=112655%E3%80%81_polish__mier_+m%C3%B3wi+w+moim+imieniu_Alex+Joe__.fb2)
+# polish mier mówi w moim imieniu Alex Joe
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：397.1 KB
 
-## 名称(book name)
-112655、_polish__mier_ mówi w moim imieniu_Alex Joe__.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-
-
-## 大小(filesize)
-397.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

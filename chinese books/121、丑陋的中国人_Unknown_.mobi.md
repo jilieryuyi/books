@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=121%E3%80%81%E4%B8%91%E9%99%8B%E7%9A%84%E4%B8%AD%E5%9B%BD%E4%BA%BA_Unknown_.mobi)
+# 丑陋的中国人 Unknown
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：MOBI
+- 大小：207.9 KB
 
-## 名称(book name)
-121、丑陋的中国人_Unknown_.mobi.mobi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-207.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

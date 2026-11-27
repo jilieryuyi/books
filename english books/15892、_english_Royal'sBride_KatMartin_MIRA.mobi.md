@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15892%E3%80%81_english_Royal%27s+Bride_Kat+Martin_MIRA.mobi)
+# english Royal's Bride Kat Martin MIRA
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：681.5 KB
+- MD5：66fff43df0d8814330bc9ca2fac7070d
 
-## 名称(book name)
-15892、_english_Royal's Bride_Kat Martin_MIRA.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-66fff43df0d8814330bc9ca2fac7070d
-
-## 大小(filesize)
-681.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

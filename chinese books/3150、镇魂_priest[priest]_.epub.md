@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=3150%E3%80%81%E9%95%87%E9%AD%82_priest+%5Bpriest%5D_.epub)
+# 镇魂 priest
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：830.9 KB
 
-## 名称(book name)
-3150、镇魂_priest [priest]_.epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-830.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

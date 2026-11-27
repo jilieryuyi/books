@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=10904%E3%80%81_russian_%D0%A7%D0%B5%D1%80%D0%B2%D0%B8+%D0%97%D0%B5%D0%BC%D0%BB%D0%B8_%D0%93%D0%BE%D0%B2%D0%B0%D1%80%D0%B4+%D0%A0%D0%BE%D0%B1%D0%B5%D1%80%D1%82_.fb2)
+# Черви Земли
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：470.5 KB
+- MD5：caec976c4a9e56c9f827d83e62079708
 
-## 名称(book name)
-10904、_russian_Черви Земли_Говард Роберт_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-caec976c4a9e56c9f827d83e62079708
-
-## 大小(filesize)
-470.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

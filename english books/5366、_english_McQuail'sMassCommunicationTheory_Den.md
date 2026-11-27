@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=5366%E3%80%81_english_McQuail%27s+Mass+Communication+Theory_Denis+McQuail_Sage.pdf)
+# english McQuail's Mass Communication Theory Denis McQuail Sage
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：3.8 MB
+- MD5：b219a9d4bd9a9a1bd0e849cce542218a
 
-## 名称(book name)
-5366、_english_McQuail's Mass Communication Theory_Denis McQuail_Sage.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-b219a9d4bd9a9a1bd0e849cce542218a
-
-## 大小(filesize)
-3.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

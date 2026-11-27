@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11095%E3%80%81_french_La+Table+d%27Emeraude_Virginia+Besson+Robilliard___.epub)
+# french La Table d'Emeraude Virginia Besson Robilliard
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：428.7 KB
+- MD5：69f2fe18ed275a4449be7434dbd06935
 
-## 名称(book name)
-11095、_french_La Table d'Emeraude_Virginia Besson Robilliard___.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-69f2fe18ed275a4449be7434dbd06935
-
-## 大小(filesize)
-428.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

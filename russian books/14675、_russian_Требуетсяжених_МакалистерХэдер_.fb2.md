@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14675%E3%80%81_russian_%D0%A2%D1%80%D0%B5%D0%B1%D1%83%D0%B5%D1%82%D1%81%D1%8F+%D0%B6%D0%B5%D0%BD%D0%B8%D1%85_%D0%9C%D0%B0%D0%BA%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B5%D1%80+%D0%A5%D1%8D%D0%B4%D0%B5%D1%80_.fb2)
+# Требуется жених
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：638.7 KB
+- MD5：e8c549d77849e4f6fe0002ad802d3761
 
-## 名称(book name)
-14675、_russian_Требуется жених_Макалистер Хэдер_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-e8c549d77849e4f6fe0002ad802d3761
-
-## 大小(filesize)
-638.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11804%E3%80%81_russian_%D0%A1%D0%9E%D0%9A%D0%A0%D0%9E%D0%92%D0%95%D0%9D%D0%9D%D0%AB%D0%95+%D0%A1%D0%9B%D0%9E%D0%92%D0%90_%D0%91%D0%A0%D0%9E%D0%94%D0%95%D0%A0%D0%98%D0%9A+%D0%90%D0%BD%D0%BD%D0%B5%D1%82%D1%82_.fb2)
+# СОКРОВЕННЫЕ СЛОВА
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：104.5 KB
 
-## 名称(book name)
-11804、_russian_СОКРОВЕННЫЕ СЛОВА_БРОДЕРИК Аннетт_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-104.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

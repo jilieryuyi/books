@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=10379%E3%80%81_english_The+Burning+Air_Erin+Kelly_Hodder+%26+Stoughton.epub)
+# english The Burning Air Erin Kelly Hodder & Stoughton
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：561.6 KB
+- MD5：e0853bc84da829a9f5e9b103d895eb7d
 
-## 名称(book name)
-10379、_english_The Burning Air_Erin Kelly_Hodder & Stoughton.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-e0853bc84da829a9f5e9b103d895eb7d
-
-## 大小(filesize)
-561.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

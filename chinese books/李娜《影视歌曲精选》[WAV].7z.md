@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%9D%8E%E5%A8%9C%E3%80%8A%E5%BD%B1%E8%A7%86%E6%AD%8C%E6%9B%B2%E7%B2%BE%E9%80%89%E3%80%8B%5BWAV%5D.7z)
+# 影视歌曲精选
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：7Z
+- 大小：390.6 MB
 
-## 名称(book name)
-李娜《影视歌曲精选》[WAV].7z.7z
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-390.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

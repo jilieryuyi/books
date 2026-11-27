@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8951%E3%80%81_english_Lady+Sophia%27s+Rescue_Cheryl+Bolen_.mobi)
+# english Lady Sophia's Rescue Cheryl Bolen
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：214.8 KB
+- MD5：408ebe516c2619b9496f9794aa98b855
 
-## 名称(book name)
-8951、_english_Lady Sophia's Rescue_Cheryl Bolen_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-408ebe516c2619b9496f9794aa98b855
-
-## 大小(filesize)
-214.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

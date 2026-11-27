@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%86%AF%E6%9B%A6%E5%A6%A4%E3%80%8AA+Little+Love%E3%80%8B%E3%80%90Hi-Res%E3%80%9124-96FLAC.rar)
+# A Little Love
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：1.2 GB
 
-## 名称(book name)
-冯曦妤《A Little Love》【Hi-Res】24-96FLAC.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1.2 GB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=17241%E3%80%81_english_The+Viking%27s+Captive_Julia+Byrne_.mobi)
+# english The Viking's Captive Julia Byrne
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：441.1 KB
+- MD5：439778ac4913a16137a91a93b9790ddc
 
-## 名称(book name)
-17241、_english_The Viking's Captive_Julia Byrne_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-439778ac4913a16137a91a93b9790ddc
-
-## 大小(filesize)
-441.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

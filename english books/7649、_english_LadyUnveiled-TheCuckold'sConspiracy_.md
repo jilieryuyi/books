@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7649%E3%80%81_english_Lady+Unveiled+-+The+Cuckold%27s+Conspiracy_Beverley+Oakley_.mobi)
+# english Lady Unveiled - The Cuckold's Conspiracy Beverley Oakley
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：462.1 KB
+- MD5：da7402c4645822f5c013b124fc72210e
 
-## 名称(book name)
-7649、_english_Lady Unveiled - The Cuckold's Conspiracy_Beverley Oakley_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-da7402c4645822f5c013b124fc72210e
-
-## 大小(filesize)
-462.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

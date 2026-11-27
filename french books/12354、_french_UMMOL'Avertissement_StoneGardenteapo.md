@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=12354%E3%80%81_french_UMMO+L%27Avertissement_Stone+Gardenteapot_Les+Editions+Atlantes.epub)
+# french UMMO L'Avertissement Stone Gardenteapot Les Editions Atlantes
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：5.3 MB
+- MD5：e88108338c8abe14466944603441059b
 
-## 名称(book name)
-12354、_french_UMMO L'Avertissement_Stone Gardenteapot_Les Editions Atlantes.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-e88108338c8abe14466944603441059b
-
-## 大小(filesize)
-5.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

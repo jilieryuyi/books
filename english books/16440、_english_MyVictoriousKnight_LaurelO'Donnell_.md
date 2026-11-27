@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16440%E3%80%81_english_My+Victorious+Knight_Laurel+O%27Donnell_.mobi)
+# english My Victorious Knight Laurel O'Donnell
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：340 KB
+- MD5：6142e765a9b405e59851da55007dd2ec
 
-## 名称(book name)
-16440、_english_My Victorious Knight_Laurel O'Donnell_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-6142e765a9b405e59851da55007dd2ec
-
-## 大小(filesize)
-340 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

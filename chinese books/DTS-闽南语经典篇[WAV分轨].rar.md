@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-%E9%97%BD%E5%8D%97%E8%AF%AD%E7%BB%8F%E5%85%B8%E7%AF%87%5BWAV%E5%88%86%E8%BD%A8%5D.rar)
+# DTS-闽南语经典篇
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：482.8 MB
 
-## 名称(book name)
-DTS-闽南语经典篇[WAV分轨].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-482.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

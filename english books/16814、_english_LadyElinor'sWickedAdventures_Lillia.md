@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16814%E3%80%81_english_Lady+Elinor%27s+Wicked+Adventures_Lillian+Marek_Sourcebooks%2C+Inc.mobi)
+# english Lady Elinor's Wicked Adventures Lillian Marek Sourcebooks Inc
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：829.6 KB
+- MD5：0240fdcc8679e8d5bd5701ca32f2a22a
 
-## 名称(book name)
-16814、_english_Lady Elinor's Wicked Adventures_Lillian Marek_Sourcebooks, Inc.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-0240fdcc8679e8d5bd5701ca32f2a22a
-
-## 大小(filesize)
-829.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

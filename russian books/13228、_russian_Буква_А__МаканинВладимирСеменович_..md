@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13228%E3%80%81_russian_%D0%91%D1%83%D0%BA%D0%B2%D0%B0+_%D0%90__%D0%9C%D0%B0%D0%BA%D0%B0%D0%BD%D0%B8%D0%BD+%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80+%D0%A1%D0%B5%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_.fb2)
+# Буква
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：245 KB
+- MD5：4c2a9c0553b1c4340d240567d3cd0ed9
 
-## 名称(book name)
-13228、_russian_Буква _А__Маканин Владимир Семенович_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-4c2a9c0553b1c4340d240567d3cd0ed9
-
-## 大小(filesize)
-245 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

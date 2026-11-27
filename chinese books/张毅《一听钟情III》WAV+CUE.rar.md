@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%BC%A0%E6%AF%85%E3%80%8A%E4%B8%80%E5%90%AC%E9%92%9F%E6%83%85III%E3%80%8BWAV%2BCUE.rar)
+# 一听钟情III
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：463.9 MB
 
-## 名称(book name)
-张毅《一听钟情III》WAV+CUE.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-463.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

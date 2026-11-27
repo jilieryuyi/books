@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=Seem+So+Real%E3%80%90www.yinleku.cn%E9%9F%B3%E4%B9%90%E9%85%B7%E3%80%91.mp3)
+# Seem So Real www.yinleku.cn音乐酷 .mp3.mp3
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：MP3
+- 大小：8.1 MB
 
-## 名称(book name)
-Seem So Real【www.yinleku.cn音乐酷】.mp3.mp3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-8.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14536%E3%80%81_spanish_La+Maestria+Del+Amor_+Una+gu%C3%ADa+pr%C3%A1ctica+Para+el+arte+de+las+relaciones_Don+Miguel+Ruiz_.fb2)
+# spanish LaMaestriaDelAmor UnaguíaprácticaPa
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：795.8 KB
 
-## 名称(book name)
-14536、_spanish_La Maestria Del Amor_ Una guía práctica Para el arte de las relaciones_Don Miguel Ruiz_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-53333d4e6546c1a4d66a3bf76127b013
-
-## 大小(filesize)
-795.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

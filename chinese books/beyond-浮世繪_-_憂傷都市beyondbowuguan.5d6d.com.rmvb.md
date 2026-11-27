@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-%E6%B5%AE%E4%B8%96%E7%B9%AA_-_%E6%86%82%E5%82%B7%E9%83%BD%E5%B8%82beyondbowuguan.5d6d.com.rmvb)
+# beyond-浮世繪 - 憂傷都市beyondbowuguan.5d6d.com.rmvb.rmvb
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：26 MB
 
-## 名称(book name)
-beyond-浮世繪_-_憂傷都市beyondbowuguan.5d6d.com.rmvb.rmvb
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-26 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

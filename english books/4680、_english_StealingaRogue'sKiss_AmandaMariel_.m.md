@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=4680%E3%80%81_english_Stealing+a+Rogue%27s+Kiss_Amanda+Mariel_.mobi)
+# english Stealing a Rogue's Kiss Amanda Mariel
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：265.9 KB
+- MD5：dc82879b5c0059e70bd5206dd280c110
 
-## 名称(book name)
-4680、_english_Stealing a Rogue's Kiss_Amanda Mariel_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-dc82879b5c0059e70bd5206dd280c110
-
-## 大小(filesize)
-265.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

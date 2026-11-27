@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11545%E3%80%81_russian_%D0%94%D0%B5%D1%82%D0%B8+%D0%9B%D0%B8%D0%BD%D0%B7%D1%8B-3_+%D0%94%D0%B5%D1%82%D0%B8+%D0%9B%D0%B8%D0%BD%D0%B7%D1%8B_%60%D0%94%D0%BE%D0%BA%60+%D0%A1%D0%BC%D0%B8%D1%82+%D0%AD%D0%B4%D0%B2%D0%B0%D1%80%D0%B4+%D0%AD%D0%BB%D0%BC%D0%B5%D1%80_.fb2)
+# Дети Линзы-3
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：16.5 MB
+- MD5：107794cc85b44fe2250a9274747acae4
 
-## 名称(book name)
-11545、_russian_Дети Линзы-3_ Дети Линзы_`Док` Смит Эдвард Элмер_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-107794cc85b44fe2250a9274747acae4
-
-## 大小(filesize)
-16.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

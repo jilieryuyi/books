@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11125%E3%80%81_english_Every+Rogue%27s+Heart_Dawn+Brower%2C+Allison+Merritt%2C+Sandra+Sookoo%2C+Amanda+Mariel%2C+Rebecca+Lovell%2C+Tammy+Andresen_.mobi)
+# english Every Rogue's Heart Dawn Brower Allison Merritt Sandra Sookoo Amanda Mariel Rebecca Lovell Tammy Andresen
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：969.8 KB
+- MD5：b8a145575699fb9ba13b8a60d4a8da7a
 
-## 名称(book name)
-11125、_english_Every Rogue's Heart_Dawn Brower, Allison Merritt, Sandra Sookoo, Amanda Mariel, Rebecca Lovell, Tammy Andresen_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-b8a145575699fb9ba13b8a60d4a8da7a
-
-## 大小(filesize)
-969.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

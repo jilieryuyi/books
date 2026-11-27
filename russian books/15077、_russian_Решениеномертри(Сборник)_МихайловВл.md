@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15077%E3%80%81_russian_%D0%A0%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5+%D0%BD%D0%BE%D0%BC%D0%B5%D1%80+%D1%82%D1%80%D0%B8+%28%D0%A1%D0%B1%D0%BE%D1%80%D0%BD%D0%B8%D0%BA%29_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2+%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80+%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%D0%B8%D1%87_.fb2)
+# Решение номер три
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：1.1 MB
+- MD5：fd479933f390c0cb5009dfe6f92f9fb1
 
-## 名称(book name)
-15077、_russian_Решение номер три (Сборник)_Михайлов Владимир Дмитриевич_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-fd479933f390c0cb5009dfe6f92f9fb1
-
-## 大小(filesize)
-1.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

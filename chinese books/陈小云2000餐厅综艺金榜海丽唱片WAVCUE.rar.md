@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%99%88%E5%B0%8F%E4%BA%912000+%E9%A4%90%E5%8E%85%E7%BB%BC%E8%89%BA%E9%87%91%E6%A6%9C+%E6%B5%B7%E4%B8%BD%E5%94%B1%E7%89%87+WAV+CUE+.rar)
+# 陈小云2000 餐厅综艺金榜 海丽唱片 WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：363.6 MB
 
-## 名称(book name)
-陈小云2000 餐厅综艺金榜 海丽唱片 WAV CUE .rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-363.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

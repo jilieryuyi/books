@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12112%E3%80%81_russian_%D0%A2%D0%B0%D0%B9%D0%BD%D1%8B%D0%B5+%D1%83%D0%B1%D0%B8%D0%B9%D1%86%D1%8B_%D0%A3%D0%B8%D0%BB%D1%81%D0%BE%D0%BD+%D0%A0%D0%BE%D0%B1%D0%B5%D1%80%D1%82_.fb2)
+# Тайные убийцы
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：676.3 KB
+- MD5：4a696bb4afb5d415cab98cd43f725174
 
-## 名称(book name)
-12112、_russian_Тайные убийцы_Уилсон Роберт_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-4a696bb4afb5d415cab98cd43f725174
-
-## 大小(filesize)
-676.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

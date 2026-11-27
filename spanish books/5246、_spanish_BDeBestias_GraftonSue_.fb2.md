@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=5246%E3%80%81_spanish_B+De+Bestias_Grafton+Sue_.fb2)
+# spanish BDeBestias GraftonSue
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：150.5 KB
 
-## 名称(book name)
-5246、_spanish_B De Bestias_Grafton Sue_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-7d8db4c03b6cbb51d4e03a6ba428a1ed
-
-## 大小(filesize)
-150.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

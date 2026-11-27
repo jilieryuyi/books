@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12654%E3%80%81_english_The+Devil%27s+Web_Mary+Balogh_.pdf)
+# english The Devil's Web Mary Balogh
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：1008.9 KB
+- MD5：fe3e87ff1512628e1ccff43948d00a9e
 
-## 名称(book name)
-12654、_english_The Devil's Web_Mary Balogh_.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-fe3e87ff1512628e1ccff43948d00a9e
-
-## 大小(filesize)
-1008.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

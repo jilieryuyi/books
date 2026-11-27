@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=TnPM%E5%AE%89%E5%85%A8%E5%AE%AA%E7%AB%A0.pdf)
+# TnPM安全宪章
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：15.4 MB
 
-## 名称(book name)
-TnPM安全宪章.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-15.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

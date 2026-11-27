@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4621%E3%80%81_english_Outrageously+Yours_Allison+Chase_Penguin+Group+USA%2C+Inc..mobi)
+# english Outrageously Yours Allison Chase Penguin Group USA Inc
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：781.3 KB
+- MD5：a119b09aa089aa7d0c516cc3f66e8a48
 
-## 名称(book name)
-4621、_english_Outrageously Yours_Allison Chase_Penguin Group USA, Inc..mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-a119b09aa089aa7d0c516cc3f66e8a48
-
-## 大小(filesize)
-781.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

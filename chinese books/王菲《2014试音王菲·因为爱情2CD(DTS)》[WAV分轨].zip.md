@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%8E%8B%E8%8F%B2%E3%80%8A2014+%E8%AF%95%E9%9F%B3%E7%8E%8B%E8%8F%B2%C2%B7%E5%9B%A0%E4%B8%BA%E7%88%B1%E6%83%852CD%28DTS%29%E3%80%8B%5BWAV+%E5%88%86%E8%BD%A8%5D.zip)
+# 2014 试音王菲·因为爱情2CD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：1 GB
 
-## 名称(book name)
-王菲《2014 试音王菲·因为爱情2CD(DTS)》[WAV 分轨].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1 GB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

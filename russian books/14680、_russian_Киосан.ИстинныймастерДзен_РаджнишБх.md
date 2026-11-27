@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14680%E3%80%81_russian_%D0%9A%D0%B8%D0%BE%D1%81%D0%B0%D0%BD.+%D0%98%D1%81%D1%82%D0%B8%D0%BD%D0%BD%D1%8B%D0%B9+%D0%BC%D0%B0%D1%81%D1%82%D0%B5%D1%80+%D0%94%D0%B7%D0%B5%D0%BD_%D0%A0%D0%B0%D0%B4%D0%B6%D0%BD%D0%B8%D1%88+%D0%91%D1%85%D0%B0%D0%B3%D0%B0%D0%B2%D0%B0%D0%BD+%D0%A8%D1%80%D0%B8_.fb2)
+# Киосан. Истинный мастер Дзен
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：244.5 KB
+- MD5：68c7ade51e19415a72f1dce38e2c3176
 
-## 名称(book name)
-14680、_russian_Киосан. Истинный мастер Дзен_Раджниш Бхагаван Шри_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-68c7ade51e19415a72f1dce38e2c3176
-
-## 大小(filesize)
-244.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

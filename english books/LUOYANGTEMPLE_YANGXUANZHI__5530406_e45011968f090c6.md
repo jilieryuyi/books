@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=LUOYANG+TEMPLE_YANG+XUANZHI__5530406_e45011968f090c6cf8cd6e56479fe908.pdf)
+# LUOYANG TEMPLE YANG XUANZHI 5530406 e45011968f090c6cf8cd6e56479fe908
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：20.5 MB
 
-## 名称(book name)
-LUOYANG TEMPLE_YANG XUANZHI__5530406_e45011968f090c6cf8cd6e56479fe908.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-20.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

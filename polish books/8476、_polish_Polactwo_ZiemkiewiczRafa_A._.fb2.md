@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=8476%E3%80%81_polish_Polactwo_Ziemkiewicz+Rafa_+A._.fb2)
+# polish Polactwo Ziemkiewicz Rafa A
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：416 KB
+- MD5：a1fbe4b81e8156e81f5362f7c021177d
 
-## 名称(book name)
-8476、_polish_Polactwo_Ziemkiewicz Rafa_ A._.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-a1fbe4b81e8156e81f5362f7c021177d
-
-## 大小(filesize)
-416 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

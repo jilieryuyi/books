@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E4%BC%9F%E5%A4%A7%E7%9A%84%E5%8D%9A%E5%BC%88_%E7%BA%A6%E7%BF%B0%C2%B7S%C2%B7%E6%88%88%E7%99%BB+%5B%E6%9C%AA%E7%9F%A5%5D_.epub)
+# 伟大的博弈 约翰·S·戈登
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：13.1 MB
 
-## 名称(book name)
-伟大的博弈_约翰·S·戈登 [未知]_.epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-13.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E8%BE%BE%E6%98%8E%E4%B8%80%E6%B4%BE1996-%E9%BA%BB%E6%9C%A8%5B%E6%97%A5%E6%9C%AC%E7%89%88%5D%5BWAV%E6%95%B4%E8%BD%A8%5D%E3%80%90www.yinleku.cn%E9%9F%B3%E4%B9%90%E9%85%B7%E3%80%91.rar)
+# 达明一派1996-麻木 www.yinleku.cn音乐酷
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：499.4 MB
 
-## 名称(book name)
-达明一派1996-麻木[日本版][WAV整轨]【www.yinleku.cn音乐酷】.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-499.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

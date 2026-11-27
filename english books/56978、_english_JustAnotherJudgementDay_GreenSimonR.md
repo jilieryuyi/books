@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=56978%E3%80%81_english_Just+Another+Judgement+Day_Green+Simon+R.__.fb2)
+# english Just Another Judgement Day Green Simon R
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：40.5 KB
 
-## 名称(book name)
-56978、_english_Just Another Judgement Day_Green Simon R.__.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-40.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

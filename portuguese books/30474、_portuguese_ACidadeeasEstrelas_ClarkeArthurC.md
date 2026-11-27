@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=30474%E3%80%81_portuguese_A+Cidade+e+as+Estrelas_Clarke+Arthur+C._.fb2)
+# portuguese A Cidade e as Estrelas Clarke Arthur C
 
-## 下载密码(download password)
-8078
+- 语言：portuguese
+- 格式：FB2
+- 大小：243.5 KB
 
-## 名称(book name)
-30474、_portuguese_A Cidade e as Estrelas_Clarke Arthur C._.fb2.fb2
-
-## 语言(language)
-portuguese
-
-## MD5
-
-
-## 大小(filesize)
-243.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

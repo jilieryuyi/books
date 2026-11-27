@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%96%B9%E6%96%B9%E6%97%A5%E8%AE%B02-diary+of+FANGFANG+PART+2_FANG+FANG__5495219_caa81b738a9e567831c428dd0c3e1f44.pdf)
+# 方方日记2-diary of FANGFANG PART 2 FANG FANG 5495219 caa81b738a9e567831c428dd0c3e1f44
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：1.7 MB
 
-## 名称(book name)
-方方日记2-diary of FANGFANG PART 2_FANG FANG__5495219_caa81b738a9e567831c428dd0c3e1f44.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

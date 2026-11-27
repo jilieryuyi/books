@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=79846%E3%80%81_german_Die+Feuertaufe_+Richard+Bolitho+-+F_hnrich+zur+See_%D0%9A%D0%B5%D0%BD%D1%82+%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D0%B5%D1%80_.fb2)
+# german Die Feuertaufe Richard Bolitho - F hnrich zur See Кент Александер
 
-## 下载密码(download password)
-8078
+- 语言：german
+- 格式：FB2
+- 大小：124.6 KB
 
-## 名称(book name)
-79846、_german_Die Feuertaufe_ Richard Bolitho - F_hnrich zur See_Кент Александер_.fb2.fb2
-
-## 语言(language)
-german
-
-## MD5
-
-
-## 大小(filesize)
-124.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

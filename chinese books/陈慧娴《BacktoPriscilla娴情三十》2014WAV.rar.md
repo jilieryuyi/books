@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%99%88%E6%85%A7%E5%A8%B4%E3%80%8ABack+to+Priscilla+%E5%A8%B4%E6%83%85%E4%B8%89%E5%8D%81%E3%80%8B2014WAV.rar)
+# Back to Priscilla 娴情三十
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：2.5 MB
 
-## 名称(book name)
-陈慧娴《Back to Priscilla 娴情三十》2014WAV.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

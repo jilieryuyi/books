@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=45149%E3%80%81_portuguese_Margarita+e+o+Mestre_Mikhail+Bulgakov_.fb2)
+# portuguese Margarita e o Mestre Mikhail Bulgakov
 
-## 下载密码(download password)
-8078
+- 语言：portuguese
+- 格式：FB2
+- 大小：340.3 KB
 
-## 名称(book name)
-45149、_portuguese_Margarita e o Mestre_Mikhail Bulgakov_.fb2.fb2
-
-## 语言(language)
-portuguese
-
-## MD5
-
-
-## 大小(filesize)
-340.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

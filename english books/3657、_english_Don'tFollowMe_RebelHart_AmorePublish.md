@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=3657%E3%80%81_english_Don%27t+Follow+Me_Rebel+Hart+_Amore+Publishing.epub)
+# english Don't Follow Me Rebel Hart Amore Publishing
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：294 KB
+- MD5：0ab5f909f46c2d522fa32a3497c75ae3
 
-## 名称(book name)
-3657、_english_Don't Follow Me_Rebel Hart _Amore Publishing.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-0ab5f909f46c2d522fa32a3497c75ae3
-
-## 大小(filesize)
-294 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

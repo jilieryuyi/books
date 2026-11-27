@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%97%A5%E6%9C%AC%E5%8E%8B%E5%88%B6+%E5%BE%90%E5%B0%8F%E5%87%A4+%E9%A3%8E%E9%9B%A8%E5%90%8C%E8%B7%AF+K2HD+%E9%99%90%E9%87%8F%E7%89%88+WAV+CUE+.rar)
+# 日本压制 徐小凤 风雨同路 K2HD 限量版 WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：249.3 MB
 
-## 名称(book name)
-日本压制 徐小凤 风雨同路 K2HD 限量版 WAV CUE .rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-249.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=17215%E3%80%81_english_Candle%27s+Christmas+Chair_Jude+Knight_.mobi)
+# english Candle's Christmas Chair Jude Knight
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：195.1 KB
+- MD5：3870da191ba018da2fbb97f0d60c6fa3
 
-## 名称(book name)
-17215、_english_Candle's Christmas Chair_Jude Knight_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-3870da191ba018da2fbb97f0d60c6fa3
-
-## 大小(filesize)
-195.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=177%E3%80%81_french_La+Symphonie+Pastorale_Gide+Andr%C3%A9_.fb2)
+# french La Symphonie Pastorale Gide André
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：45.9 MB
+- MD5：f1db26fd1b52797891e11d35bcba8c97
 
-## 名称(book name)
-177、_french_La Symphonie Pastorale_Gide André_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-f1db26fd1b52797891e11d35bcba8c97
-
-## 大小(filesize)
-45.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

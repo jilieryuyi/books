@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=28903%E3%80%81_german_Sophiechen+und+der+Riese_Dahl+Roald_.fb2)
+# german Sophiechen und der Riese Dahl Roald
 
-## 下载密码(download password)
-8078
+- 语言：german
+- 格式：FB2
+- 大小：2.1 MB
 
-## 名称(book name)
-28903、_german_Sophiechen und der Riese_Dahl Roald_.fb2.fb2
-
-## 语言(language)
-german
-
-## MD5
-
-
-## 大小(filesize)
-2.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

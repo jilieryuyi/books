@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%5BVHGD050%5D+The+Venus+Amazing+Super+Audio+CD%E3%80%8ASampler+Vol.1%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# Sampler Vol.1
 
-## 下载密码(download password)
-1866
+- 语言：english
+- 格式：RAR
+- 大小：580.8 MB
 
-## 名称(book name)
-[VHGD050] The Venus Amazing Super Audio CD《Sampler Vol.1》[WAV+CUE].rar.rar
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-580.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

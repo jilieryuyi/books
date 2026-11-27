@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%9B%B7%E8%95%BE+%E7%94%9C%E8%9C%9C%E8%9C%9C+WAV+CUE.rar)
+# 雷蕾 甜蜜蜜 WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：326.5 MB
 
-## 名称(book name)
-雷蕾 甜蜜蜜 WAV CUE.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-326.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

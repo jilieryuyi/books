@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4665%E3%80%81_english_The+Highlander%27s+Bride_Amanda+Forester_.mobi)
+# english The Highlander's Bride Amanda Forester
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：791.1 KB
+- MD5：69663fd5f613e9a8fc59a8f1ae6f7911
 
-## 名称(book name)
-4665、_english_The Highlander's Bride_Amanda Forester_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-69663fd5f613e9a8fc59a8f1ae6f7911
-
-## 大小(filesize)
-791.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

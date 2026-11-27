@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-amani%E9%BE%99%E7%BF%94%E6%98%9F%E8%BE%89%E7%AB%9E%E5%B1%95%E8%83%BD.mpg)
+# beyond-amani龙翔星辉竞展能.mpg.mpg
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：33.3 MB
 
-## 名称(book name)
-beyond-amani龙翔星辉竞展能.mpg.mpg
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-33.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9297%E3%80%81_italian_L%27arte+di+imparare_Benedict+Carey_Edizioni+Mondadori.azw3)
+# italian L'arte di imparare Benedict Carey Edizioni Mondadori
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：AZW3
+- 大小：3.1 MB
+- MD5：608ed00c83eccbbe0603e44c4bedb121
 
-## 名称(book name)
-9297、_italian_L'arte di imparare_Benedict Carey_Edizioni Mondadori.azw3.azw3
-
-## 语言(language)
-ptalian
-
-## MD5
-608ed00c83eccbbe0603e44c4bedb121
-
-## 大小(filesize)
-3.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

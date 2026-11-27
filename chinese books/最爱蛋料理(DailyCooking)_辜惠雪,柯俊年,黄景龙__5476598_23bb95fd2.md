@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%9C%80%E7%88%B1%E8%9B%8B%E6%96%99%E7%90%86+%28Daily+Cooking%29_%E8%BE%9C%E6%83%A0%E9%9B%AA%2C+%E6%9F%AF%E4%BF%8A%E5%B9%B4%2C+%E9%BB%84%E6%99%AF%E9%BE%99__5476598_23bb95fd21a9db2f36ba802a9d1ef80c.azw3)
+# 最爱蛋料理 辜惠雪 柯俊年 黄景龙 5476598 23bb95fd21a9db2f36ba802a9d1ef80c
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：AZW3
+- 大小：10.4 MB
 
-## 名称(book name)
-最爱蛋料理 (Daily Cooking)_辜惠雪, 柯俊年, 黄景龙__5476598_23bb95fd21a9db2f36ba802a9d1ef80c.azw3.azw3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-10.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

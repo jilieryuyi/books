@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=93%E3%80%81_english_An+April+Fool%27s+Forbidden+Affair_Sabrina+Jeffries_.mobi)
+# english An April Fool's Forbidden Affair Sabrina Jeffries
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：847.9 KB
+- MD5：74763be28a40b3646d05d09487ffa440
 
-## 名称(book name)
-93、_english_An April Fool's Forbidden Affair_Sabrina Jeffries_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-74763be28a40b3646d05d09487ffa440
-
-## 大小(filesize)
-847.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

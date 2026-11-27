@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=beyond-mr.-people+sing+for+people+2011+live-mp3.rar)
+# beyond-mr.-people sing for people 2011 live-mp3
 
-## 下载密码(download password)
-1411
+- 语言：english
+- 格式：RAR
+- 大小：201.2 MB
 
-## 名称(book name)
-beyond-mr.-people sing for people 2011 live-mp3.rar.rar
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-201.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

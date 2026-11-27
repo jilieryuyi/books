@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=10830%E3%80%81_english_An+Encounter+at+the+Museum_Claudia+Dain+%26+Deb+Marlowe+%26+Michelle+Marcos+%26+Ava+Stone_.mobi)
+# english An Encounter at the Museum Claudia Dain & Deb Marlowe & Michelle Marcos & Ava Stone
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：601 KB
+- MD5：958ab1ee2203dbb7a9b232667ca9f241
 
-## 名称(book name)
-10830、_english_An Encounter at the Museum_Claudia Dain & Deb Marlowe & Michelle Marcos & Ava Stone_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-958ab1ee2203dbb7a9b232667ca9f241
-
-## 大小(filesize)
-601 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

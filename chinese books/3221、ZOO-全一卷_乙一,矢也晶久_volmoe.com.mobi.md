@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=3221%E3%80%81ZOO+-+%E5%85%A8%E4%B8%80%E5%8D%B7_%E4%B9%99%E4%B8%80%2C%E7%9F%A2%E4%B9%9F%E6%99%B6%E4%B9%85_volmoe.com.mobi)
+# ZOO - 全一卷 乙一 矢也晶久 volmoe.com
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：MOBI
+- 大小：56.6 MB
 
-## 名称(book name)
-3221、ZOO - 全一卷_乙一,矢也晶久_volmoe.com.mobi.mobi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-56.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

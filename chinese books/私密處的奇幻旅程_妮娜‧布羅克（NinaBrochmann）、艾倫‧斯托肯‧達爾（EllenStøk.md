@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E7%A7%81%E5%AF%86%E8%99%95%E7%9A%84%E5%A5%87%E5%B9%BB%E6%97%85%E7%A8%8B_%E5%A6%AE%E5%A8%9C%E2%80%A7%E5%B8%83%E7%BE%85%E5%85%8B%EF%BC%88Nina+Brochmann%EF%BC%89%E3%80%81+%E8%89%BE%E5%80%AB%E2%80%A7%E6%96%AF%E6%89%98%E8%82%AF%E2%80%A7%E9%81%94%E7%88%BE%EF%BC%88Ellen+St%C3%B8kken+Dahl%EF%BC%89_.epub)
+# 私密處的奇幻旅程 妮娜‧布羅克（Nina Brochmann）、 艾倫‧斯托肯‧達爾（Ellen Støkken Dahl）
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：2.6 MB
 
-## 名称(book name)
-私密處的奇幻旅程_妮娜‧布羅克（Nina Brochmann）、 艾倫‧斯托肯‧達爾（Ellen Støkken Dahl）_.epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

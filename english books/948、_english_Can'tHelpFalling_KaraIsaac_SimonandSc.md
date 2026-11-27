@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=948%E3%80%81_english_Can%27t+Help+Falling_Kara+Isaac+_Simon+and+Schuster.epub)
+# english Can't Help Falling Kara Isaac Simon and Schuster
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：502.5 KB
+- MD5：f9e661944f33d3b1f10da6a1871af721
 
-## 名称(book name)
-948、_english_Can't Help Falling_Kara Isaac _Simon and Schuster.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-f9e661944f33d3b1f10da6a1871af721
-
-## 大小(filesize)
-502.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

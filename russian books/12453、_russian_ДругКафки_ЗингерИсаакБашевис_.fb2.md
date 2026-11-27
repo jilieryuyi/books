@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12453%E3%80%81_russian_%D0%94%D1%80%D1%83%D0%B3+%D0%9A%D0%B0%D1%84%D0%BA%D0%B8_%D0%97%D0%B8%D0%BD%D0%B3%D0%B5%D1%80+%D0%98%D1%81%D0%B0%D0%B0%D0%BA+%D0%91%D0%B0%D1%88%D0%B5%D0%B2%D0%B8%D1%81_.fb2)
+# Друг Кафки
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：511.9 KB
+- MD5：42afa99f1ccdb667e3de80cd123a271a
 
-## 名称(book name)
-12453、_russian_Друг Кафки_Зингер Исаак Башевис_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-42afa99f1ccdb667e3de80cd123a271a
-
-## 大小(filesize)
-511.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

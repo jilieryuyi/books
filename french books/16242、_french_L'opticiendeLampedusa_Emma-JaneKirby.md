@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16242%E3%80%81_french_L%27opticien+de+Lampedusa_Emma-Jane+Kirby+%5BKirby+Emma-Jane%5D__ditions+des+Equateurs.epub)
+# french L'opticien de Lampedusa Emma-Jane Kirby ditions des Equateurs
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：612.8 KB
+- MD5：b1f87c603aed22c557ca5b34b2801828
 
-## 名称(book name)
-16242、_french_L'opticien de Lampedusa_Emma-Jane Kirby [Kirby Emma-Jane]__ditions des Equateurs.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-b1f87c603aed22c557ca5b34b2801828
-
-## 大小(filesize)
-612.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%BC%A0%E6%9D%83%E3%80%8A20%E4%B8%96%E7%BA%AA%E4%B8%AD%E5%8D%8E%E6%AD%8C%E5%9D%9B%E5%90%8D%E4%BA%BA%E7%99%BE%E9%9B%86%E7%8F%8D%E8%97%8F%E7%89%88%E3%80%8B%5BWAV%5D.rar)
+# 20世纪中华歌坛名人百集珍藏版
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：2.5 MB
 
-## 名称(book name)
-张权《20世纪中华歌坛名人百集珍藏版》[WAV].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

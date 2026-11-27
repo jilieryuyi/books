@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15232%E3%80%81_english_The+Lion%27s+Lady_Julie+Garwood_Pocket+Star.mobi)
+# english The Lion's Lady Julie Garwood Pocket Star
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：597.1 KB
+- MD5：0d82c5c6a52d90838a578ce1bd7e4c26
 
-## 名称(book name)
-15232、_english_The Lion's Lady_Julie Garwood_Pocket Star.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-0d82c5c6a52d90838a578ce1bd7e4c26
-
-## 大小(filesize)
-597.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

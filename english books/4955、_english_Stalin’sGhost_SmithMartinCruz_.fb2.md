@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4955%E3%80%81_english_Stalin%E2%80%99s+Ghost_Smith+Martin+Cruz_.fb2)
+# english Stalin’s Ghost Smith Martin Cruz
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：263.2 KB
+- MD5：42c6c4c7c8079dcd2c55c32426e45156
 
-## 名称(book name)
-4955、_english_Stalin’s Ghost_Smith Martin Cruz_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-42c6c4c7c8079dcd2c55c32426e45156
-
-## 大小(filesize)
-263.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

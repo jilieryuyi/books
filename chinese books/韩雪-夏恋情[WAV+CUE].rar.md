@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%9F%A9%E9%9B%AA+-+%E5%A4%8F+%E6%81%8B%E6%83%85%5BWAV%2BCUE%5D.rar)
+# 韩雪 - 夏 恋情
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：460.7 MB
 
-## 名称(book name)
-韩雪 - 夏 恋情[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-460.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

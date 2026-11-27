@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=689%E3%80%81%E9%A5%A5%E9%A5%BF%E7%9A%84%E5%B1%B1%E6%9D%91_%E6%99%BA%E9%87%8F_PHLCN.azw3)
+# 饥饿的山村 智量 PHLCN
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：AZW3
+- 大小：551.8 KB
 
-## 名称(book name)
-689、饥饿的山村_智量_PHLCN.azw3.azw3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-551.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

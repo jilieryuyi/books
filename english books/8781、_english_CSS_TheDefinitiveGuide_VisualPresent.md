@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=8781%E3%80%81_english_CSS_+The+Definitive+Guide_+Visual+Presentation+for+the+Web_Estelle+Weyl_O%27Reilly+Media.epub)
+# english CSS The Definitive Guide Visual Presentation for the Web Estelle Weyl O'Reilly Media
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：87.1 MB
+- MD5：15b97b06bb8674c20e1842083020c529
 
-## 名称(book name)
-8781、_english_CSS_ The Definitive Guide_ Visual Presentation for the Web_Estelle Weyl_O'Reilly Media.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-15b97b06bb8674c20e1842083020c529
-
-## 大小(filesize)
-87.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

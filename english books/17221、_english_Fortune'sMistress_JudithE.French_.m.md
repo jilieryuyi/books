@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=17221%E3%80%81_english_Fortune%27s+Mistress_Judith+E.+French_.mobi)
+# english Fortune's Mistress Judith E. French
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：578.8 KB
+- MD5：ad11eaebd506de300781f7237ef1965f
 
-## 名称(book name)
-17221、_english_Fortune's Mistress_Judith E. French_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-ad11eaebd506de300781f7237ef1965f
-
-## 大小(filesize)
-578.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

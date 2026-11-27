@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=374%E3%80%81_english_Miss+Debenham%27s+Secret_Sara+Bennett_.mobi)
+# english Miss Debenham's Secret Sara Bennett
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：224.1 KB
+- MD5：5100ab98aca8d943ac8df50082004ba1
 
-## 名称(book name)
-374、_english_Miss Debenham's Secret_Sara Bennett_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-5100ab98aca8d943ac8df50082004ba1
-
-## 大小(filesize)
-224.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

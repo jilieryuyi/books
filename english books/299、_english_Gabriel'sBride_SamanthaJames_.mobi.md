@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=299%E3%80%81_english_Gabriel%27s+Bride_Samantha+James_.mobi)
+# english Gabriel's Bride Samantha James
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：588.9 KB
+- MD5：62a38da068200a8d513ee022b656e161
 
-## 名称(book name)
-299、_english_Gabriel's Bride_Samantha James_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-62a38da068200a8d513ee022b656e161
-
-## 大小(filesize)
-588.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

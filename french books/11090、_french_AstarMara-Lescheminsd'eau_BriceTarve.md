@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11090%E3%80%81_french_Astar+Mara+-+Les+chemins+d%27eau_Brice+Tarvel_Les+Moutons+_lectriques.epub)
+# french Astar Mara - Les chemins d'eau Brice Tarvel Les Moutons lectriques
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：301 KB
+- MD5：06d72ab657549b6677bfe75eb71db0ab
 
-## 名称(book name)
-11090、_french_Astar Mara - Les chemins d'eau_Brice Tarvel_Les Moutons _lectriques.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-06d72ab657549b6677bfe75eb71db0ab
-
-## 大小(filesize)
-301 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

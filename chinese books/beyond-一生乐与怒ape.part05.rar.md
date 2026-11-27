@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-%E4%B8%80%E7%94%9F%E4%B9%90%E4%B8%8E%E6%80%92ape.part05.rar)
+# beyond-一生乐与怒ape.part05
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：RAR
+- 大小：47.7 MB
 
-## 名称(book name)
-beyond-一生乐与怒ape.part05.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-47.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

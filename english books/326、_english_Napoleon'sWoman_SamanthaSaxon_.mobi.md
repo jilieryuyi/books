@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=326%E3%80%81_english_Napoleon%27s+Woman_Samantha+Saxon_.mobi)
+# english Napoleon's Woman Samantha Saxon
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：492.3 KB
+- MD5：8669bb5a4e4440ff33b7fd186bda1350
 
-## 名称(book name)
-326、_english_Napoleon's Woman_Samantha Saxon_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-8669bb5a4e4440ff33b7fd186bda1350
-
-## 大小(filesize)
-492.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

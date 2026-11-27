@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-98_%E6%B5%B7%E9%98%94%E5%A4%A9%E7%A9%BA%28%E5%AE%B6%E5%BC%BA%E8%87%AA%E5%B7%B1%292.mpg)
+# beyond-98 海阔天空2.mpg.mpg
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：16.5 MB
 
-## 名称(book name)
-beyond-98_海阔天空(家强自己)2.mpg.mpg
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-16.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

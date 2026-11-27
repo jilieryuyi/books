@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16445%E3%80%81_english_Midnight+Shadow_Laurel+O%27Donnell_Laurel+O%27Donnell.mobi)
+# english Midnight Shadow Laurel O'Donnell Laurel O'Donnell
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：942.2 KB
+- MD5：4ecbe19db3c7ef9ee2515cb0479315e8
 
-## 名称(book name)
-16445、_english_Midnight Shadow_Laurel O'Donnell_Laurel O'Donnell.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-4ecbe19db3c7ef9ee2515cb0479315e8
-
-## 大小(filesize)
-942.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

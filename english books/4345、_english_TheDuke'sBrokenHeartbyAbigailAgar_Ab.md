@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=4345%E3%80%81_english_The+Duke%27s+Broken+Heart+by+Abigail+Agar_Abigail+Agar_.mobi)
+# english The Duke's Broken Heart by Abigail Agar Abigail Agar
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：542.9 KB
+- MD5：a4297babecd6ebce062cca501d9b6b25
 
-## 名称(book name)
-4345、_english_The Duke's Broken Heart by Abigail Agar_Abigail Agar_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-a4297babecd6ebce062cca501d9b6b25
-
-## 大小(filesize)
-542.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9970%E3%80%81_french_La+question+de+l%27Immortalite+de+l%27Ame_Claude+Tresmontant+%5BTresmontant%2C+Claude%5D_Francois-Xavier+de+Guibert.epub)
+# french La question de l'Immortalite de l'Ame Claude Tresmontant Francois-Xavier de Guibert
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：77.3 KB
+- MD5：71646b45cd473825ce4f36dfac3c7c38
 
-## 名称(book name)
-9970、_french_La question de l'Immortalite de l'Ame_Claude Tresmontant [Tresmontant, Claude]_Francois-Xavier de Guibert.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-71646b45cd473825ce4f36dfac3c7c38
-
-## 大小(filesize)
-77.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

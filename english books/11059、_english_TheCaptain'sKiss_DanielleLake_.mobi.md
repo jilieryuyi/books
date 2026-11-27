@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11059%E3%80%81_english_The+Captain%27s+Kiss_Danielle+Lake_.mobi)
+# english The Captain's Kiss Danielle Lake
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：354.3 KB
+- MD5：98d03c728d84c962954140bb3888569d
 
-## 名称(book name)
-11059、_english_The Captain's Kiss_Danielle Lake_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-98d03c728d84c962954140bb3888569d
-
-## 大小(filesize)
-354.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

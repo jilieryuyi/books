@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=DTS-%E6%8B%A8%E5%8A%A8%E5%BF%83%E5%BC%A6+2CD2%5BWAV%5D.zip)
+# DTS-拨动心弦 2CD2
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：617.6 MB
 
-## 名称(book name)
-DTS-拨动心弦 2CD2[WAV].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-617.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

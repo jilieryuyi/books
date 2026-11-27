@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=5541%E3%80%81_russian_%D0%A1%D1%82%D0%B0%D1%82%D1%8C%D0%B8+_%D0%9E+%D0%A1%D0%BE%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA%D0%B5_+%D0%B8+%D0%B4%D1%80._%D0%93%D0%BE%D0%B3%D0%BE%D0%BB%D1%8C+%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9+%D0%92%D0%B0%D1%81%D0%B8%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87_.fb2)
+# Статьи
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：515 KB
+- MD5：6c59cfa07a7ceec1d334a104812ffdd9
 
-## 名称(book name)
-5541、_russian_Статьи _О Современнике_ и др._Гоголь Николай Васильевич_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-6c59cfa07a7ceec1d334a104812ffdd9
-
-## 大小(filesize)
-515 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

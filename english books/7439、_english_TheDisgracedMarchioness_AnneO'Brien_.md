@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7439%E3%80%81_english_The+Disgraced+Marchioness_Anne+O%27Brien_Harlequin.mobi)
+# english The Disgraced Marchioness Anne O'Brien Harlequin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：527 KB
+- MD5：bcac41963e173e40d8a2e73721de4898
 
-## 名称(book name)
-7439、_english_The Disgraced Marchioness_Anne O'Brien_Harlequin.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-bcac41963e173e40d8a2e73721de4898
-
-## 大小(filesize)
-527 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

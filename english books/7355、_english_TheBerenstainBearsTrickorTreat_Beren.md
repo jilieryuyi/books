@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7355%E3%80%81_english_The+Berenstain+Bears+Trick+or+Treat_Berenstain%2C+Stan+%26+Berenstain%2C+Jan_Random+House+Children%27s+Books.epub)
+# english The Berenstain Bears Trick or Treat Berenstain Stan & Berenstain Jan Random House Children's Books
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：12.2 MB
+- MD5：9f746fe3b96bc460a253fc5684072458
 
-## 名称(book name)
-7355、_english_The Berenstain Bears Trick or Treat_Berenstain, Stan & Berenstain, Jan_Random House Children's Books.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-9f746fe3b96bc460a253fc5684072458
-
-## 大小(filesize)
-12.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

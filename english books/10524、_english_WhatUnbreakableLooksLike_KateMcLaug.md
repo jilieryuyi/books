@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=10524%E3%80%81_english_What+Unbreakable+Looks+Like_Kate+McLaughlin+_St.+Martin%27s+Publishing+Group.epub)
+# english What Unbreakable Looks Like Kate McLaughlin St. Martin's Publishing Group
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：399 KB
+- MD5：ba7604af1763d246b17ed560d94fd180
 
-## 名称(book name)
-10524、_english_What Unbreakable Looks Like_Kate McLaughlin _St. Martin's Publishing Group.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-ba7604af1763d246b17ed560d94fd180
-
-## 大小(filesize)
-399 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

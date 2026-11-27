@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=295%E3%80%81%E7%BB%99%E5%B9%B4%E8%BD%BB%E4%BA%BA%E7%9A%84%E6%9E%81%E7%AE%80%E9%87%91%E8%9E%8D%E8%AF%BE_%E7%AB%A5%E5%93%B2%2C+SoBooKs.cc+%5B%E7%AB%A5%E5%93%B2%2C+SoBooKs.cc%5D_.epub)
+# 给年轻人的极简金融课 童哲 SoBooKs.cc
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：311.4 KB
 
-## 名称(book name)
-295、给年轻人的极简金融课_童哲, SoBooKs.cc [童哲, SoBooKs.cc]_.epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-311.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

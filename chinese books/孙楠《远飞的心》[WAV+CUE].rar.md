@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%AD%99%E6%A5%A0%E3%80%8A%E8%BF%9C%E9%A3%9E%E7%9A%84%E5%BF%83%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# 远飞的心
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：289.1 MB
 
-## 名称(book name)
-孙楠《远飞的心》[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-289.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

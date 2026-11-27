@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8712%E3%80%81_english_Devil%27s+Garden_Aline+Templeton_Allison+%26+Busby.epub)
+# english Devil's Garden Aline Templeton Allison & Busby
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：316.6 KB
+- MD5：87051327c5d6e160c8d6a051b337112e
 
-## 名称(book name)
-8712、_english_Devil's Garden_Aline Templeton_Allison & Busby.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-87051327c5d6e160c8d6a051b337112e
-
-## 大小(filesize)
-316.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

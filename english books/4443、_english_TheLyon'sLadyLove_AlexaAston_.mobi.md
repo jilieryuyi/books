@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4443%E3%80%81_english_The+Lyon%27s+Lady+Love_Alexa+Aston_.mobi)
+# english The Lyon's Lady Love Alexa Aston
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：253.9 KB
+- MD5：5b4bd8804b4ba3db675eeefa63cc4367
 
-## 名称(book name)
-4443、_english_The Lyon's Lady Love_Alexa Aston_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-5b4bd8804b4ba3db675eeefa63cc4367
-
-## 大小(filesize)
-253.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

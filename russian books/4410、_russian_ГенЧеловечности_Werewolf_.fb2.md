@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=4410%E3%80%81_russian_%D0%93%D0%B5%D0%BD+%D0%A7%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D1%87%D0%BD%D0%BE%D1%81%D1%82%D0%B8_Werewolf_.fb2)
+# Ген Человечности
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：10.2 MB
+- MD5：5cc147607476dcb0b678f071a1d8e8a9
 
-## 名称(book name)
-4410、_russian_Ген Человечности_Werewolf_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-5cc147607476dcb0b678f071a1d8e8a9
-
-## 大小(filesize)
-10.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

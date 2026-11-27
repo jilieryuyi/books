@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13396%E3%80%81_english_The+Third+Duke%27s+The+Charm_Emma+Wildes_.mobi)
+# english The Third Duke's The Charm Emma Wildes
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：498.4 KB
+- MD5：bfec74a75ba0cf2e4e7b46f14933882a
 
-## 名称(book name)
-13396、_english_The Third Duke's The Charm_Emma Wildes_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-bfec74a75ba0cf2e4e7b46f14933882a
-
-## 大小(filesize)
-498.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

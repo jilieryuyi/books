@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=48795%E3%80%81_russian_Atlas+de+geograf%C3%ADa+humana_+Grandes+Almudena_.fb2)
+# Atlas de geografía humana
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：418.1 KB
 
-## 名称(book name)
-48795、_russian_Atlas de geografía humana_ Grandes Almudena_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-418.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

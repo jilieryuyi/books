@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7963%E3%80%81_english_No+Humans+Involved_Armstrong+Kelley_.fb2)
+# english No Humans Involved Armstrong Kelley
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：21.1 MB
+- MD5：669a373c2ff306f1991fae39f94259cd
 
-## 名称(book name)
-7963、_english_No Humans Involved_Armstrong Kelley_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-669a373c2ff306f1991fae39f94259cd
-
-## 大小(filesize)
-21.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E8%B5%B5%E6%99%93%E9%9C%9E%E3%80%8A%E7%BB%BF%E7%BB%AE%E7%90%B4%E6%AD%8C%28HQCD%29%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# 绿绮琴歌
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：348.4 MB
 
-## 名称(book name)
-赵晓霞《绿绮琴歌(HQCD)》[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-348.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

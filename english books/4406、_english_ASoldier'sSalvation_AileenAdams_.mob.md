@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4406%E3%80%81_english_A+Soldier%27s+Salvation_Aileen+Adams_.mobi)
+# english A Soldier's Salvation Aileen Adams
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：426.9 KB
+- MD5：1e94d588ed384574dca8123f70abbab7
 
-## 名称(book name)
-4406、_english_A Soldier's Salvation_Aileen Adams_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-1e94d588ed384574dca8123f70abbab7
-
-## 大小(filesize)
-426.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

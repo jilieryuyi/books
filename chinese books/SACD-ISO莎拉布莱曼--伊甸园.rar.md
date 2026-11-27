@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=SACD-ISO+%E8%8E%8E%E6%8B%89%E5%B8%83%E8%8E%B1%E6%9B%BC--%E4%BC%8A%E7%94%B8%E5%9B%AD.rar)
+# SACD-ISO 莎拉布莱曼--伊甸园
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：2.5 MB
 
-## 名称(book name)
-SACD-ISO 莎拉布莱曼--伊甸园.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

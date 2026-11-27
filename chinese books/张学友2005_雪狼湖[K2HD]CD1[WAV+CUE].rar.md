@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%BC%A0%E5%AD%A6%E5%8F%8B2005_%E9%9B%AA%E7%8B%BC%E6%B9%96%5BK2HD%5DCD1%5BWAV%2BCUE%5D.rar)
+# 张学友2005 雪狼湖CD1
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：336.4 MB
 
-## 名称(book name)
-张学友2005_雪狼湖[K2HD]CD1[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-336.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

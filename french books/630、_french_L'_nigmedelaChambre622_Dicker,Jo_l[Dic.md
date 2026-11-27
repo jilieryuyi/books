@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=630%E3%80%81_french_L%27_nigme+de+la+Chambre+622_Dicker%2C+Jo_l+%5BDicker%2C+Jo_l%5D_Editions+de+Fallois.epub)
+# french L' nigme de la Chambre 622 Dicker Jo l Editions de Fallois
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：653.4 KB
+- MD5：b41b7320baa3f01dec05cd1ccbd3915b
 
-## 名称(book name)
-630、_french_L'_nigme de la Chambre 622_Dicker, Jo_l [Dicker, Jo_l]_Editions de Fallois.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-b41b7320baa3f01dec05cd1ccbd3915b
-
-## 大小(filesize)
-653.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

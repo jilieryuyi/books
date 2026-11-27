@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10748%E3%80%81_english_A+Long+Time+Comin%27_Robin+W.+Pearson_Tyndale+House+Publishers%2C+Inc..epub)
+# english A Long Time Comin' Robin W. Pearson Tyndale House Publishers Inc
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：2.6 MB
+- MD5：20ef7b4732edc1e18677b43f90fe4136
 
-## 名称(book name)
-10748、_english_A Long Time Comin'_Robin W. Pearson_Tyndale House Publishers, Inc..epub.epub
-
-## 语言(language)
-english
-
-## MD5
-20ef7b4732edc1e18677b43f90fe4136
-
-## 大小(filesize)
-2.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

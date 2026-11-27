@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2801%E3%80%81_english_Miss+Bradshaw%27s+Bought+Betrothal_Virginia+Heath_Harlequin.mobi)
+# english Miss Bradshaw's Bought Betrothal Virginia Heath Harlequin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：480.1 KB
+- MD5：0c79b7858a0abdc8342f60a977f1b280
 
-## 名称(book name)
-2801、_english_Miss Bradshaw's Bought Betrothal_Virginia Heath_Harlequin.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-0c79b7858a0abdc8342f60a977f1b280
-
-## 大小(filesize)
-480.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

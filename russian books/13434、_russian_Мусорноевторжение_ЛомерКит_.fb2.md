@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=13434%E3%80%81_russian_%D0%9C%D1%83%D1%81%D0%BE%D1%80%D0%BD%D0%BE%D0%B5+%D0%B2%D1%82%D0%BE%D1%80%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_%D0%9B%D0%BE%D0%BC%D0%B5%D1%80+%D0%9A%D0%B8%D1%82_.fb2)
+# Мусорное вторжение
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：619.6 KB
+- MD5：61cb7e512fd0cb4fe318866dbb3d263b
 
-## 名称(book name)
-13434、_russian_Мусорное вторжение_Ломер Кит_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-61cb7e512fd0cb4fe318866dbb3d263b
-
-## 大小(filesize)
-619.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

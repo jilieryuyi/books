@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=Ozzy+Osbourne%E3%80%8A1970-2007%2C27CD%E3%80%8BALAC.rar)
+# 1970-2007 27CD
 
-## 下载密码(download password)
-1866
+- 语言：english
+- 格式：RAR
+- 大小：2.5 MB
 
-## 名称(book name)
-Ozzy Osbourne《1970-2007,27CD》ALAC.rar.rar
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-2.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

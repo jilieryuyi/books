@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2609%E3%80%81_french_Les+paroles+de+262+chansons_Aznavour+Charles_.fb2)
+# french Les paroles de 262 chansons Aznavour Charles
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：159.6 KB
 
-## 名称(book name)
-2609、_french_Les paroles de 262 chansons_Aznavour Charles_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-
-
-## 大小(filesize)
-159.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

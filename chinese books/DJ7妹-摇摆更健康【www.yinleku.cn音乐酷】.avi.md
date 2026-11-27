@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DJ7%E5%A6%B9-%E6%91%87%E6%91%86%E6%9B%B4%E5%81%A5%E5%BA%B7%E3%80%90www.yinleku.cn%E9%9F%B3%E4%B9%90%E9%85%B7%E3%80%91.avi)
+# DJ7妹-摇摆更健康 www.yinleku.cn音乐酷 .avi.avi
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：未知
+- 大小：67.4 MB
 
-## 名称(book name)
-DJ7妹-摇摆更健康【www.yinleku.cn音乐酷】.avi.avi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-67.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

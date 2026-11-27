@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=42132%E3%80%81_romanian_Harry+Potter+_i+Pocalul+de+Foc_Rowling+J.+K.__.fb2)
+# romanian Harry Potter i Pocalul de Foc Rowling J. K
 
-## 下载密码(download password)
-8078
+- 语言：romanian
+- 格式：FB2
+- 大小：36.9 KB
 
-## 名称(book name)
-42132、_romanian_Harry Potter _i Pocalul de Foc_Rowling J. K.__.fb2.fb2
-
-## 语言(language)
-romanian
-
-## MD5
-
-
-## 大小(filesize)
-36.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

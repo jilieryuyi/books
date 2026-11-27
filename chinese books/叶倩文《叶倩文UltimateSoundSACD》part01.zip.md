@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%8F%B6%E5%80%A9%E6%96%87%E3%80%8A%E5%8F%B6%E5%80%A9%E6%96%87+Ultimate+Sound+SACD%E3%80%8Bpart01.zip)
+# 叶倩文 Ultimate Sound SACD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：2.8 MB
 
-## 名称(book name)
-叶倩文《叶倩文 Ultimate Sound SACD》part01.zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

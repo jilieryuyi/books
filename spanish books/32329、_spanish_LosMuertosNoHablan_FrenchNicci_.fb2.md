@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=32329%E3%80%81_spanish_Los+Muertos+No+Hablan_French+Nicci_.fb2)
+# spanish LosMuertosNoHablan FrenchNicci
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：244.3 KB
 
-## 名称(book name)
-32329、_spanish_Los Muertos No Hablan_French Nicci_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-
-
-## 大小(filesize)
-244.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

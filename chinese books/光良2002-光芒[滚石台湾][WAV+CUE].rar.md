@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%85%89%E8%89%AF2002-%E5%85%89%E8%8A%92%5B%E6%BB%9A%E7%9F%B3%E5%8F%B0%E6%B9%BE%5D%5BWAV%2BCUE%5D.rar)
+# 光良2002-光芒
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：391.9 MB
 
-## 名称(book name)
-光良2002-光芒[滚石台湾][WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-391.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

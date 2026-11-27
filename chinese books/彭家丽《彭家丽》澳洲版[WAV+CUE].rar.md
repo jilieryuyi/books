@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%BD%AD%E5%AE%B6%E4%B8%BD%E3%80%8A%E5%BD%AD%E5%AE%B6%E4%B8%BD%E3%80%8B%E6%BE%B3%E6%B4%B2%E7%89%88%5BWAV%2BCUE%5D.rar)
+# 彭家丽
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：300.4 MB
 
-## 名称(book name)
-彭家丽《彭家丽》澳洲版[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-300.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

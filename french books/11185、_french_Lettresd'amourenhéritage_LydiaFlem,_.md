@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=11185%E3%80%81_french_Lettres+d%27amour+en+h%C3%A9ritage_Lydia+Flem%2C_.epub)
+# french Lettres d'amour en héritage Lydia Flem
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：173.2 KB
+- MD5：4f3d5bf52f5a220632d15ccae9a9764a
 
-## 名称(book name)
-11185、_french_Lettres d'amour en héritage_Lydia Flem,_.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-4f3d5bf52f5a220632d15ccae9a9764a
-
-## 大小(filesize)
-173.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

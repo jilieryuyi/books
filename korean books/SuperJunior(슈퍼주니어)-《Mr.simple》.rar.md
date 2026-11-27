@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=Super+Junior%28%EC%8A%88%ED%8D%BC%EC%A3%BC%EB%8B%88%EC%96%B4%29+-%E3%80%8AMr.simple%E3%80%8B.rar)
+# Mr.simple
 
-## 下载密码(download password)
-1866
+- 语言：korean
+- 格式：RAR
+- 大小：2.5 MB
 
-## 名称(book name)
-Super Junior(슈퍼주니어) -《Mr.simple》.rar.rar
-
-## 语言(language)
-korean
-
-## MD5
-
-
-## 大小(filesize)
-2.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

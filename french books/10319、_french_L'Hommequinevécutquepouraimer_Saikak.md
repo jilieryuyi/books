@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10319%E3%80%81_french_L%27Homme+qui+ne+v%C3%A9cut+que+pour+aimer_Saikaku+Ihara_Philippe+Picquier.epub)
+# french L'Homme qui ne vécut que pour aimer Saikaku Ihara Philippe Picquier
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：1.6 MB
+- MD5：686c39142d03a788e951cb47193bf622
 
-## 名称(book name)
-10319、_french_L'Homme qui ne vécut que pour aimer_Saikaku Ihara_Philippe Picquier.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-686c39142d03a788e951cb47193bf622
-
-## 大小(filesize)
-1.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

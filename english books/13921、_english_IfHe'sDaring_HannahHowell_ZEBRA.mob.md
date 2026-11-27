@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=13921%E3%80%81_english_If+He%27s+Daring_Hannah+Howell_ZEBRA.mobi)
+# english If He's Daring Hannah Howell ZEBRA
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：485.8 KB
+- MD5：eefb5753d8288100ec587300c5a15c0f
 
-## 名称(book name)
-13921、_english_If He's Daring_Hannah Howell_ZEBRA.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-eefb5753d8288100ec587300c5a15c0f
-
-## 大小(filesize)
-485.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

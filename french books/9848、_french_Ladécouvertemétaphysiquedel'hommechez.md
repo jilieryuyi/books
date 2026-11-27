@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=9848%E3%80%81_french_La+d%C3%A9couverte+m%C3%A9taphysique+de+l%27homme+chez+Descartes_Ferdinand+Alqui%C3%A9_Presses+Universitaires+de+France.pdf)
+# french La découverte métaphysique de l'homme chez Descartes Ferdinand Alquié Presses Universitaires de France
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：PDF
+- 大小：30.2 MB
+- MD5：c89a57e58c0e93b747de904ef357caa6
 
-## 名称(book name)
-9848、_french_La découverte métaphysique de l'homme chez Descartes_Ferdinand Alquié_Presses Universitaires de France.pdf.pdf
-
-## 语言(language)
-french
-
-## MD5
-c89a57e58c0e93b747de904ef357caa6
-
-## 大小(filesize)
-30.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

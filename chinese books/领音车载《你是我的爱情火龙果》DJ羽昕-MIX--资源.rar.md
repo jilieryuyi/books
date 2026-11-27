@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%A2%86%E9%9F%B3%E8%BD%A6%E8%BD%BD%E3%80%8A%E4%BD%A0%E6%98%AF%E6%88%91%E7%9A%84%E7%88%B1%E6%83%85%E7%81%AB%E9%BE%99%E6%9E%9C%E3%80%8BDJ%E7%BE%BD%E6%98%95-MIX--%E8%B5%84%E6%BA%90.rar)
+# 你是我的爱情火龙果
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：130 MB
 
-## 名称(book name)
-领音车载《你是我的爱情火龙果》DJ羽昕-MIX--资源.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-130 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

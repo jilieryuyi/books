@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4350%E3%80%81_polish_Kot+i+mysz_Grass+G%C3%BCnter_.fb2)
+# polish Kot i mysz Grass Günter
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：550 KB
+- MD5：ef1dff95789efe01dda97241aa3366c5
 
-## 名称(book name)
-4350、_polish_Kot i mysz_Grass Günter_.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-ef1dff95789efe01dda97241aa3366c5
-
-## 大小(filesize)
-550 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=4362%E3%80%81_english_The+Duke%27s+Indiscretion_Adele+Ashworth_ePub+Bud+%28www.epubbud.com%29.mobi)
+# english The Duke's Indiscretion Adele Ashworth ePub Bud
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：448.9 KB
+- MD5：a263cd11ca63d7d93cae92773ca614ed
 
-## 名称(book name)
-4362、_english_The Duke's Indiscretion_Adele Ashworth_ePub Bud (www.epubbud.com).mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-a263cd11ca63d7d93cae92773ca614ed
-
-## 大小(filesize)
-448.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

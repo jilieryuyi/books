@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=11617%E3%80%81_english_The+Importance+of+Almack%27s_Denise+Patrick_.mobi)
+# english The Importance of Almack's Denise Patrick
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：522.4 KB
+- MD5：bb88bd470703cd2b2f8deb971e699cab
 
-## 名称(book name)
-11617、_english_The Importance of Almack's_Denise Patrick_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-bb88bd470703cd2b2f8deb971e699cab
-
-## 大小(filesize)
-522.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

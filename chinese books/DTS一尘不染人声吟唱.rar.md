@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS+%E4%B8%80%E5%B0%98%E4%B8%8D%E6%9F%93+%E4%BA%BA%E5%A3%B0%E5%90%9F%E5%94%B1.rar)
+# DTS 一尘不染 人声吟唱
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：442.4 MB
 
-## 名称(book name)
-DTS 一尘不染 人声吟唱.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-442.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

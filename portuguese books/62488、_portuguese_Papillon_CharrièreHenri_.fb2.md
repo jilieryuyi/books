@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=62488%E3%80%81_portuguese_Papillon_Charri%C3%A8re+Henri_.fb2)
+# portuguese Papillon Charrière Henri
 
-## 下载密码(download password)
-8078
+- 语言：portuguese
+- 格式：FB2
+- 大小：692.4 KB
 
-## 名称(book name)
-62488、_portuguese_Papillon_Charrière Henri_.fb2.fb2
-
-## 语言(language)
-portuguese
-
-## MD5
-
-
-## 大小(filesize)
-692.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

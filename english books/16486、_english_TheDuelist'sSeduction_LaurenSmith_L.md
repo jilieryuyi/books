@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16486%E3%80%81_english_The+Duelist%27s+Seduction_Lauren+Smith_Lauren+Smith.mobi)
+# english The Duelist's Seduction Lauren Smith Lauren Smith
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：291.5 KB
+- MD5：550e6e7a24da6a6257d22258881bf5a0
 
-## 名称(book name)
-16486、_english_The Duelist's Seduction_Lauren Smith_Lauren Smith.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-550e6e7a24da6a6257d22258881bf5a0
-
-## 大小(filesize)
-291.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

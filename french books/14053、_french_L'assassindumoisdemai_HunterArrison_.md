@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14053%E3%80%81_french_L%27assassin+du+mois+de+mai_Hunter+Arrison_Hunter+Arrison.epub)
+# french L'assassin du mois de mai Hunter Arrison Hunter Arrison
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：130.5 KB
+- MD5：cd0dc2f5278b13bbb7a0e443a3dc8b73
 
-## 名称(book name)
-14053、_french_L'assassin du mois de mai_Hunter Arrison_Hunter Arrison.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-cd0dc2f5278b13bbb7a0e443a3dc8b73
-
-## 大小(filesize)
-130.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

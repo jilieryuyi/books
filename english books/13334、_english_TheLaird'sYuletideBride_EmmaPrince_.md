@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13334%E3%80%81_english_The+Laird%27s+Yuletide+Bride_Emma+Prince_.mobi)
+# english The Laird's Yuletide Bride Emma Prince
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：622 KB
+- MD5：a7f3a223a6436cf3586b8cfef0b2d9f7
 
-## 名称(book name)
-13334、_english_The Laird's Yuletide Bride_Emma Prince_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-a7f3a223a6436cf3586b8cfef0b2d9f7
-
-## 大小(filesize)
-622 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

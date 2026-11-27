@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10575%E3%80%81_french_Confession+d%27un+porte-drapeau+d%C3%A9chu_Makine+Andre__.fb2)
+# french Confession d'un porte-drapeau déchu Makine Andre
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：18 MB
+- MD5：bb8e72419cf1a0127d9a3277ef4a4c48
 
-## 名称(book name)
-10575、_french_Confession d'un porte-drapeau déchu_Makine Andre__.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-bb8e72419cf1a0127d9a3277ef4a4c48
-
-## 大小(filesize)
-18 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

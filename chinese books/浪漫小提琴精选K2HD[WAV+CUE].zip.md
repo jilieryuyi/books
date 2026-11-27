@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%B5%AA%E6%BC%AB%E5%B0%8F%E6%8F%90%E7%90%B4%E7%B2%BE%E9%80%89K2HD%5BWAV%2BCUE%5D.zip)
+# 浪漫小提琴精选K2HD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：582.9 MB
 
-## 名称(book name)
-浪漫小提琴精选K2HD[WAV+CUE].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-582.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

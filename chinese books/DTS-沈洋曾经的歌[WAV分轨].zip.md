@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-%E6%B2%88%E6%B4%8B+%E6%9B%BE%E7%BB%8F%E7%9A%84%E6%AD%8C%5BWAV%E5%88%86%E8%BD%A8%5D.zip)
+# DTS-沈洋 曾经的歌
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：485.5 MB
 
-## 名称(book name)
-DTS-沈洋 曾经的歌[WAV分轨].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-485.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

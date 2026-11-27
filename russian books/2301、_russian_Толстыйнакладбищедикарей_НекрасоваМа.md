@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2301%E3%80%81_russian_%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D1%8B%D0%B9+%D0%BD%D0%B0+%D0%BA%D0%BB%D0%B0%D0%B4%D0%B1%D0%B8%D1%89%D0%B5+%D0%B4%D0%B8%D0%BA%D0%B0%D1%80%D0%B5%D0%B9_%D0%9D%D0%B5%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D0%B2%D0%B0+%D0%9C%D0%B0%D1%80%D0%B8%D1%8F+%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D1%8C%D0%B5%D0%B2%D0%BD%D0%B0_.fb2)
+# Толстый на кладбище дикарей
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：473.1 KB
+- MD5：b99790f5e6feeb2b224297849da53ae3
 
-## 名称(book name)
-2301、_russian_Толстый на кладбище дикарей_Некрасова Мария Евгеньевна_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-b99790f5e6feeb2b224297849da53ae3
-
-## 大小(filesize)
-473.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

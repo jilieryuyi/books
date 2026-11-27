@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%5DDTS-%E7%8E%8B%E8%8F%B2+%E4%BC%A0%E5%A5%87%E9%9D%92%E6%98%A5CD2.rar)
+# DTS-王菲 传奇青春CD2
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：543.8 MB
 
-## 名称(book name)
-]DTS-王菲 传奇青春CD2.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-543.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

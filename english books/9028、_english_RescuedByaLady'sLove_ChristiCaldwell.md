@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=9028%E3%80%81_english_Rescued+By+a+Lady%27s+Love_Christi+Caldwell_Christi+Caldwell.mobi)
+# english Rescued By a Lady's Love Christi Caldwell Christi Caldwell
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：576.7 KB
+- MD5：b4d6ff141fbd442ed9a76dce8eea6152
 
-## 名称(book name)
-9028、_english_Rescued By a Lady's Love_Christi Caldwell_Christi Caldwell.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-b4d6ff141fbd442ed9a76dce8eea6152
-
-## 大小(filesize)
-576.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

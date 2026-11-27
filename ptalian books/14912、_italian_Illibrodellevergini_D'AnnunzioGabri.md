@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=14912%E3%80%81_italian_Il+libro+delle+vergini_D%27Annunzio+Gabriele+%5BGabriele%2C+D%27Annunzio%5D_Arnoldo+Mondadori+Editore.epub)
+# italian Il libro delle vergini D'Annunzio Gabriele Arnoldo Mondadori Editore
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：EPUB
+- 大小：210.3 KB
+- MD5：c375ac5f7754059bc28279e7823adae7
 
-## 名称(book name)
-14912、_italian_Il libro delle vergini_D'Annunzio Gabriele [Gabriele, D'Annunzio]_Arnoldo Mondadori Editore.epub.epub
-
-## 语言(language)
-ptalian
-
-## MD5
-c375ac5f7754059bc28279e7823adae7
-
-## 大小(filesize)
-210.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7558%E3%80%81_english_Once+Upon+a+Scandal_Barbara+Dawson+Smith_St.+Martin%27s+Press.mobi)
+# english Once Upon a Scandal Barbara Dawson Smith St. Martin's Press
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：478.6 KB
+- MD5：9b8f313ccd762d41e34840da156868b3
 
-## 名称(book name)
-7558、_english_Once Upon a Scandal_Barbara Dawson Smith_St. Martin's Press.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-9b8f313ccd762d41e34840da156868b3
-
-## 大小(filesize)
-478.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

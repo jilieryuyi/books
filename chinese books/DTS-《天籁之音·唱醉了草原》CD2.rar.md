@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-%E3%80%8A%E5%A4%A9%E7%B1%81%E4%B9%8B%E9%9F%B3%C2%B7%E5%94%B1%E9%86%89%E4%BA%86%E8%8D%89%E5%8E%9F%E3%80%8BCD2.rar)
+# 天籁之音·唱醉了草原
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：519.4 MB
 
-## 名称(book name)
-DTS-《天籁之音·唱醉了草原》CD2.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-519.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

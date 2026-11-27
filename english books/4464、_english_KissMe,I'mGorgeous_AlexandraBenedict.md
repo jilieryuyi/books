@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4464%E3%80%81_english_Kiss+Me%2C+I%27m+Gorgeous_Alexandra+Benedict_.mobi)
+# english Kiss Me I'm Gorgeous Alexandra Benedict
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：179.7 KB
+- MD5：56eb44d6001480eb3cea87547fa8caae
 
-## 名称(book name)
-4464、_english_Kiss Me, I'm Gorgeous_Alexandra Benedict_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-56eb44d6001480eb3cea87547fa8caae
-
-## 大小(filesize)
-179.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

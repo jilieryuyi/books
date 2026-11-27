@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=Ken+Arai+%E5%8E%9F%E5%A3%B0%5BWAV%5D.rar)
+# Ken Arai 原声
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：639.1 MB
 
-## 名称(book name)
-Ken Arai 原声[WAV].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-639.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

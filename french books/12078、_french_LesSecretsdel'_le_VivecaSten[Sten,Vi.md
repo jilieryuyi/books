@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12078%E3%80%81_french_Les+Secrets+de+l%27_le_Viveca+Sten+%5BSten%2C+Viveca%5D_Albin+Michel.epub)
+# french Les Secrets de l' le Viveca Sten Albin Michel
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：397.4 KB
+- MD5：76a27b7d9cb08df3458f19f637d6bfc5
 
-## 名称(book name)
-12078、_french_Les Secrets de l'_le_Viveca Sten [Sten, Viveca]_Albin Michel.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-76a27b7d9cb08df3458f19f637d6bfc5
-
-## 大小(filesize)
-397.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

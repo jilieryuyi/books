@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=NO+GAME+NO+LIFE+BD+VOL.05+%E7%89%B9%E5%85%B8%E5%B0%8F%E8%AA%AC_%E6%A6%8E%E5%AE%AE%E7%A5%90+%5BYonjar%5D__5444065_24da9f8ee0882bd8c91ac1558cc4f51b.epub)
+# NO GAME NO LIFE BD VOL.05 特典小説 榎宮祐 5444065 24da9f8ee0882bd8c91ac1558cc4f51b
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：350.8 KB
 
-## 名称(book name)
-NO GAME NO LIFE BD VOL.05 特典小説_榎宮祐 [Yonjar]__5444065_24da9f8ee0882bd8c91ac1558cc4f51b.epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-350.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

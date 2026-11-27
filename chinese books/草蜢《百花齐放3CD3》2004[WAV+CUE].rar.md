@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E8%8D%89%E8%9C%A2%E3%80%8A%E7%99%BE%E8%8A%B1%E9%BD%90%E6%94%BE+3CD3%E3%80%8B2004+%5BWAV%2BCUE%5D.rar)
+# 百花齐放 3CD3
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：480.9 MB
 
-## 名称(book name)
-草蜢《百花齐放 3CD3》2004 [WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-480.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

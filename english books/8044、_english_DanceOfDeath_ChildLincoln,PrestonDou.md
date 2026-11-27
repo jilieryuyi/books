@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8044%E3%80%81_english_Dance+Of+Death_Child+Lincoln%2C+Preston+Douglas_.fb2)
+# english Dance Of Death Child Lincoln Preston Douglas
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：9.5 MB
+- MD5：c7e724f73fc066eb7ca2c719a973c1ef
 
-## 名称(book name)
-8044、_english_Dance Of Death_Child Lincoln, Preston Douglas_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-c7e724f73fc066eb7ca2c719a973c1ef
-
-## 大小(filesize)
-9.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

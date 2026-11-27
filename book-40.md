@@ -1,4 +1,3 @@
-[下载地址](https://voluble-croquembouche-d321dc.netlify.app)
 ````
 1、1727、_russian_Троя. Грозовой щит_Геммел Дэвид_.fb2__pilimi-zlib-5580000-5609999
 2、1725、_russian_Парадоксы Артура Кларка_Балабуха Андрей_.fb2__pilimi-zlib-5580000-5609999

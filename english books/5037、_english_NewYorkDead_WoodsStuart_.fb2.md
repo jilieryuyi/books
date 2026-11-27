@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=5037%E3%80%81_english_New+York+Dead_Woods+Stuart_.fb2)
+# english New York Dead Woods Stuart
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：200.2 KB
+- MD5：219039eeb2aca48d98c314a959d78fb8
 
-## 名称(book name)
-5037、_english_New York Dead_Woods Stuart_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-219039eeb2aca48d98c314a959d78fb8
-
-## 大小(filesize)
-200.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

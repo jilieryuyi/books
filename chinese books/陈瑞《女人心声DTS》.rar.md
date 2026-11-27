@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%99%88%E7%91%9E%E3%80%8A%E5%A5%B3%E4%BA%BA%E5%BF%83%E5%A3%B0DTS%E3%80%8B.rar)
+# 女人心声DTS
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：597.1 MB
 
-## 名称(book name)
-陈瑞《女人心声DTS》.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-597.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

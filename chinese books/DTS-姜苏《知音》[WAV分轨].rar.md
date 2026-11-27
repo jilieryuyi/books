@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-%E5%A7%9C%E8%8B%8F%E3%80%8A%E7%9F%A5%E9%9F%B3%E3%80%8B%5BWAV%E5%88%86%E8%BD%A8%5D.rar)
+# 知音
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：403.6 MB
 
-## 名称(book name)
-DTS-姜苏《知音》[WAV分轨].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-403.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

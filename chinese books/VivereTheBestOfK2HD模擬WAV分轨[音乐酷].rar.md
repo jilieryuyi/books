@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=Vivere+The+Best+Of+K2HD+%E6%A8%A1%E6%93%AC+WAV%E5%88%86%E8%BD%A8+%5B%E9%9F%B3%E4%B9%90%E9%85%B7%5D.rar)
+# Vivere The Best Of K2HD 模擬 WAV分轨
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：448.7 MB
 
-## 名称(book name)
-Vivere The Best Of K2HD 模擬 WAV分轨 [音乐酷].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-448.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

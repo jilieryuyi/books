@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16055%E3%80%81_english_The+Barrister%27s+Choice_Kelly+Anne+Bruce_.mobi)
+# english The Barrister's Choice Kelly Anne Bruce
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：269.7 KB
+- MD5：1b874bcec3053dc189cebb4cb6104ee1
 
-## 名称(book name)
-16055、_english_The Barrister's Choice_Kelly Anne Bruce_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-1b874bcec3053dc189cebb4cb6104ee1
-
-## 大小(filesize)
-269.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

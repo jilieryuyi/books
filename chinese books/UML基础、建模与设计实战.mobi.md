@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=UML%E5%9F%BA%E7%A1%80%E3%80%81%E5%BB%BA%E6%A8%A1%E4%B8%8E%E8%AE%BE%E8%AE%A1%E5%AE%9E%E6%88%98.mobi)
+# UML基础、建模与设计实战
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：MOBI
+- 大小：13.5 MB
 
-## 名称(book name)
-UML基础、建模与设计实战.mobi.mobi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-13.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

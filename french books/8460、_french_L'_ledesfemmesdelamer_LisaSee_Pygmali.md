@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=8460%E3%80%81_french_L%27_le+des+femmes+de+la+mer_Lisa+See_Pygmalion.epub)
+# french L' le des femmes de la mer Lisa See Pygmalion
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：730.1 KB
+- MD5：14ec075f3e1b2e36a25f6f98a7b6ba61
 
-## 名称(book name)
-8460、_french_L'_le des femmes de la mer_Lisa See_Pygmalion.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-14ec075f3e1b2e36a25f6f98a7b6ba61
-
-## 大小(filesize)
-730.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

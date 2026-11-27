@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9170%E3%80%81_french_L%27agent+zero-T2-La+Cible+Z%C3%A9ro_Jack+Mars+%5BMars%2C+Jack%5D_UNKNOWN.epub)
+# french L'agent zero-T2-La Cible Zéro Jack Mars UNKNOWN
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：391.2 KB
+- MD5：bf00b1a86736c73dac2b14223f582afa
 
-## 名称(book name)
-9170、_french_L'agent zero-T2-La Cible Zéro_Jack Mars [Mars, Jack]_UNKNOWN.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-bf00b1a86736c73dac2b14223f582afa
-
-## 大小(filesize)
-391.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

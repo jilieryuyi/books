@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2423%E3%80%81_english_My+Laird%27s+Seduction_Tammy+Andresen_.mobi)
+# english My Laird's Seduction Tammy Andresen
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：385.1 KB
+- MD5：53815fc07258d190c5e0ce6d37c0417a
 
-## 名称(book name)
-2423、_english_My Laird's Seduction_Tammy Andresen_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-53815fc07258d190c5e0ce6d37c0417a
-
-## 大小(filesize)
-385.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

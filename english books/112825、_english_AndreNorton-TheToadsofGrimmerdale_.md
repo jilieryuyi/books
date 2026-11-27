@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=112825%E3%80%81_english_Andre+Norton+-+The+Toads+of+Grimmerdale_Norton+Andre__.txt)
+# english Andre Norton - The Toads of Grimmerdale Norton Andre
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：TXT
+- 大小：108.4 KB
 
-## 名称(book name)
-112825、_english_Andre Norton - The Toads of Grimmerdale_Norton Andre__.txt.txt
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-108.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

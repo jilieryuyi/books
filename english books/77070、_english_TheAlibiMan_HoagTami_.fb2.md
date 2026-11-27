@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=77070%E3%80%81_english_The+Alibi+Man_Hoag+Tami_.fb2)
+# english The Alibi Man Hoag Tami
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：223.2 KB
 
-## 名称(book name)
-77070、_english_The Alibi Man_Hoag Tami_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-223.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%9D%8E%E4%BA%91%E8%BF%AA%E3%80%8A%E7%BA%A2%E8%89%B2%E9%92%A2%E7%90%B4%E3%80%8B%5BWAV%2BCUE%5D.zip)
+# 红色钢琴
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：559.6 MB
 
-## 名称(book name)
-李云迪《红色钢琴》[WAV+CUE].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-559.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

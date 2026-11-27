@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E8%BD%AF%E4%BB%B6%E8%AE%BE%E8%AE%A1%E5%B8%88%E6%95%99%E7%A8%8B+%28%E9%99%88%E5%B9%B3%EF%BC%8C%E8%A4%9A%E5%8D%8E%E4%B8%BB%E7%BC%96%2C+Chen+ping%2C+chu+hua+zhu+bian+etc.%29.pdf)
+# 软件设计师教程
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：29.8 MB
 
-## 名称(book name)
-软件设计师教程 (陈平，褚华主编, Chen ping, chu hua zhu bian etc.).pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-29.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

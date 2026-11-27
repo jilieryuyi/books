@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=50528%E3%80%81_english_Tuesdays+with+Morrie_+an+old+man+a+young+man+and+life%E2%80%99s+greatest+lesson_Albom+Mitch_.fb2)
+# english Tuesdays with Morrie an old man a young man and life’s greatest lesson Albom Mitch
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：119.9 KB
 
-## 名称(book name)
-50528、_english_Tuesdays with Morrie_ an old man a young man and life’s greatest lesson_Albom Mitch_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-119.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

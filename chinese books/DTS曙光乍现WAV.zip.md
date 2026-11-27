@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS+%E6%9B%99%E5%85%89%E4%B9%8D%E7%8E%B0+WAV+.zip)
+# DTS 曙光乍现 WAV
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：611.5 MB
 
-## 名称(book name)
-DTS 曙光乍现 WAV .zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-611.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

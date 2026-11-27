@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%BD%90%E7%A7%A6+%E8%8E%AB%E6%96%87%E8%94%9A-%E6%B4%9B%E6%9D%89%E7%9F%B6%E6%BC%94%E5%94%B1%E4%BC%9ACD2%5BWAV%2BCUE%5D.rar)
+# 齐秦 莫文蔚-洛杉矶演唱会CD2
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：394.4 MB
 
-## 名称(book name)
-齐秦 莫文蔚-洛杉矶演唱会CD2[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-394.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

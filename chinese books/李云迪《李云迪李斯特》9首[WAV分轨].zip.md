@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%9D%8E%E4%BA%91%E8%BF%AA%E3%80%8A%E6%9D%8E%E4%BA%91%E8%BF%AA%E6%9D%8E%E6%96%AF%E7%89%B9%E3%80%8B9%E9%A6%96%5BWAV%E5%88%86%E8%BD%A8%5D.zip)
+# 李云迪李斯特
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：486.1 MB
 
-## 名称(book name)
-李云迪《李云迪李斯特》9首[WAV分轨].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-486.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

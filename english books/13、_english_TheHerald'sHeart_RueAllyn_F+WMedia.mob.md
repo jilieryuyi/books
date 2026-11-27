@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13%E3%80%81_english_The+Herald%27s+Heart_Rue+Allyn_F%2BW+Media.mobi)
+# english The Herald's Heart Rue Allyn F+W Media
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：468.7 KB
+- MD5：8a82feb581cd54c05f7aac674a68fcfa
 
-## 名称(book name)
-13、_english_The Herald's Heart_Rue Allyn_F+W Media.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-8a82feb581cd54c05f7aac674a68fcfa
-
-## 大小(filesize)
-468.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

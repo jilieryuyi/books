@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=144%E3%80%81%E9%AB%98%E6%83%85%E5%95%86%E9%A2%86%E5%AF%BC%E5%8A%9B_%E4%B8%B9%E5%B0%BC%E5%B0%94%C2%B7%E6%88%88%E5%B0%94%E6%9B%BC%2C+SoBooKs.cc+%5B%E4%B8%B9%E5%B0%BC%E5%B0%94%C2%B7%E6%88%88%E5%B0%94%E6%9B%BC%2C+SoBooKs.cc%5D_.epub)
+# 高情商领导力 丹尼尔·戈尔曼 SoBooKs.cc
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：487.2 KB
 
-## 名称(book name)
-144、高情商领导力_丹尼尔·戈尔曼, SoBooKs.cc [丹尼尔·戈尔曼, SoBooKs.cc]_.epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-487.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

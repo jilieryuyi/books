@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14780%E3%80%81_french_La+N%C3%A9buleuse+d%27Androm%C3%A8de_Efremov+Ivan_.fb2)
+# french La Nébuleuse d'Andromède Efremov Ivan
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：160.9 MB
+- MD5：16c455ba174db398aa2dfe79a800e831
 
-## 名称(book name)
-14780、_french_La Nébuleuse d'Andromède_Efremov Ivan_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-16c455ba174db398aa2dfe79a800e831
-
-## 大小(filesize)
-160.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

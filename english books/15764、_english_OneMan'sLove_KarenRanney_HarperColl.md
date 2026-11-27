@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15764%E3%80%81_english_One+Man%27s+Love_Karen+Ranney_HarperCollins.mobi)
+# english One Man's Love Karen Ranney HarperCollins
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：503.3 KB
+- MD5：435d7f352cbb8fc9fa5aa7ac6c482351
 
-## 名称(book name)
-15764、_english_One Man's Love_Karen Ranney_HarperCollins.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-435d7f352cbb8fc9fa5aa7ac6c482351
-
-## 大小(filesize)
-503.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

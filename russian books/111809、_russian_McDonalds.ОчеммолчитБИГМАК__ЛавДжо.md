@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=111809%E3%80%81_russian_McDonalds.+%D0%9E+%D1%87%D0%B5%D0%BC+%D0%BC%D0%BE%D0%BB%D1%87%D0%B8%D1%82+%D0%91%D0%98%D0%93%D0%9C%D0%90%D0%9A__%D0%9B%D0%B0%D0%B2+%D0%94%D0%B6%D0%BE%D0%BD+%D0%A4._.fb2)
+# McDonalds. О чем молчит БИГМАК
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：1.2 MB
 
-## 名称(book name)
-111809、_russian_McDonalds. О чем молчит БИГМАК__Лав Джон Ф._.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-1.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

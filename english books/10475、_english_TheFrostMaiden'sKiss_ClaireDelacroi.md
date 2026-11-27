@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=10475%E3%80%81_english_The+Frost+Maiden%27s+Kiss_Claire+Delacroix_.mobi)
+# english The Frost Maiden's Kiss Claire Delacroix
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：510.8 KB
+- MD5：cb51c97b8f4ae8514d7e6d569b29f954
 
-## 名称(book name)
-10475、_english_The Frost Maiden's Kiss_Claire Delacroix_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-cb51c97b8f4ae8514d7e6d569b29f954
-
-## 大小(filesize)
-510.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

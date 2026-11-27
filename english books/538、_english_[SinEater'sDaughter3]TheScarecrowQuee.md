@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=538%E3%80%81_english_%5BSin+Eater%27s+Daughter+3%5D+The+Scarecrow+Queen_Melinda+Salisbury_Scholastic+Fiction.epub)
+# english The Scarecrow Queen Melinda Salisbury Scholastic Fiction
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：813.1 KB
+- MD5：5bbe33f98fc1b8cdf09b743257a3c168
 
-## 名称(book name)
-538、_english_[Sin Eater's Daughter 3] The Scarecrow Queen_Melinda Salisbury_Scholastic Fiction.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-5bbe33f98fc1b8cdf09b743257a3c168
-
-## 大小(filesize)
-813.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

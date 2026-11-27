@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%8E%8B%E5%AD%90%E6%9C%88+-+%E9%87%8D%E6%9D%A5%5BWAV%2BCUE%5D.rar)
+# 王子月 - 重来
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：442.2 MB
 
-## 名称(book name)
-王子月 - 重来[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-442.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15678%E3%80%81_english_Career+Paths+Art+and+Design+Student%27s+Book_Virginia+Evans%2C+Jenny+Dooley%2C+Henrietta+P.+Rogers_Express+Publishing.pdf)
+# english Career Paths Art and Design Student's Book Virginia Evans Jenny Dooley Henrietta P. Rogers Express Publishing
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：25.3 MB
+- MD5：f3e23325ce385ee38c2d989fb3cb1974
 
-## 名称(book name)
-15678、_english_Career Paths Art and Design Student's Book_Virginia Evans, Jenny Dooley, Henrietta P. Rogers_Express Publishing.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-f3e23325ce385ee38c2d989fb3cb1974
-
-## 大小(filesize)
-25.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

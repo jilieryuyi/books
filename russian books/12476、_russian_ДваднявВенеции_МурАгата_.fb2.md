@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12476%E3%80%81_russian_%D0%94%D0%B2%D0%B0+%D0%B4%D0%BD%D1%8F+%D0%B2+%D0%92%D0%B5%D0%BD%D0%B5%D1%86%D0%B8%D0%B8_%D0%9C%D1%83%D1%80+%D0%90%D0%B3%D0%B0%D1%82%D0%B0_.fb2)
+# Два дня в Венеции
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：1.1 MB
+- MD5：fc107ba3ec853107cbfef722b35e5616
 
-## 名称(book name)
-12476、_russian_Два дня в Венеции_Мур Агата_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-fc107ba3ec853107cbfef722b35e5616
-
-## 大小(filesize)
-1.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%AB%98%E8%83%9C%E7%BE%8E+%E3%80%8A%E7%BB%8F%E5%85%B8%E9%87%91%E9%80%89+2%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# 经典金选 2
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：361.1 MB
 
-## 名称(book name)
-高胜美 《经典金选 2》[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-361.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=50285%E3%80%81_spanish_Traficantes+de+dinero_Hailey+Arthur_.fb2)
+# spanish Traficantesdedinero HaileyArthur .f
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：423.7 KB
 
-## 名称(book name)
-50285、_spanish_Traficantes de dinero_Hailey Arthur_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-
-
-## 大小(filesize)
-423.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7608%E3%80%81_spanish_La+Caza_Brennan+Allison_.fb2)
+# spanish LaCaza BrennanAllison
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：34.7 MB
 
-## 名称(book name)
-7608、_spanish_La Caza_Brennan Allison_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-557ee3d04f220bc20e3f35d1e22855a6
-
-## 大小(filesize)
-34.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

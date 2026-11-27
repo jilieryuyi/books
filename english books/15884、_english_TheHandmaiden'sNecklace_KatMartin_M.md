@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15884%E3%80%81_english_The+Handmaiden%27s+Necklace_Kat+Martin_MIRA.mobi)
+# english The Handmaiden's Necklace Kat Martin MIRA
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：508.2 KB
+- MD5：443552d6b5f2e75daf07e9c0b62917ba
 
-## 名称(book name)
-15884、_english_The Handmaiden's Necklace_Kat Martin_MIRA.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-443552d6b5f2e75daf07e9c0b62917ba
-
-## 大小(filesize)
-508.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

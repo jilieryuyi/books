@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=104987%E3%80%81_german_Brief+an+den+Vater_%D0%9A%D0%B0%D1%84%D0%BA%D0%B0+%D0%A4%D1%80%D0%B0%D0%BD%D1%86_.fb2)
+# german Brief an den Vater Кафка Франц
 
-## 下载密码(download password)
-8078
+- 语言：german
+- 格式：FB2
+- 大小：40.7 KB
 
-## 名称(book name)
-104987、_german_Brief an den Vater_Кафка Франц_.fb2.fb2
-
-## 语言(language)
-german
-
-## MD5
-
-
-## 大小(filesize)
-40.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

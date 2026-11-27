@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16461%E3%80%81_english_A+Knight+Amid+Thorns_Laurel+O%27Donnell_.mobi)
+# english A Knight Amid Thorns Laurel O'Donnell
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：351.8 KB
+- MD5：e17d52d1ddea771f38fd2cf5ecdebb91
 
-## 名称(book name)
-16461、_english_A Knight Amid Thorns_Laurel O'Donnell_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-e17d52d1ddea771f38fd2cf5ecdebb91
-
-## 大小(filesize)
-351.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

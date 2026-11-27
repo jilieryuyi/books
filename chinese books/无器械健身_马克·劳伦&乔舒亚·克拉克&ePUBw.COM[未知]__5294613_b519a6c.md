@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%97%A0%E5%99%A8%E6%A2%B0%E5%81%A5%E8%BA%AB_%E9%A9%AC%E5%85%8B%C2%B7%E5%8A%B3%E4%BC%A6+%26+%E4%B9%94%E8%88%92%E4%BA%9A%C2%B7%E5%85%8B%E6%8B%89%E5%85%8B+%26+ePUBw.COM+%5B%E6%9C%AA%E7%9F%A5%5D__5294613_b519a6c714c73b34b3fbbbc3878297f6.epub)
+# 无器械健身 马克·劳伦 & 乔舒亚·克拉克 & ePUBw.COM 5294613 b519a6c714c73b34b3fbbbc3878297f6
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：8.2 MB
 
-## 名称(book name)
-无器械健身_马克·劳伦 & 乔舒亚·克拉克 & ePUBw.COM [未知]__5294613_b519a6c714c73b34b3fbbbc3878297f6.epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-8.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

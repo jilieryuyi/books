@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=beyond_super_band_band_band-ape.rar)
+# beyond super band band band-ape
 
-## 下载密码(download password)
-1411
+- 语言：english
+- 格式：RAR
+- 大小：476.3 MB
 
-## 名称(book name)
-beyond_super_band_band_band-ape.rar.rar
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-476.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

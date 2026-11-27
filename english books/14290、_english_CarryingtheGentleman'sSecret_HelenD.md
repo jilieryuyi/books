@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14290%E3%80%81_english_Carrying+the+Gentleman%27s+Secret_Helen+Dickson_.mobi)
+# english Carrying the Gentleman's Secret Helen Dickson
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：874.2 KB
+- MD5：5eda2cb8ac9fc78d725e298654de9de4
 
-## 名称(book name)
-14290、_english_Carrying the Gentleman's Secret_Helen Dickson_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-5eda2cb8ac9fc78d725e298654de9de4
-
-## 大小(filesize)
-874.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

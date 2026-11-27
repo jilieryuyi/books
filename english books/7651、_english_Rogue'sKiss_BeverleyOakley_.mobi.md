@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7651%E3%80%81_english_Rogue%27s+Kiss_Beverley+Oakley_.mobi)
+# english Rogue's Kiss Beverley Oakley
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：927 KB
+- MD5：b44685e25daec7b4c9c6387af66942df
 
-## 名称(book name)
-7651、_english_Rogue's Kiss_Beverley Oakley_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-b44685e25daec7b4c9c6387af66942df
-
-## 大小(filesize)
-927 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

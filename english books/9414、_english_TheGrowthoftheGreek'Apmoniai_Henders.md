@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=9414%E3%80%81_english_The+Growth+of+the+Greek+%27Apmoniai_Henderson+_.pdf)
+# english The Growth of the Greek 'Apmoniai Henderson
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：1.7 MB
+- MD5：de835df5338cd5f4940a7c5795ead999
 
-## 名称(book name)
-9414、_english_The Growth of the Greek 'Apmoniai_Henderson _.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-de835df5338cd5f4940a7c5795ead999
-
-## 大小(filesize)
-1.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

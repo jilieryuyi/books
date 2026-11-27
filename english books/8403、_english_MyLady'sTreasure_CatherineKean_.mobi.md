@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8403%E3%80%81_english_My+Lady%27s+Treasure_Catherine+Kean_.mobi)
+# english My Lady's Treasure Catherine Kean
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：531.4 KB
+- MD5：efa50313b4191161246e2d2f3c49b688
 
-## 名称(book name)
-8403、_english_My Lady's Treasure_Catherine Kean_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-efa50313b4191161246e2d2f3c49b688
-
-## 大小(filesize)
-531.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

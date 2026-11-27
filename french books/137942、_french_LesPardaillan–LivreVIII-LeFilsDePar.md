@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=137942%E3%80%81_french_Les+Pardaillan+%E2%80%93+Livre+VIII-+Le+Fils+De+Pardaillan+%E2%80%93+Volume+II_Z%C3%A9vaco+Michel__.fb2)
+# french Les Pardaillan – Livre VIII- Le Fils De Pardaillan – Volume II Zévaco Michel
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：42.6 KB
 
-## 名称(book name)
-137942、_french_Les Pardaillan – Livre VIII- Le Fils De Pardaillan – Volume II_Zévaco Michel__.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-
-
-## 大小(filesize)
-42.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=5719%E3%80%81_english_Cassie%27s+Christmas+Lesson_Maria+Lake+%5BLake%2C+Maria%5D_Maria+Lake.epub)
+# english Cassie's Christmas Lesson Maria Lake Maria Lake
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：112.8 KB
+- MD5：0997c051ee3c34d790a0451dbbb8d670
 
-## 名称(book name)
-5719、_english_Cassie's Christmas Lesson_Maria Lake [Lake, Maria]_Maria Lake.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-0997c051ee3c34d790a0451dbbb8d670
-
-## 大小(filesize)
-112.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

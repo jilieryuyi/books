@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2169%E3%80%81_french_Un+m_me+sans+illusion_Pierre+Nemours+%5BNemours%2C+Pierre%5D_French+Pulp+_ditions.epub)
+# french Un m me sans illusion Pierre Nemours French Pulp ditions
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：393.2 KB
+- MD5：e2bbbd0c672b7312aba9201a9085d995
 
-## 名称(book name)
-2169、_french_Un m_me sans illusion_Pierre Nemours [Nemours, Pierre]_French Pulp _ditions.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-e2bbbd0c672b7312aba9201a9085d995
-
-## 大小(filesize)
-393.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

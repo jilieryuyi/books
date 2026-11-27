@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=29197%E3%80%81_english_Silver+Zombie_Douglas+Carole+Nelson__.fb2)
+# english Silver Zombie Douglas Carole Nelson
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：739.6 KB
 
-## 名称(book name)
-29197、_english_Silver Zombie_Douglas Carole Nelson__.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-739.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9931%E3%80%81_english_Samuel+Taylor+Coleridge%27s+The+Rime+of+the+Ancient+Mariner_Harold+Bloom%2C+ed.+_Chelsea.pdf)
+# english Samuel Taylor Coleridge's The Rime of the Ancient Mariner Harold Bloom ed. Chelsea
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：8.1 MB
+- MD5：803a426f2f77a25823238e14f5f927e7
 
-## 名称(book name)
-9931、_english_Samuel Taylor Coleridge's The Rime of the Ancient Mariner_Harold Bloom, ed. _Chelsea.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-803a426f2f77a25823238e14f5f927e7
-
-## 大小(filesize)
-8.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

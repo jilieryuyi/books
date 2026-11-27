@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16636%E3%80%81_english_The+Duke%27s+Proposal_Leslie+Lafoy_St.+Martin%27s+Press.mobi)
+# english The Duke's Proposal Leslie Lafoy St. Martin's Press
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：433.1 KB
+- MD5：72661f5dbe3eb1d666478b9c2aa707f3
 
-## 名称(book name)
-16636、_english_The Duke's Proposal_Leslie Lafoy_St. Martin's Press.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-72661f5dbe3eb1d666478b9c2aa707f3
-
-## 大小(filesize)
-433.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

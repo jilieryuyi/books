@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%AE%AA%E7%AB%A0%E8%BF%90%E5%8A%A8%E5%8F%B2_%5B%E8%8B%B1%5DR.G.%E7%94%98%E7%B1%B3%E5%A5%87_%E5%95%86%E5%8A%A1%E5%8D%B0%E4%B9%A6%E9%A6%86_5349287_8c541ea7b9f1a898b5cbf38fbcd137b7.mobi)
+# 宪章运动史 R.G.甘米奇 商务印书馆 5349287 8c541ea7b9f1a898b5cbf38fbcd137b7
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：MOBI
+- 大小：1.2 MB
 
-## 名称(book name)
-宪章运动史_[英]R.G.甘米奇_商务印书馆_5349287_8c541ea7b9f1a898b5cbf38fbcd137b7.mobi.mobi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=129950%E3%80%81_english_27+Short+Stories_Card+Orson+Scott__.fb2)
+# english 27 Short Stories Card Orson Scott
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：362.1 KB
 
-## 名称(book name)
-129950、_english_27 Short Stories_Card Orson Scott__.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-362.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

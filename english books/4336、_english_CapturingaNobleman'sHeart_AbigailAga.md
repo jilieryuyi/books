@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4336%E3%80%81_english_Capturing+a+Nobleman%27s+Heart_Abigail+Agar_.mobi)
+# english Capturing a Nobleman's Heart Abigail Agar
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：691.8 KB
+- MD5：37a605dd2fed8c2e13730166040c7395
 
-## 名称(book name)
-4336、_english_Capturing a Nobleman's Heart_Abigail Agar_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-37a605dd2fed8c2e13730166040c7395
-
-## 大小(filesize)
-691.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

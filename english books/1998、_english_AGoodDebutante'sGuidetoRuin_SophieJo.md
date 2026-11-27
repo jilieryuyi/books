@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1998%E3%80%81_english_A+Good+Debutante%27s+Guide+to+Ruin_Sophie+Jordan_HarperCollins.mobi)
+# english A Good Debutante's Guide to Ruin Sophie Jordan HarperCollins
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：667.8 KB
+- MD5：43bb19ac3d3b7e26d0fee5273ae18d35
 
-## 名称(book name)
-1998、_english_A Good Debutante's Guide to Ruin_Sophie Jordan_HarperCollins.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-43bb19ac3d3b7e26d0fee5273ae18d35
-
-## 大小(filesize)
-667.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

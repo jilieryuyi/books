@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=5197%E3%80%81_english_Sharper+Than+A+Serpent%27s+Tooth_Green+Simon+R_.fb2)
+# english Sharper Than A Serpent's Tooth Green Simon R
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：313.8 KB
+- MD5：c1829f950c2f84042114faa22debe380
 
-## 名称(book name)
-5197、_english_Sharper Than A Serpent's Tooth_Green Simon R_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-c1829f950c2f84042114faa22debe380
-
-## 大小(filesize)
-313.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

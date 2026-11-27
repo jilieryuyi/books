@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-%E6%8B%BC%E5%91%BD%E5%97%A8+2CD2%5BWAV%E5%88%86%E8%BD%A8%5D.zip)
+# DTS-拼命嗨 2CD2
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：458.1 MB
 
-## 名称(book name)
-DTS-拼命嗨 2CD2[WAV分轨].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-458.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

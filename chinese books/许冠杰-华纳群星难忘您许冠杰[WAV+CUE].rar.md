@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E8%AE%B8%E5%86%A0%E6%9D%B0-%E5%8D%8E%E7%BA%B3%E7%BE%A4%E6%98%9F%E9%9A%BE%E5%BF%98%E6%82%A8%E8%AE%B8%E5%86%A0%E6%9D%B0+%5BWAV%2BCUE%5D.rar)
+# 许冠杰-华纳群星难忘您许冠杰
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：386.1 MB
 
-## 名称(book name)
-许冠杰-华纳群星难忘您许冠杰 [WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-386.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

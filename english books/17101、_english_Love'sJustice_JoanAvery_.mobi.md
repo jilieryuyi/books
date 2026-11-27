@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=17101%E3%80%81_english_Love%27s+Justice_Joan+Avery_.mobi)
+# english Love's Justice Joan Avery
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：422.6 KB
+- MD5：85398df387e55a48a423dc0af6a61041
 
-## 名称(book name)
-17101、_english_Love's Justice_Joan Avery_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-85398df387e55a48a423dc0af6a61041
-
-## 大小(filesize)
-422.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

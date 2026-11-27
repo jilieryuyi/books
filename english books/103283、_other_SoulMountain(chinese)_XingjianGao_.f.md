@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=103283%E3%80%81_other_Soul+Mountain+%28chinese%29_Xingjian+Gao_.fb2)
+# other Soul Mountain Xingjian Gao
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：351.1 KB
 
-## 名称(book name)
-103283、_other_Soul Mountain (chinese)_Xingjian Gao_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-351.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

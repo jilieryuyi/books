@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=6067%E3%80%81_english_The+Major%27s+Mistake_Andrea+Pickens_.mobi)
+# english The Major's Mistake Andrea Pickens
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：331.9 KB
+- MD5：1b3712499eeaefaff1b57aa264ab969f
 
-## 名称(book name)
-6067、_english_The Major's Mistake_Andrea Pickens_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-1b3712499eeaefaff1b57aa264ab969f
-
-## 大小(filesize)
-331.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

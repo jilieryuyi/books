@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4813%E3%80%81_english_Taste+of+Home+How+Do+I+Make...__Editors+At+Taste+Of+Home_Reader%27s+Digest_Taste+of+Home.epub)
+# english Taste of Home How Do I Make... Editors At Taste Of Home Reader's Digest Taste of Home
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：14.7 MB
+- MD5：2192e665fcaffd6a6e3446ddac0eeb68
 
-## 名称(book name)
-4813、_english_Taste of Home How Do I Make...__Editors At Taste Of Home_Reader's Digest_Taste of Home.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-2192e665fcaffd6a6e3446ddac0eeb68
-
-## 大小(filesize)
-14.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

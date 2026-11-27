@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2052%E3%80%81Linux+Shell%E5%91%BD%E4%BB%A4%E8%A1%8C%E5%8F%8A%E8%84%9A%E6%9C%AC%E7%BC%96%E7%A8%8B%E5%AE%9E%E4%BE%8B%E8%AF%A6%E8%A7%A3_%E5%88%98%E8%89%B3%E6%B6%9B_.mobi)
+# Linux Shell命令行及脚本编程实例详解 刘艳涛
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：MOBI
+- 大小：2.9 MB
 
-## 名称(book name)
-2052、Linux Shell命令行及脚本编程实例详解_刘艳涛_.mobi.mobi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

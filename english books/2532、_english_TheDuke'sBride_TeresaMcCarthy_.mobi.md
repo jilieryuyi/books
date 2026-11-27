@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2532%E3%80%81_english_The+Duke%27s+Bride_Teresa+McCarthy_.mobi)
+# english The Duke's Bride Teresa McCarthy
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：481.1 KB
+- MD5：23da7b7d297d9ccc371ac117ddbd2345
 
-## 名称(book name)
-2532、_english_The Duke's Bride_Teresa McCarthy_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-23da7b7d297d9ccc371ac117ddbd2345
-
-## 大小(filesize)
-481.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

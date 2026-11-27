@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1981%E3%80%81Axure+RP7%E7%BD%91%E7%AB%99%E5%92%8CAPP%E5%8E%9F%E5%9E%8B%E5%88%B6%E4%BD%9C%E4%BB%8E%E5%85%A5%E9%97%A8%E5%88%B0%E7%B2%BE%E9%80%9A_%E9%87%91%E4%B9%8C_%E4%BA%BA%E6%B0%91%E9%82%AE%E7%94%B5%E5%87%BA%E7%89%88%E7%A4%BE.azw3)
+# Axure RP7网站和APP原型制作从入门到精通 金乌 人民邮电出版社
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：AZW3
+- 大小：40.4 MB
 
-## 名称(book name)
-1981、Axure RP7网站和APP原型制作从入门到精通_金乌_人民邮电出版社.azw3.azw3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-40.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=beyond-26%E3%80%81%E6%83%85%E4%BA%BA%EF%BC%88%E9%99%88%E5%A5%95%E8%BF%85%EF%BC%89m01.avi)
+# beyond-26、情人（陈奕迅）m01.avi.avi
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：109.5 MB
 
-## 名称(book name)
-beyond-26、情人（陈奕迅）m01.avi.avi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-109.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

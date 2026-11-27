@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=1754%E3%80%81_english_Campbell%27s+Redemption_Sharon+Cullen_Random+House+Publishing+Group.mobi)
+# english Campbell's Redemption Sharon Cullen Random House Publishing Group
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：484.1 KB
+- MD5：b2a8f1a97a4d1c91b7bb8d5d72445d3a
 
-## 名称(book name)
-1754、_english_Campbell's Redemption_Sharon Cullen_Random House Publishing Group.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-b2a8f1a97a4d1c91b7bb8d5d72445d3a
-
-## 大小(filesize)
-484.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

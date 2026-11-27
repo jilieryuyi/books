@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10096%E3%80%81_italian_Le+italie+parallele.+Perche+l%27Italia+non+riesce+a+diventare+un+paese+moderno_Sergio+Romano+%5BRomano%2C+Sergio%5D_.epub)
+# italian Le italie parallele. Perche l'Italia non riesce a diventare un paese moderno Sergio Romano
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：EPUB
+- 大小：209.5 KB
+- MD5：220c35536a52a2076cc8e9b327b70fa2
 
-## 名称(book name)
-10096、_italian_Le italie parallele. Perche l'Italia non riesce a diventare un paese moderno_Sergio Romano [Romano, Sergio]_.epub.epub
-
-## 语言(language)
-ptalian
-
-## MD5
-220c35536a52a2076cc8e9b327b70fa2
-
-## 大小(filesize)
-209.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

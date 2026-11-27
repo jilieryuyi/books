@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=40477%E3%80%81_russian_%D0%A1%D0%BA%D1%83%D0%BF%D1%89%D0%B8%D0%BA_%D0%A0%D0%B5%D0%B2%D0%B2%D0%B0+%D0%98%D0%B3%D0%BE%D1%80%D1%8C__.fb2)
+# Скупщик
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：328 KB
 
-## 名称(book name)
-40477、_russian_Скупщик_Ревва Игорь__.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-328 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

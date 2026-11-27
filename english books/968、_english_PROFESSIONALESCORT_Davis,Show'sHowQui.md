@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=968%E3%80%81_english_PROFESSIONAL+ESCORT_+Davis%2C+Show%27s+How+Quick+and+Easy+It+Is+To+Make+A+Million_Kristen+Davis_.pdf)
+# english PROFESSIONAL ESCORT Davis Show's How Quick and Easy It Is To Make A Million Kristen Davis
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：877.7 KB
+- MD5：7d23b43f2d2869b3b3353ab6fab21e92
 
-## 名称(book name)
-968、_english_PROFESSIONAL ESCORT_ Davis, Show's How Quick and Easy It Is To Make A Million_Kristen Davis_.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-7d23b43f2d2869b3b3353ab6fab21e92
-
-## 大小(filesize)
-877.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

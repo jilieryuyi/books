@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7497%E3%80%81_english_Lady+Mariel%27s+Scandalous+Love_Arietta+Richmond_.mobi)
+# english Lady Mariel's Scandalous Love Arietta Richmond
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：1.1 MB
+- MD5：629029261b7a5cd0a1920dd834f63690
 
-## 名称(book name)
-7497、_english_Lady Mariel's Scandalous Love_Arietta Richmond_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-629029261b7a5cd0a1920dd834f63690
-
-## 大小(filesize)
-1.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

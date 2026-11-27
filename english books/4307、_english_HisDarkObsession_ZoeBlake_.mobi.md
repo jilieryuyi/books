@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4307%E3%80%81_english_His+Dark+Obsession_Zoe+Blake_.mobi)
+# english His Dark Obsession Zoe Blake
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：449.6 KB
+- MD5：1783bc7784c3a1f71d207e2e8b6fb1a4
 
-## 名称(book name)
-4307、_english_His Dark Obsession_Zoe Blake_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-1783bc7784c3a1f71d207e2e8b6fb1a4
-
-## 大小(filesize)
-449.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=4%E3%80%81_portuguese_Urb_nia+3_Graziela+Kunsch+Antoni+Muntadas+Cildo+Meireles+David+Harvey+Fernanda+Albuquerque+GIA+Jorge+Menna+Barreto+Krzysztof+Wodiczko+Lara+Alm%C3%A1rcegui+Louise+Ganz+Marcelo+Cidade+Grupo+Por.pdf)
+# portuguese Urb nia 3 Graziela Kunsch Antoni Muntadas Cildo Meireles David Harvey Fernanda Albuquerque GIA Jorge Menna Barreto Krzysztof Wodiczko Lara Almárcegui Louise Ganz Marcelo Cidade Grupo Por
 
-## 下载密码(download password)
-8078
+- 语言：portuguese
+- 格式：PDF
+- 大小：4.4 MB
+- MD5：d36d9ceb1703d1f2ccb4b54be638ea51
 
-## 名称(book name)
-4、_portuguese_Urb_nia 3_Graziela Kunsch Antoni Muntadas Cildo Meireles David Harvey Fernanda Albuquerque GIA Jorge Menna Barreto Krzysztof Wodiczko Lara Almárcegui Louise Ganz Marcelo Cidade Grupo Por.pdf.pdf
-
-## 语言(language)
-portuguese
-
-## MD5
-d36d9ceb1703d1f2ccb4b54be638ea51
-
-## 大小(filesize)
-4.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

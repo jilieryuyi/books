@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14305%E3%80%81_english_The+Lord%27s+Favourite+Game_Henrietta+Harding_.mobi)
+# english The Lord's Favourite Game Henrietta Harding
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：349.6 KB
+- MD5：cac40e592f6947885844dc43888c03f8
 
-## 名称(book name)
-14305、_english_The Lord's Favourite Game_Henrietta Harding_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-cac40e592f6947885844dc43888c03f8
-
-## 大小(filesize)
-349.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

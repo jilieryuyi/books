@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=3063%E3%80%81The+Yellow+Emperor%27s+Classics+of+Medicine_%E5%BC%A0%E5%BF%97%E8%81%AA_%E4%B8%AD%E5%8C%BB%E5%8F%A4%E7%B1%8D%E5%87%BA%E7%89%88%E7%A4%BE.mobi)
+# The Yellow Emperor's Classics of Medicine 张志聪 中医古籍出版社
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：MOBI
+- 大小：3.6 MB
 
-## 名称(book name)
-3063、The Yellow Emperor's Classics of Medicine_张志聪_中医古籍出版社.mobi.mobi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-3.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7228%E3%80%81_english_Love%27s+Sweet+Sting_Anna+Markland_.mobi)
+# english Love's Sweet Sting Anna Markland
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：774.8 KB
+- MD5：c0803992c916ccebda540d28698949e2
 
-## 名称(book name)
-7228、_english_Love's Sweet Sting_Anna Markland_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-c0803992c916ccebda540d28698949e2
-
-## 大小(filesize)
-774.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

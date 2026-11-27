@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=73556%E3%80%81_english_All+I+Want+for+Christmas+is+a+Vampire_Sparks+Kerrelyn_.fb2)
+# english All I Want for Christmas is a Vampire Sparks Kerrelyn
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：236.8 KB
 
-## 名称(book name)
-73556、_english_All I Want for Christmas is a Vampire_Sparks Kerrelyn_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-236.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

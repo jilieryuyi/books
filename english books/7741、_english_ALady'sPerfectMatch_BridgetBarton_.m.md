@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7741%E3%80%81_english_A+Lady%27s+Perfect+Match_Bridget+Barton_.mobi)
+# english A Lady's Perfect Match Bridget Barton
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：628 KB
+- MD5：e38d67df7d785066933650c01e95d71f
 
-## 名称(book name)
-7741、_english_A Lady's Perfect Match_Bridget Barton_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-e38d67df7d785066933650c01e95d71f
-
-## 大小(filesize)
-628 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%99%88%E6%9E%9C+%E8%AE%A8%E4%BD%A0%E5%96%9C%E6%AC%A2+WAV+CUE.rar)
+# 陈果 讨你喜欢 WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：130.7 KB
 
-## 名称(book name)
-陈果 讨你喜欢 WAV CUE.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-130.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

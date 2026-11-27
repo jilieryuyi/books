@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14801%E3%80%81_russian_%D0%9D%D0%B5%D0%BF%D0%BE%D1%81%D1%82%D0%B8%D0%B6%D0%B8%D0%BC%D1%8B%D0%B9+%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA_%D0%91%D0%B0%D0%BB%D0%BB%D0%B0%D1%80%D0%B4+%D0%94%D0%B6%D0%B5%D0%B9%D0%BC%D1%81_.fb2)
+# Непостижимый человек
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：508.6 KB
+- MD5：af90f8f7e45389a04092059f66c0fde2
 
-## 名称(book name)
-14801、_russian_Непостижимый человек_Баллард Джеймс_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-af90f8f7e45389a04092059f66c0fde2
-
-## 大小(filesize)
-508.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

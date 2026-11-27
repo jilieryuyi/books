@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-%E3%80%8A%E6%9E%81%E5%93%81%E5%90%8D%E5%A3%B0NO+2+%E4%B8%AD%E9%9F%B3%E7%8E%8B%E3%80%8B%5BWAV%E5%88%86%E8%BD%A8%5D.zip)
+# 极品名声NO 2 中音王
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：601.5 MB
 
-## 名称(book name)
-DTS-《极品名声NO 2 中音王》[WAV分轨].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-601.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

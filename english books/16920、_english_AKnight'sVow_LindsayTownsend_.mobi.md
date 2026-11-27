@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=16920%E3%80%81_english_A+Knight%27s+Vow_Lindsay+Townsend_.mobi)
+# english A Knight's Vow Lindsay Townsend
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：711.3 KB
+- MD5：48ceea82feb51bd73616027e4fb57549
 
-## 名称(book name)
-16920、_english_A Knight's Vow_Lindsay Townsend_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-48ceea82feb51bd73616027e4fb57549
-
-## 大小(filesize)
-711.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

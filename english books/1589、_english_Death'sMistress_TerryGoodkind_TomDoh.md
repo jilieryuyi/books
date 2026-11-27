@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=1589%E3%80%81_english_Death%27s+Mistress_Terry+Goodkind+_Tom+Doherty+Associates.epub)
+# english Death's Mistress Terry Goodkind Tom Doherty Associates
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：522.2 KB
+- MD5：e6d32afa0ddb4e237e0addf9d5c5643e
 
-## 名称(book name)
-1589、_english_Death's Mistress_Terry Goodkind _Tom Doherty Associates.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-e6d32afa0ddb4e237e0addf9d5c5643e
-
-## 大小(filesize)
-522.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

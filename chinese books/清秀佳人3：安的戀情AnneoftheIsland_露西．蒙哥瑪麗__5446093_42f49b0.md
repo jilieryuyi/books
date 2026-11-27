@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%B8%85%E7%A7%80%E4%BD%B3%E4%BA%BA3%EF%BC%9A%E5%AE%89%E7%9A%84%E6%88%80%E6%83%85+Anne+of+the+Island_%E9%9C%B2%E8%A5%BF%EF%BC%8E%E8%92%99%E5%93%A5%E7%91%AA%E9%BA%97__5446093_42f49b08afbd182219821fc7d8576b15.mobi)
+# 清秀佳人3：安的戀情 Anne of the Island 露西．蒙哥瑪麗 5446093 42f49b08afbd182219821fc7d8576b15
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：MOBI
+- 大小：1 MB
 
-## 名称(book name)
-清秀佳人3：安的戀情 Anne of the Island_露西．蒙哥瑪麗__5446093_42f49b08afbd182219821fc7d8576b15.mobi.mobi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

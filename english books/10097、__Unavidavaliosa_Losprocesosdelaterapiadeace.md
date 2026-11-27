@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10097%E3%80%81__Una+vida+valiosa_+Los+procesos+de+la+terapia+de+aceptaci%C3%B3n+y+compromiso+_Manuela+O%27connell_.pdf)
+# Una vida valiosa Los procesos de la terapia de aceptación y compromiso Manuela O'connell
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：712.4 KB
+- MD5：139872da37d09f4c2ef2c72f84b2b253
 
-## 名称(book name)
-10097、__Una vida valiosa_ Los procesos de la terapia de aceptación y compromiso _Manuela O'connell_.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-139872da37d09f4c2ef2c72f84b2b253
-
-## 大小(filesize)
-712.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

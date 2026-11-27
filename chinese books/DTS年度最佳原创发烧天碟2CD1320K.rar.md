@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS+%E5%B9%B4%E5%BA%A6%E6%9C%80%E4%BD%B3%E5%8E%9F%E5%88%9B%E5%8F%91%E7%83%A7%E5%A4%A9%E7%A2%9F+2CD1+320K.rar)
+# DTS 年度最佳原创发烧天碟 2CD1 320K
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：157.3 MB
 
-## 名称(book name)
-DTS 年度最佳原创发烧天碟 2CD1 320K.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-157.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

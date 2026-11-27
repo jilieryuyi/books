@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4241%E3%80%81_french_Po%C3%A9sies+diverses_Villon+Fran_ois_.fb2)
+# french Poésies diverses Villon Fran ois
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：365.9 KB
+- MD5：9be7f521f590c9595fe52e0e3eb4c3ab
 
-## 名称(book name)
-4241、_french_Poésies diverses_Villon Fran_ois_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-9be7f521f590c9595fe52e0e3eb4c3ab
-
-## 大小(filesize)
-365.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=4418%E3%80%81_english_A+Captain%27s+Heart_Aileen+Adams_.mobi)
+# english A Captain's Heart Aileen Adams
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：361.6 KB
+- MD5：e888ac6fef1e2e43cdd105856692cc86
 
-## 名称(book name)
-4418、_english_A Captain's Heart_Aileen Adams_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-e888ac6fef1e2e43cdd105856692cc86
-
-## 大小(filesize)
-361.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

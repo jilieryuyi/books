@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=868%E3%80%81_russian_The+Boy+Scouts+In+Russia_Blaine+John_.fb2)
+# The Boy Scouts In Russia
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：714.7 KB
+- MD5：c27444cfa7c1906b4eab0683efb3d85b
 
-## 名称(book name)
-868、_russian_The Boy Scouts In Russia_Blaine John_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-c27444cfa7c1906b4eab0683efb3d85b
-
-## 大小(filesize)
-714.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%B2%BB%E6%84%88%E9%92%A2%E7%90%B4%E6%9B%B2%E3%80%8AAlways+Revisited%E3%80%8B%E6%8C%AA%E5%A8%81%E5%A4%A9%E6%89%8D%E4%BD%9C%E6%9B%B2%E5%AE%B6Peder+B.+Helland.mp4)
+# Always Revisited
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：未知
+- 大小：15.5 MB
 
-## 名称(book name)
-治愈钢琴曲《Always Revisited》挪威天才作曲家Peder B. Helland.mp4.mp4
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-15.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

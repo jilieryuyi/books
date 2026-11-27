@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=8782%E3%80%81_polish_Czerwone+dywany%2C+Odmierzony+krok_Ziemkiewicz+Rafa_+A._.fb2)
+# polish Czerwone dywany Odmierzony krok Ziemkiewicz Rafa A
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：516.4 KB
+- MD5：f84638b18f7dfda7d3f01563ae0fc18a
 
-## 名称(book name)
-8782、_polish_Czerwone dywany, Odmierzony krok_Ziemkiewicz Rafa_ A._.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-f84638b18f7dfda7d3f01563ae0fc18a
-
-## 大小(filesize)
-516.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

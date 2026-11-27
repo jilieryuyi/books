@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=3695%E3%80%81_english_Annie%27s+Baby_Beatrice+Sparks+_HarperCollins.epub)
+# english Annie's Baby Beatrice Sparks HarperCollins
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：255.2 KB
+- MD5：b5ae2486d3751431680d13b092e53e87
 
-## 名称(book name)
-3695、_english_Annie's Baby_Beatrice Sparks _HarperCollins.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-b5ae2486d3751431680d13b092e53e87
-
-## 大小(filesize)
-255.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9938%E3%80%81_french_Sciences+de+l%27univers+et+probl%C3%A8mes+m%C3%A9taphysiques_Claude+Tresmontant+%5BTresmontant%2C+Claude%5D_Seuil.epub)
+# french Sciences de l'univers et problèmes métaphysiques Claude Tresmontant Seuil
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：236.9 KB
+- MD5：e2f6f524041893c1fa2de4f993593352
 
-## 名称(book name)
-9938、_french_Sciences de l'univers et problèmes métaphysiques_Claude Tresmontant [Tresmontant, Claude]_Seuil.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-e2f6f524041893c1fa2de4f993593352
-
-## 大小(filesize)
-236.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

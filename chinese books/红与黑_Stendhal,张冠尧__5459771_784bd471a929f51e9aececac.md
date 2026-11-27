@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E7%BA%A2%E4%B8%8E%E9%BB%91_Stendhal%2C+%E5%BC%A0%E5%86%A0%E5%B0%A7__5459771_784bd471a929f51e9aececac0f9b265f.pdf)
+# 红与黑 Stendhal 张冠尧 5459771 784bd471a929f51e9aececac0f9b265f
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：21.3 MB
 
-## 名称(book name)
-红与黑_Stendhal, 张冠尧__5459771_784bd471a929f51e9aececac0f9b265f.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-21.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

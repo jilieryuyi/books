@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15148%E3%80%81_french_C%27est+la+guerre_Kennedy+Fox+%5BFox%2C+Kennedy%5D_MxM.epub)
+# french C'est la guerre Kennedy Fox MxM
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：610 KB
+- MD5：f0b7850e71bb36f91751773789b6a4c9
 
-## 名称(book name)
-15148、_french_C'est la guerre_Kennedy Fox [Fox, Kennedy]_MxM.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-f0b7850e71bb36f91751773789b6a4c9
-
-## 大小(filesize)
-610 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

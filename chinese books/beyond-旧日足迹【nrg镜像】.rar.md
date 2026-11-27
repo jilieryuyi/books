@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=beyond-%E6%97%A7%E6%97%A5%E8%B6%B3%E8%BF%B9%E3%80%90nrg%E9%95%9C%E5%83%8F%E3%80%91.rar)
+# beyond-旧日足迹 nrg镜像
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：RAR
+- 大小：382.2 MB
 
-## 名称(book name)
-beyond-旧日足迹【nrg镜像】.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-382.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

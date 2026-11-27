@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%85%AB%E5%8D%81%E5%A4%A9%E7%8E%AF%E6%B8%B8%E5%9C%B0%E7%90%83%28%E8%AF%91%E6%96%87%E5%90%8D%E8%91%97%E7%B2%BE%E9%80%89%29_%E5%84%92%E5%8B%92%C2%B7%E5%87%A1%E5%B0%94%E7%BA%B3%28Jules+Verne%29__5476343_9a724ee4db699984b5ae82e08cabf2d4.azw3)
+# 八十天环游地球 儒勒·凡尔纳 5476343 9a724ee4db699984b5ae82e08cabf2d4
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：AZW3
+- 大小：265.8 KB
 
-## 名称(book name)
-八十天环游地球(译文名著精选)_儒勒·凡尔纳(Jules Verne)__5476343_9a724ee4db699984b5ae82e08cabf2d4.azw3.azw3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-265.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15653%E3%80%81_french_L%27autre+ville+%281993%29_Michal+Ajvaz+%5BAjvaz%2C+Michal%5D_Mirobole+_ditions+_+Horizons+pourpres+_.epub)
+# french L'autre ville Michal Ajvaz Mirobole ditions Horizons pourpres
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：508.1 KB
+- MD5：3f541a2c8ec7152893e901f701a67440
 
-## 名称(book name)
-15653、_french_L'autre ville (1993)_Michal Ajvaz [Ajvaz, Michal]_Mirobole _ditions _ Horizons pourpres _.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-3f541a2c8ec7152893e901f701a67440
-
-## 大小(filesize)
-508.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

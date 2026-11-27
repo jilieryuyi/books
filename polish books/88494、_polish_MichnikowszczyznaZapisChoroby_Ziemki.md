@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=88494%E3%80%81_polish_Michnikowszczyzna+Zapis+Choroby_Ziemkiewicz+Rafa_+A._.fb2)
+# polish Michnikowszczyzna Zapis Choroby Ziemkiewicz Rafa A
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：275.1 KB
 
-## 名称(book name)
-88494、_polish_Michnikowszczyzna Zapis Choroby_Ziemkiewicz Rafa_ A._.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-
-
-## 大小(filesize)
-275.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

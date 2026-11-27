@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15037%E3%80%81_english_My+Lady%27s+Trust_Julia+Justiss_.mobi)
+# english My Lady's Trust Julia Justiss
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：600 KB
+- MD5：d49f89999e67a5d10e746ab00de4e575
 
-## 名称(book name)
-15037、_english_My Lady's Trust_Julia Justiss_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-d49f89999e67a5d10e746ab00de4e575
-
-## 大小(filesize)
-600 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

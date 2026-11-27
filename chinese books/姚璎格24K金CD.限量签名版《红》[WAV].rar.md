@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%A7%9A%E7%92%8E%E6%A0%BC24K%E9%87%91CD.%E9%99%90%E9%87%8F%E7%AD%BE%E5%90%8D%E7%89%88%E3%80%8A%E7%BA%A2%E3%80%8B%5BWAV%5D.rar)
+# 红
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：327.7 MB
 
-## 名称(book name)
-姚璎格24K金CD.限量签名版《红》[WAV].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-327.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

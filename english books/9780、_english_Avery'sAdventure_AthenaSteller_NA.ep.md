@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=9780%E3%80%81_english_Avery%27s+Adventure_Athena+Steller_NA.epub)
+# english Avery's Adventure Athena Steller NA
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：77.9 KB
+- MD5：4181569d639f3a020122491e8af8c716
 
-## 名称(book name)
-9780、_english_Avery's Adventure_Athena Steller_NA.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-4181569d639f3a020122491e8af8c716
-
-## 大小(filesize)
-77.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

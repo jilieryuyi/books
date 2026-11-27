@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2929%E3%80%81_spanish_Artorius_Vidal+C%C3%A9sar_.fb2)
+# spanish Artorius VidalCésar
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：841.3 KB
 
-## 名称(book name)
-2929、_spanish_Artorius_Vidal César_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-e5177a1c2f290d31f78c88da38e1a214
-
-## 大小(filesize)
-841.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

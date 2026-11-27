@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13476%E3%80%81_english_The+Viscount%27s+Christmas+Temptation_Erica+Ridley_Createspace.mobi)
+# english The Viscount's Christmas Temptation Erica Ridley Createspace
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：642.1 KB
+- MD5：7ad2d1f18d6bea62dded8c0d7342f692
 
-## 名称(book name)
-13476、_english_The Viscount's Christmas Temptation_Erica Ridley_Createspace.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-7ad2d1f18d6bea62dded8c0d7342f692
-
-## 大小(filesize)
-642.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

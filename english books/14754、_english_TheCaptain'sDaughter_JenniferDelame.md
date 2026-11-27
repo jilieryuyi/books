@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14754%E3%80%81_english_The+Captain%27s+Daughter_Jennifer+Delamere_.mobi)
+# english The Captain's Daughter Jennifer Delamere
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：999.8 KB
+- MD5：bc6dd554b0e9bf4111a1ca9c207a1cc1
 
-## 名称(book name)
-14754、_english_The Captain's Daughter_Jennifer Delamere_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-bc6dd554b0e9bf4111a1ca9c207a1cc1
-
-## 大小(filesize)
-999.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

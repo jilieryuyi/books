@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=16070%E3%80%81_english_Lady+Lily%27s+Diary_Kelly+Lynn+Peters_.mobi)
+# english Lady Lily's Diary Kelly Lynn Peters
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：131.9 KB
+- MD5：2a127e7b5c143e2c9b03e72665d0b95b
 
-## 名称(book name)
-16070、_english_Lady Lily's Diary_Kelly Lynn Peters_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-2a127e7b5c143e2c9b03e72665d0b95b
-
-## 大小(filesize)
-131.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E8%B0%AD%E8%A9%A0%E9%BA%9F+%E6%9A%B4%E9%A3%8E%E5%A5%B3%E7%A5%9E+K2HD+WAV+CUE+.rar)
+# 谭詠麟 暴风女神 K2HD WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：315 MB
 
-## 名称(book name)
-谭詠麟 暴风女神 K2HD WAV CUE .rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-315 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

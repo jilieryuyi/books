@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9946%E3%80%81_french_L%27histoire+de+l%27univers+et+le+sens+de+la+cr%C3%A9ation_Claude+Tresmontant+%5BTresmontant%2C+Claude%5D_O.E.I.L..epub)
+# french L'histoire de l'univers et le sens de la création Claude Tresmontant O.E.I.L
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：212.5 KB
+- MD5：e4bf8c09d96661e948a6b12c0314ba63
 
-## 名称(book name)
-9946、_french_L'histoire de l'univers et le sens de la création_Claude Tresmontant [Tresmontant, Claude]_O.E.I.L..epub.epub
-
-## 语言(language)
-french
-
-## MD5
-e4bf8c09d96661e948a6b12c0314ba63
-
-## 大小(filesize)
-212.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

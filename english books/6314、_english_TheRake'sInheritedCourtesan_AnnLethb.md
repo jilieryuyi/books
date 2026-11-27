@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=6314%E3%80%81_english_The+Rake%27s+Inherited+Courtesan_Ann+Lethbridge_Harlequin.mobi)
+# english The Rake's Inherited Courtesan Ann Lethbridge Harlequin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：395.9 KB
+- MD5：3060bd7355747b014a7054ef4568173c
 
-## 名称(book name)
-6314、_english_The Rake's Inherited Courtesan_Ann Lethbridge_Harlequin.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-3060bd7355747b014a7054ef4568173c
-
-## 大小(filesize)
-395.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

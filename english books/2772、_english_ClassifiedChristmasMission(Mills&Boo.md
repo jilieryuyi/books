@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2772%E3%80%81_english_Classified+Christmas+Mission+%28Mills+%26+Boon+Love+Inspired+Suspense%29+%28Wrangler%27s+Corner%2C+Book+4%29_Eason%2C+Lynette_HarperCollins+Publishers.epub)
+# english Classified Christmas Mission Eason Lynette HarperCollins Publishers
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：256.1 KB
+- MD5：62672dc62ebec2bc63ed984efec14de1
 
-## 名称(book name)
-2772、_english_Classified Christmas Mission (Mills & Boon Love Inspired Suspense) (Wrangler's Corner, Book 4)_Eason, Lynette_HarperCollins Publishers.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-62672dc62ebec2bc63ed984efec14de1
-
-## 大小(filesize)
-256.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

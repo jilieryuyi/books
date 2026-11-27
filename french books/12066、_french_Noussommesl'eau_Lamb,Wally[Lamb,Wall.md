@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12066%E3%80%81_french_Nous+sommes+l%27eau_Lamb%2C+Wally+%5BLamb%2C+Wally%5D_Belfond.epub)
+# french Nous sommes l'eau Lamb Wally Belfond
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：794.9 KB
+- MD5：ffaa555a73916d0bbe2eaf65e8b031a0
 
-## 名称(book name)
-12066、_french_Nous sommes l'eau_Lamb, Wally [Lamb, Wally]_Belfond.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-ffaa555a73916d0bbe2eaf65e8b031a0
-
-## 大小(filesize)
-794.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

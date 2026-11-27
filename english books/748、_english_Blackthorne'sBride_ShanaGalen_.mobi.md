@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=748%E3%80%81_english_Blackthorne%27s+Bride_Shana+Galen_.mobi)
+# english Blackthorne's Bride Shana Galen
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：438 KB
+- MD5：7404d8fc18f86c982ca59641d9d85f28
 
-## 名称(book name)
-748、_english_Blackthorne's Bride_Shana Galen_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-7404d8fc18f86c982ca59641d9d85f28
-
-## 大小(filesize)
-438 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

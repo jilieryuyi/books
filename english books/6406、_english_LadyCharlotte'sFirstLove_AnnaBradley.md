@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=6406%E3%80%81_english_Lady+Charlotte%27s+First+Love_Anna+Bradley_.mobi)
+# english Lady Charlotte's First Love Anna Bradley
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：840.5 KB
+- MD5：7472239d3387fbe34c8e913bdf380925
 
-## 名称(book name)
-6406、_english_Lady Charlotte's First Love_Anna Bradley_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-7472239d3387fbe34c8e913bdf380925
-
-## 大小(filesize)
-840.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

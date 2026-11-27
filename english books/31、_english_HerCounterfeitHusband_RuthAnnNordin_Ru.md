@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=31%E3%80%81_english_Her+Counterfeit+Husband_Ruth+Ann+Nordin_Ruth+Ann+Nordin%27s+Books.mobi)
+# english Her Counterfeit Husband Ruth Ann Nordin Ruth Ann Nordin's Books
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：299.6 KB
+- MD5：17b4013796bbb16d2cfa447c0036d77b
 
-## 名称(book name)
-31、_english_Her Counterfeit Husband_Ruth Ann Nordin_Ruth Ann Nordin's Books.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-17b4013796bbb16d2cfa447c0036d77b
-
-## 大小(filesize)
-299.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

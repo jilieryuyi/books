@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=27004%E3%80%81_english_Power+Play_Finder+Joseph_.fb2)
+# english Power Play Finder Joseph
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：268.4 KB
 
-## 名称(book name)
-27004、_english_Power Play_Finder Joseph_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-268.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

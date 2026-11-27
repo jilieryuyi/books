@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%99%BD%E5%A4%A9%E9%B9%85%E5%94%B1%E7%89%87+-+%E5%B0%B1%E5%90%AC%E8%BF%99%E4%B8%80%E5%BC%A0%E6%B5%81%E8%A1%8C%E7%89%88C%5BWAV%2BCUE%5D.zip)
+# 白天鹅唱片 - 就听这一张流行版C
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：714.8 MB
 
-## 名称(book name)
-白天鹅唱片 - 就听这一张流行版C[WAV+CUE].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-714.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

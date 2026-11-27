@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=5850%E3%80%81_english_The+Virgin%27s+Auction_Amelia+Hart_Kite+Publishing+Limited.mobi)
+# english The Virgin's Auction Amelia Hart Kite Publishing Limited
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：389 KB
+- MD5：0ec1199fc24e7eec6120b0af94e08284
 
-## 名称(book name)
-5850、_english_The Virgin's Auction_Amelia Hart_Kite Publishing Limited.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-0ec1199fc24e7eec6120b0af94e08284
-
-## 大小(filesize)
-389 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

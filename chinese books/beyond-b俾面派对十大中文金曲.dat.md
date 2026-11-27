@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-b%E4%BF%BE%E9%9D%A2%E6%B4%BE%E5%AF%B9%E5%8D%81%E5%A4%A7%E4%B8%AD%E6%96%87%E9%87%91%E6%9B%B2.dat)
+# beyond-b俾面派对十大中文金曲.dat.dat
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：27.3 MB
 
-## 名称(book name)
-beyond-b俾面派对十大中文金曲.dat.dat
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-27.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

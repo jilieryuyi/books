@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10823%E3%80%81_english_The+Courtesan%27s+Wager_Claudia+Dain_PENGUIN+group.mobi)
+# english The Courtesan's Wager Claudia Dain PENGUIN group
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：442.5 KB
+- MD5：9a62f21d6bcee0608870898b978f7b5c
 
-## 名称(book name)
-10823、_english_The Courtesan's Wager_Claudia Dain_PENGUIN group.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-9a62f21d6bcee0608870898b978f7b5c
-
-## 大小(filesize)
-442.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

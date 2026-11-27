@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1206%E3%80%81_english_The+Baby-Sitters+Club+Super+Mystery+%233_+Baby-Sitters%27+Fright+Night_Ann+M.+Martin_Scholastic+Inc..epub)
+# english The Baby-Sitters Club Super Mystery #3 Baby-Sitters' Fright Night Ann M. Martin Scholastic Inc
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：2.3 MB
+- MD5：643966bbdcf6ef72e063d3bf637705ae
 
-## 名称(book name)
-1206、_english_The Baby-Sitters Club Super Mystery #3_ Baby-Sitters' Fright Night_Ann M. Martin_Scholastic Inc..epub.epub
-
-## 语言(language)
-english
-
-## MD5
-643966bbdcf6ef72e063d3bf637705ae
-
-## 大小(filesize)
-2.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

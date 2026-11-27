@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%AD%A6%E4%BC%9A%E5%86%99%E4%BD%9C%EF%BC%9A%E8%87%AA%E6%88%91%E8%BF%9B%E9%98%B6%E7%9A%84%E9%AB%98%E6%95%88%E6%96%B9%E6%B3%95_%E7%B2%A5%E5%B7%A6%E7%BD%97+%26+huibixx.com__5538238_90cf135145c0a68c81884c4315e9ac01.azw3)
+# 学会写作：自我进阶的高效方法 粥左罗 & huibixx.com 5538238 90cf135145c0a68c81884c4315e9ac01
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：AZW3
+- 大小：877 KB
 
-## 名称(book name)
-学会写作：自我进阶的高效方法_粥左罗 & huibixx.com__5538238_90cf135145c0a68c81884c4315e9ac01.azw3.azw3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-877 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1469%E3%80%81_english_Miss+Frazer%27s+Adventure_Alexandra+Ivy+%5BIvy%2C+Alexandra%5D_Kensington.epub)
+# english Miss Frazer's Adventure Alexandra Ivy Kensington
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：280.7 KB
+- MD5：db16fd405113eb8fea6cc071590fcfec
 
-## 名称(book name)
-1469、_english_Miss Frazer's Adventure_Alexandra Ivy [Ivy, Alexandra]_Kensington.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-db16fd405113eb8fea6cc071590fcfec
-
-## 大小(filesize)
-280.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

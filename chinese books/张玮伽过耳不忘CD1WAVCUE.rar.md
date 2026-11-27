@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%BC%A0%E7%8E%AE%E4%BC%BD+%E8%BF%87%E8%80%B3%E4%B8%8D%E5%BF%98+CD1+WAV+CUE+.rar)
+# 张玮伽 过耳不忘 CD1 WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：528.4 MB
 
-## 名称(book name)
-张玮伽 过耳不忘 CD1 WAV CUE .rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-528.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

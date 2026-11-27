@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=4405%E3%80%81_english_A+Warrior%27s+Soul_Aileen+Adams_.mobi)
+# english A Warrior's Soul Aileen Adams
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：426.8 KB
+- MD5：8eb18f5871af4d7ceeb3241138ab902d
 
-## 名称(book name)
-4405、_english_A Warrior's Soul_Aileen Adams_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-8eb18f5871af4d7ceeb3241138ab902d
-
-## 大小(filesize)
-426.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

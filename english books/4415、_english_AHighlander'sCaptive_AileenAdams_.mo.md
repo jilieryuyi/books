@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4415%E3%80%81_english_A+Highlander%27s+Captive_Aileen+Adams_.mobi)
+# english A Highlander's Captive Aileen Adams
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：451.3 KB
+- MD5：7d6f4d1bca5a1c68585ab9af0106b326
 
-## 名称(book name)
-4415、_english_A Highlander's Captive_Aileen Adams_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-7d6f4d1bca5a1c68585ab9af0106b326
-
-## 大小(filesize)
-451.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

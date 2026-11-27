@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1433%E3%80%81_english_Blood+Sisters_Jim+O%27Shea+_Pelican+Book+Group.epub)
+# english Blood Sisters Jim O'Shea Pelican Book Group
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：247.2 KB
+- MD5：9b16aa1770c70c6f693587806783e540
 
-## 名称(book name)
-1433、_english_Blood Sisters_Jim O'Shea _Pelican Book Group.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-9b16aa1770c70c6f693587806783e540
-
-## 大小(filesize)
-247.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

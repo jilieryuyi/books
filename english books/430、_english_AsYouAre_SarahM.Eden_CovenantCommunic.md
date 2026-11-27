@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=430%E3%80%81_english_As+You+Are_Sarah+M.+Eden_Covenant+Communications+Inc..mobi)
+# english As You Are Sarah M. Eden Covenant Communications Inc
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：325.1 KB
+- MD5：c183cb57f05a681c4a0ab690b52bd3ae
 
-## 名称(book name)
-430、_english_As You Are_Sarah M. Eden_Covenant Communications Inc..mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-c183cb57f05a681c4a0ab690b52bd3ae
-
-## 大小(filesize)
-325.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

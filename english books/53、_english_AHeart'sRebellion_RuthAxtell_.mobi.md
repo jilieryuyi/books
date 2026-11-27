@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=53%E3%80%81_english_A+Heart%27s+Rebellion_Ruth+Axtell_.mobi)
+# english A Heart's Rebellion Ruth Axtell
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：1.2 MB
+- MD5：5df99a582b7055acbb4580a025eb783f
 
-## 名称(book name)
-53、_english_A Heart's Rebellion_Ruth Axtell_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-5df99a582b7055acbb4580a025eb783f
-
-## 大小(filesize)
-1.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

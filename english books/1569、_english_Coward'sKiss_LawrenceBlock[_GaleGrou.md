@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1569%E3%80%81_english_Coward%27s+Kiss_Lawrence+Block+%5B_Gale+Group.epub)
+# english Coward's Kiss Lawrence Block Gale Group
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：390.2 KB
+- MD5：924fdee426a0f719ae7989919da952ff
 
-## 名称(book name)
-1569、_english_Coward's Kiss_Lawrence Block [_Gale Group.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-924fdee426a0f719ae7989919da952ff
-
-## 大小(filesize)
-390.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

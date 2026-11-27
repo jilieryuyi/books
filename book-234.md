@@ -1,4 +1,3 @@
-[下载地址](https://voluble-croquembouche-d321dc.netlify.app)
 ````
 1、72095、_russian_49 законов продаж_Мэттсон Дэвид_.fb2__pilimi-zlib-0-119999
 2、72096、_russian_Мышь_Шаинян Карина_.fb2__pilimi-zlib-0-119999

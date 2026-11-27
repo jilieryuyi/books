@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=beyond-l%E8%93%9D%E8%93%9D%E7%9A%84%E5%A4%A9.mpg)
+# beyond-l蓝蓝的天.mpg.mpg
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：35 MB
 
-## 名称(book name)
-beyond-l蓝蓝的天.mpg.mpg
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-35 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

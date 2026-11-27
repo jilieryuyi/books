@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=15624%E3%80%81_russian_Millennium+Love_%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D0%BE%D0%B2+%D0%90_.fb2)
+# Millennium Love
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：2.8 KB
 
-## 名称(book name)
-15624、_russian_Millennium Love_Антонов А_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-2.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

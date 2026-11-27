@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2250%E3%80%81_polish_Ksi__yc+w+nowiu_Meyer+Stephenie_.fb2)
+# polish Ksi yc w nowiu Meyer Stephenie
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：167 KB
+- MD5：655c5997c3485322b153dad6ce2707b4
 
-## 名称(book name)
-2250、_polish_Ksi__yc w nowiu_Meyer Stephenie_.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-655c5997c3485322b153dad6ce2707b4
-
-## 大小(filesize)
-167 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

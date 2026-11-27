@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7453%E3%80%81_english_Shameless_Anne+Stuart_.mobi)
+# english Shameless Anne Stuart
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：483.3 KB
+- MD5：73a59a993b032407cdf157d7c0520da3
 
-## 名称(book name)
-7453、_english_Shameless_Anne Stuart_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-73a59a993b032407cdf157d7c0520da3
-
-## 大小(filesize)
-483.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

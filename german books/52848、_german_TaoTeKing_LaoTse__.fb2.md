@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=52848%E3%80%81_german_Tao+Te+King_Lao+Tse__.fb2)
+# german Tao Te King Lao Tse
 
-## 下载密码(download password)
-8078
+- 语言：german
+- 格式：FB2
+- 大小：6.4 KB
 
-## 名称(book name)
-52848、_german_Tao Te King_Lao Tse__.fb2.fb2
-
-## 语言(language)
-german
-
-## MD5
-
-
-## 大小(filesize)
-6.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

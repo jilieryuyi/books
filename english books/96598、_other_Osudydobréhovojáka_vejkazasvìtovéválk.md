@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=96598%E3%80%81_other_Osudy+dobr%C3%A9ho+voj%C3%A1ka+_vejka+za+sv%C3%ACtov%C3%A9+v%C3%A1lky_Ha_ek+Jaroslav_.fb2)
+# other Osudy dobrého vojáka vejka za svìtové války Ha ek Jaroslav
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：543.7 KB
 
-## 名称(book name)
-96598、_other_Osudy dobrého vojáka _vejka za svìtové války_Ha_ek Jaroslav_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-543.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

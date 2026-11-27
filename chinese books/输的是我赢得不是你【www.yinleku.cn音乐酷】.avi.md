@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E8%BE%93%E7%9A%84%E6%98%AF%E6%88%91%E8%B5%A2%E5%BE%97%E4%B8%8D%E6%98%AF%E4%BD%A0%E3%80%90www.yinleku.cn%E9%9F%B3%E4%B9%90%E9%85%B7%E3%80%91.avi)
+# 输的是我赢得不是你 www.yinleku.cn音乐酷 .avi.avi
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：未知
+- 大小：0 B
 
-## 名称(book name)
-输的是我赢得不是你【www.yinleku.cn音乐酷】.avi.avi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-0 B
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

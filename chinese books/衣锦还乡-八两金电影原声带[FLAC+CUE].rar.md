@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E8%A1%A3%E9%94%A6%E8%BF%98%E4%B9%A1-%E5%85%AB%E4%B8%A4%E9%87%91%E7%94%B5%E5%BD%B1%E5%8E%9F%E5%A3%B0%E5%B8%A6%5BFLAC%2BCUE%5D.rar)
+# 衣锦还乡-八两金电影原声带
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：218 MB
 
-## 名称(book name)
-衣锦还乡-八两金电影原声带[FLAC+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-218 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

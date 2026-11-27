@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=115084%E3%80%81_english_Keating+T+P+-+Nothing+Promised+No+Regrets_Keating+T+P__.rtf)
+# english Keating T P - Nothing Promised No Regrets Keating T P .rtf.rtf
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：RTF
+- 大小：7.6 KB
 
-## 名称(book name)
-115084、_english_Keating T P - Nothing Promised No Regrets_Keating T P__.rtf.rtf
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-7.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%BE%A4%E6%98%9F+-+%E7%88%B1%E5%8A%A8%E5%90%AC%E6%8A%92%E6%83%85%E7%AF%871%5BWAV%2BCUE%5D.rar)
+# 群星 - 爱动听抒情篇1
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：578.1 MB
 
-## 名称(book name)
-群星 - 爱动听抒情篇1[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-578.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

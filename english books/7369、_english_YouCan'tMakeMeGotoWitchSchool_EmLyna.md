@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7369%E3%80%81_english_You+Can%27t+Make+Me+Go+to+Witch+School_Em+Lynas+%5BEm+Lynas%5D_Nosy+Crow.epub)
+# english You Can't Make Me Go to Witch School Em Lynas Nosy Crow
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：6.2 MB
+- MD5：7d6b929ca16ec0499b7fd020989764d5
 
-## 名称(book name)
-7369、_english_You Can't Make Me Go to Witch School_Em Lynas [Em Lynas]_Nosy Crow.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-7d6b929ca16ec0499b7fd020989764d5
-
-## 大小(filesize)
-6.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

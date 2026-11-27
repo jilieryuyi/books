@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%BB%84%E5%B0%8F%E7%90%A51996+%E5%8D%88%E5%A4%9C%E7%9A%84%E5%8D%95%E4%BA%BA%E5%BA%8A+SONY+WAV+CUE+.rar)
+# 黄小琥1996 午夜的单人床 SONY WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：307.4 MB
 
-## 名称(book name)
-黄小琥1996 午夜的单人床 SONY WAV CUE .rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-307.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

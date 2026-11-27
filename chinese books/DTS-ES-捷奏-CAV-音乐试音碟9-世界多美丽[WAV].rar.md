@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-ES-%E6%8D%B7%E5%A5%8F-CAV-%E9%9F%B3%E4%B9%90%E8%AF%95%E9%9F%B3%E7%A2%9F9-%E4%B8%96%E7%95%8C%E5%A4%9A%E7%BE%8E%E4%B8%BD%5BWAV%5D.rar)
+# DTS-ES-捷奏-CAV-音乐试音碟9-世界多美丽
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：415.4 MB
 
-## 名称(book name)
-DTS-ES-捷奏-CAV-音乐试音碟9-世界多美丽[WAV].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-415.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

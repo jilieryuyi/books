@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=10006%E3%80%81_english_A+Season%27s+Harvest+77_Swami+Venkatesananda_.pdf)
+# english A Season's Harvest 77 Swami Venkatesananda
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：30.4 MB
+- MD5：751100aa57c84f6dbf21825a06e2f3e8
 
-## 名称(book name)
-10006、_english_A Season's Harvest 77_Swami Venkatesananda_.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-751100aa57c84f6dbf21825a06e2f3e8
-
-## 大小(filesize)
-30.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

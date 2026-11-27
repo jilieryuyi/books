@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=12745%E3%80%81_french_Coulez+le+Barracuda_Michael+DiMercurio_L%27Archipel.epub)
+# french Coulez le Barracuda Michael DiMercurio L'Archipel
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：625.6 KB
+- MD5：d36c412fe53fb179533d3ac6b1df8fb5
 
-## 名称(book name)
-12745、_french_Coulez le Barracuda_Michael DiMercurio_L'Archipel.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-d36c412fe53fb179533d3ac6b1df8fb5
-
-## 大小(filesize)
-625.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

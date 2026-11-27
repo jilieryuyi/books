@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2685%E3%80%81_english_Mr.+Hunt%2C+I+Presume_Valerie+Bowman_.mobi)
+# english Mr. Hunt I Presume Valerie Bowman
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：407.3 KB
+- MD5：9c3b9f817c49e21d8f4cf365727e29df
 
-## 名称(book name)
-2685、_english_Mr. Hunt, I Presume_Valerie Bowman_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-9c3b9f817c49e21d8f4cf365727e29df
-
-## 大小(filesize)
-407.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

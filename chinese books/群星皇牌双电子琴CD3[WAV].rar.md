@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E7%BE%A4%E6%98%9F+%E7%9A%87%E7%89%8C%E5%8F%8C%E7%94%B5%E5%AD%90%E7%90%B4+CD3+%5BWAV%5D+.rar)
+# 群星 皇牌双电子琴 CD3
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：380.2 MB
 
-## 名称(book name)
-群星 皇牌双电子琴 CD3 [WAV] .rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-380.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

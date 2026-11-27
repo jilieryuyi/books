@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1932%E3%80%81_english_Miss+Compton%27s+Christmas+Romance_Sophie+Barnes_.mobi)
+# english Miss Compton's Christmas Romance Sophie Barnes
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：365.3 KB
+- MD5：6fff4aae4722fde27e7169d59977c885
 
-## 名称(book name)
-1932、_english_Miss Compton's Christmas Romance_Sophie Barnes_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-6fff4aae4722fde27e7169d59977c885
-
-## 大小(filesize)
-365.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

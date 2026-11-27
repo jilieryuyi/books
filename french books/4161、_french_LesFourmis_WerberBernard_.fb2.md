@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=4161%E3%80%81_french_Les+Fourmis_Werber+Bernard_.fb2)
+# french Les Fourmis Werber Bernard
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：548.7 KB
+- MD5：31b66c455adeb0cde8887f2d7f8c85d2
 
-## 名称(book name)
-4161、_french_Les Fourmis_Werber Bernard_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-31b66c455adeb0cde8887f2d7f8c85d2
-
-## 大小(filesize)
-548.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

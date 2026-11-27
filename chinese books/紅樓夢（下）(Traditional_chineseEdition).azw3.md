@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E7%B4%85%E6%A8%93%E5%A4%A2%EF%BC%88%E4%B8%8B%EF%BC%89+%28Traditional_chinese+Edition%29.azw3)
+# 紅樓夢（下）
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：AZW3
+- 大小：802.5 KB
 
-## 名称(book name)
-紅樓夢（下） (Traditional_chinese Edition).azw3.azw3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-802.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

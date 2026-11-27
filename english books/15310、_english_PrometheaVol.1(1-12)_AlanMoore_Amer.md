@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15310%E3%80%81_english_Promethea+Vol.+1+%281-12%29_Alan+Moore_America%27s+Best+Comics_WildStorm.pdf)
+# english Promethea Vol. 1 Alan Moore America's Best Comics WildStorm
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：167.3 MB
+- MD5：59feb3161656cee83fdce45277722ddd
 
-## 名称(book name)
-15310、_english_Promethea Vol. 1 (1-12)_Alan Moore_America's Best Comics_WildStorm.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-59feb3161656cee83fdce45277722ddd
-
-## 大小(filesize)
-167.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

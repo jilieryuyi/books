@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=17143%E3%80%81__La+idea+de+Am%C3%A9rica+Latina.+La+herida+colonial+y+la+opci%C3%B3n+decolonial_Walter+Mignolo_.pdf)
+# La idea de América Latina. La herida colonial y la opción decolonial Walter Mignolo
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：9.1 MB
+- MD5：6483b8f7da80bcceea24570b8be64971
 
-## 名称(book name)
-17143、__La idea de América Latina. La herida colonial y la opción decolonial_Walter Mignolo_.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-6483b8f7da80bcceea24570b8be64971
-
-## 大小(filesize)
-9.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

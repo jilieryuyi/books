@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14464%E3%80%81_english_Saving+the+Soldier%27s+Heart_Jane+Beckenham_Emerald+Romance.mobi)
+# english Saving the Soldier's Heart Jane Beckenham Emerald Romance
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：413.8 KB
+- MD5：516e53ebf4a698294d8d127e06c95b9f
 
-## 名称(book name)
-14464、_english_Saving the Soldier's Heart_Jane Beckenham_Emerald Romance.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-516e53ebf4a698294d8d127e06c95b9f
-
-## 大小(filesize)
-413.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

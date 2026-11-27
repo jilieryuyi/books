@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=5749%E3%80%81_french_L%27H%C3%A9ritier+des+Sables+++Tome+1+_Laure+Enza_.epub)
+# french L'Héritier des Sables Tome 1 Laure Enza
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：439.4 KB
+- MD5：a88011aae1e5da21082770c183e63a22
 
-## 名称(book name)
-5749、_french_L'Héritier des Sables   Tome 1 _Laure Enza_.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-a88011aae1e5da21082770c183e63a22
-
-## 大小(filesize)
-439.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

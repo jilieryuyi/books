@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%BC%A0%E5%AD%A6%E5%8F%8B1998-%E9%87%8A%E6%94%BE%E8%87%AA%E5%B7%B1+DSD%5B%E9%A6%99%E6%B8%AF%E7%89%88%5D%5BWAV%E6%95%B4%E8%BD%A8%5D.rar)
+# 张学友1998-释放自己 DSD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：300.2 MB
 
-## 名称(book name)
-张学友1998-释放自己 DSD[香港版][WAV整轨].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-300.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%8E%8B%E5%86%B0%E5%86%B0+-+%E6%99%B4%E6%9C%97%E7%9A%84%E4%B8%80%E5%A4%A9+%5B%E6%AD%A3%E7%89%88CD%E4%BD%8E%E9%80%9F%E5%8E%9F%E6%8A%93WAV%2BCUE%5D.rar)
+# 王冰冰 - 晴朗的一天
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：390.4 MB
 
-## 名称(book name)
-王冰冰 - 晴朗的一天 [正版CD低速原抓WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-390.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

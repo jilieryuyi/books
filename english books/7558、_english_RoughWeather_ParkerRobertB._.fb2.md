@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7558%E3%80%81_english_Rough+Weather_Parker+Robert+B._.fb2)
+# english Rough Weather Parker Robert B
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：43.7 MB
+- MD5：c13e6417ceed7c770532be594892deec
 
-## 名称(book name)
-7558、_english_Rough Weather_Parker Robert B._.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-c13e6417ceed7c770532be594892deec
-
-## 大小(filesize)
-43.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

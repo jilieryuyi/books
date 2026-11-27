@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12098%E3%80%81_english_The+Whiskey+Laird%27s+Bed_Donna+MacMeans_Penguin+Group+US.mobi)
+# english The Whiskey Laird's Bed Donna MacMeans Penguin Group US
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：615.6 KB
+- MD5：4675e1b4fc742eee7160a2743e349917
 
-## 名称(book name)
-12098、_english_The Whiskey Laird's Bed_Donna MacMeans_Penguin Group US.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-4675e1b4fc742eee7160a2743e349917
-
-## 大小(filesize)
-615.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

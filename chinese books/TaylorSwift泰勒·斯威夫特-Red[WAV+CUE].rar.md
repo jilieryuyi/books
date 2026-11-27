@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=Taylor+Swift%E6%B3%B0%E5%8B%92%C2%B7%E6%96%AF%E5%A8%81%E5%A4%AB%E7%89%B9+-+Red%5BWAV%2BCUE%5D.rar)
+# Taylor Swift泰勒·斯威夫特 - Red
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：495.3 MB
 
-## 名称(book name)
-Taylor Swift泰勒·斯威夫特 - Red[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-495.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4257%E3%80%81__Se_or%C3%ADo+y+feudalismo_Boutruche%2C+Robert._.pdf)
+# Se orío y feudalismo Boutruche Robert
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：6.6 MB
+- MD5：16a06c0ae12e406505a8c5c63d84da98
 
-## 名称(book name)
-4257、__Se_orío y feudalismo_Boutruche, Robert._.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-16a06c0ae12e406505a8c5c63d84da98
-
-## 大小(filesize)
-6.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

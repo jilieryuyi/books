@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=30626%E3%80%81_french_Lempire+des+loups_Grang%C3%A9+Jean-Christophe__.fb2)
+# french Lempire des loups Grangé Jean-Christophe
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：640.3 KB
 
-## 名称(book name)
-30626、_french_Lempire des loups_Grangé Jean-Christophe__.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-
-
-## 大小(filesize)
-640.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

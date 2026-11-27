@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=43512%E3%80%81_english_The+Veiled+Dragon_Denning+Troy__.fb2)
+# english The Veiled Dragon Denning Troy
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：7.2 MB
 
-## 名称(book name)
-43512、_english_The Veiled Dragon_Denning Troy__.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-7.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%B1%B7%E9%AD%9A%E6%89%8B%E8%A8%98_%E9%82%B1%E5%A6%99%E6%B4%A5_Engraved+Literary+Magazine+Life+Publishing+Ltd_5458938_c2009aba19e1a5e711cb6eb11d0688d3.epub)
+# 鱷魚手記 邱妙津 Engraved Literary Magazine Life Publishing Ltd 5458938 c2009aba19e1a5e711cb6eb11d0688d3
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：151.6 KB
 
-## 名称(book name)
-鱷魚手記_邱妙津_Engraved Literary Magazine Life Publishing Ltd_5458938_c2009aba19e1a5e711cb6eb11d0688d3.epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-151.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

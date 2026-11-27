@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=10927%E3%80%81_english_Astronomy_+A+Beginner%27s+Guide+to+the+Universe_Eric+Chaisson%2C+Steve+McMillan_Pearson.pdf)
+# english Astronomy A Beginner's Guide to the Universe Eric Chaisson Steve McMillan Pearson
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：43.2 MB
+- MD5：f7d418f928a6083171df26496fd676f3
 
-## 名称(book name)
-10927、_english_Astronomy_ A Beginner's Guide to the Universe_Eric Chaisson, Steve McMillan_Pearson.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-f7d418f928a6083171df26496fd676f3
-
-## 大小(filesize)
-43.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

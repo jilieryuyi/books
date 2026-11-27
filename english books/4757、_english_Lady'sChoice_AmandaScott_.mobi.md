@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=4757%E3%80%81_english_Lady%27s+Choice_Amanda+Scott_.mobi)
+# english Lady's Choice Amanda Scott
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：552.6 KB
+- MD5：9b29d0963d41ab3662a88a1198bc59c2
 
-## 名称(book name)
-4757、_english_Lady's Choice_Amanda Scott_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-9b29d0963d41ab3662a88a1198bc59c2
-
-## 大小(filesize)
-552.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

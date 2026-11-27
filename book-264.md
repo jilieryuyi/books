@@ -1,4 +1,3 @@
-[下载地址](https://voluble-croquembouche-d321dc.netlify.app)
 ````
 1、【中医】皇汉医学丛书14中国药物学大纲.pdf__books
 2、【中医】皇汉医学丛书14药征.pdf__books

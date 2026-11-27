@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=16441%E3%80%81_english_My+Noble+Knight_Laurel+O%27Donnell_ODONNELL+BOOKS.mobi)
+# english My Noble Knight Laurel O'Donnell ODONNELL BOOKS
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：417.1 KB
+- MD5：64b5b82faf0d648cb3f9372abf282888
 
-## 名称(book name)
-16441、_english_My Noble Knight_Laurel O'Donnell_ODONNELL BOOKS.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-64b5b82faf0d648cb3f9372abf282888
-
-## 大小(filesize)
-417.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

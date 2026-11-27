@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=NO+GAME+NO+LIFE+%E7%89%B9%E5%85%B8%E5%B0%8F%E8%AA%AC+VOL.03_%E6%A6%8E%E5%AE%AE%E7%A5%90+%5BYonjar%5D__5444069_125d73a6bf62137f3e766f90aba85b53.epub)
+# NO GAME NO LIFE 特典小説 VOL.03 榎宮祐 5444069 125d73a6bf62137f3e766f90aba85b53
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：152.5 KB
 
-## 名称(book name)
-NO GAME NO LIFE 特典小説 VOL.03_榎宮祐 [Yonjar]__5444069_125d73a6bf62137f3e766f90aba85b53.epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-152.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

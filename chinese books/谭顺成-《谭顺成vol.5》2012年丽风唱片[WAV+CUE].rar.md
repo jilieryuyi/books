@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E8%B0%AD%E9%A1%BA%E6%88%90+-%E3%80%8A%E8%B0%AD%E9%A1%BA%E6%88%90vol.5%E3%80%8B2012%E5%B9%B4+%E4%B8%BD%E9%A3%8E%E5%94%B1%E7%89%87%5BWAV%2BCUE%5D.rar)
+# 谭顺成vol.5
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：617.6 MB
 
-## 名称(book name)
-谭顺成 -《谭顺成vol.5》2012年 丽风唱片[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-617.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

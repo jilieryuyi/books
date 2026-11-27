@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14617%E3%80%81_spanish_+Iniciacio_n+a+lahorticultura+ecolo_gica+para+pequen_os+huertos.pdf+_unknown_.pdf)
+# spanish Iniciacio nalahorticulturaecolo gic
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：PDF
+- 大小：5.4 MB
 
-## 名称(book name)
-14617、_spanish_ Iniciacio_n a lahorticultura ecolo_gica para pequen_os huertos.pdf _unknown_.pdf.pdf
-
-## 语言(language)
-spanish
-
-## MD5
-90aff4f76ada7eb379022a6dac06521f
-
-## 大小(filesize)
-5.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

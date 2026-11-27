@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=117437%E3%80%81_english_Grantville+Gazette+Vol+7_Grantville+Gazette+Vol+7+%28.html.rtf+v3.0%29__.doc)
+# english Grantville Gazette Vol 7 Grantville Gazette Vol 7
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：DOC
+- 大小：1.2 MB
 
-## 名称(book name)
-117437、_english_Grantville Gazette Vol 7_Grantville Gazette Vol 7 (.html.rtf v3.0)__.doc.doc
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-1.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

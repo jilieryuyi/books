@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=126410%E3%80%81_french_Les+Habits+Noirs+Tome+II+%E2%80%93+C_ur+D%E2%80%99Acier_F%C3%A9val+Paul__.fb2)
+# french Les Habits Noirs Tome II – C ur D’Acier Féval Paul
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：4.7 KB
 
-## 名称(book name)
-126410、_french_Les Habits Noirs Tome II – C_ur D’Acier_Féval Paul__.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-
-
-## 大小(filesize)
-4.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

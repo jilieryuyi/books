@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=8337%E3%80%81_english_The+Wild+One_Melinda+Metz_.fb2)
+# english The Wild One Melinda Metz
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：58.2 MB
+- MD5：6ffc29795c868e6583192b15679c2828
 
-## 名称(book name)
-8337、_english_The Wild One_Melinda Metz_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-6ffc29795c868e6583192b15679c2828
-
-## 大小(filesize)
-58.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

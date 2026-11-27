@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=C+Primer+Plus+%E7%AC%AC6%E7%89%88+%E4%B8%AD%E6%96%87%E7%89%88+-+%5B%E7%BE%8E%5D%E5%8F%B2%E8%92%82%E8%8A%AC%C2%B7%E6%99%AE%E6%8B%89%E8%BE%BE%EF%BC%88Stephen+Prata%EF%BC%89.azw3)
+# C Primer Plus 第6版 中文版 - 史蒂芬·普拉达（Stephen Prata）
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：AZW3
+- 大小：14.2 MB
 
-## 名称(book name)
-C Primer Plus 第6版 中文版 - [美]史蒂芬·普拉达（Stephen Prata）.azw3.azw3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-14.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

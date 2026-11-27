@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8527%E3%80%81_english_The+Deviant%27s+War_Eric+Cervini+_Farrar%2C+Straus+and+Giroux.epub)
+# english The Deviant's War Eric Cervini Farrar Straus and Giroux
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：2.4 MB
+- MD5：a000cb9b05429ae525bc6133bd6b0a90
 
-## 名称(book name)
-8527、_english_The Deviant's War_Eric Cervini _Farrar, Straus and Giroux.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-a000cb9b05429ae525bc6133bd6b0a90
-
-## 大小(filesize)
-2.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

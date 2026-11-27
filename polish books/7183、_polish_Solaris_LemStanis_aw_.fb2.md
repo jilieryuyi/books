@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7183%E3%80%81_polish_Solaris_Lem+Stanis_aw_.fb2)
+# polish Solaris Lem Stanis aw
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：548.4 KB
+- MD5：0d15df0810f989fe8c6ef9dabc584489
 
-## 名称(book name)
-7183、_polish_Solaris_Lem Stanis_aw_.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-0d15df0810f989fe8c6ef9dabc584489
-
-## 大小(filesize)
-548.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

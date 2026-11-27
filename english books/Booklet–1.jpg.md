@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=Booklet+%E2%80%93+1.jpg)
+# Booklet – 1.jpg.jpg
 
-## 下载密码(download password)
-1866
+- 语言：english
+- 格式：JPG
+- 大小：845 KB
 
-## 名称(book name)
-Booklet – 1.jpg.jpg
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-845 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

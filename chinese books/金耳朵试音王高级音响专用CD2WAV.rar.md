@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%87%91%E8%80%B3%E6%9C%B5+%E8%AF%95%E9%9F%B3%E7%8E%8B+%E9%AB%98%E7%BA%A7%E9%9F%B3%E5%93%8D%E4%B8%93%E7%94%A8+CD2+WAV+.rar)
+# 金耳朵 试音王 高级音响专用 CD2 WAV
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：460.5 MB
 
-## 名称(book name)
-金耳朵 试音王 高级音响专用 CD2 WAV .rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-460.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

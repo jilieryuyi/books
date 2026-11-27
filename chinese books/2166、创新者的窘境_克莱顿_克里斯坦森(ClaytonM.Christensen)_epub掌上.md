@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2166%E3%80%81%E5%88%9B%E6%96%B0%E8%80%85%E7%9A%84%E7%AA%98%E5%A2%83_%E5%85%8B%E8%8E%B1%E9%A1%BF_%E5%85%8B%E9%87%8C%E6%96%AF%E5%9D%A6%E6%A3%AE%28+Clayton+M.+Christensen+%29_epub%E6%8E%8C%E4%B8%8A%E4%B9%A6%E8%8B%91.mobi)
+# 创新者的窘境 克莱顿 克里斯坦森 epub掌上书苑
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：MOBI
+- 大小：5.5 MB
 
-## 名称(book name)
-2166、创新者的窘境_克莱顿_克里斯坦森( Clayton M. Christensen )_epub掌上书苑.mobi.mobi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-5.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

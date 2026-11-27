@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%9B%BD%E8%AF%AD%E8%80%81%E6%AD%8C%E8%BE%89%E7%85%8C%E7%BB%8F%E5%85%B8%E6%B5%AA%E6%BC%AB%E7%AF%87_%5BWAV%5DCD1.zip)
+# 国语老歌辉煌经典浪漫篇 CD1
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：709.7 MB
 
-## 名称(book name)
-国语老歌辉煌经典浪漫篇_[WAV]CD1.zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-709.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-b%E4%B8%8D%E5%8F%AF%E4%B8%80%E4%B8%96_%E5%8A%B2%E6%AD%8C%E9%87%91%E6%9B%B2%E7%89%88.rm)
+# beyond-b不可一世 劲歌金曲版.rm.rm
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：24.1 MB
 
-## 名称(book name)
-beyond-b不可一世_劲歌金曲版.rm.rm
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-24.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

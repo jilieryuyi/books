@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4718%E3%80%81_english_A+Sinful+Alliance_Amanda+McCabe_.mobi)
+# english A Sinful Alliance Amanda McCabe
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：392.9 KB
+- MD5：bd23c29c90e99404adf1b3d99cf3d2ac
 
-## 名称(book name)
-4718、_english_A Sinful Alliance_Amanda McCabe_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-bd23c29c90e99404adf1b3d99cf3d2ac
-
-## 大小(filesize)
-392.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

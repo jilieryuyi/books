@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=222%E3%80%81_english_The+Naked+Gentleman_Sally+MacKenzie_.mobi)
+# english The Naked Gentleman Sally MacKenzie
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：442.6 KB
+- MD5：84a485b2747ad1f4c5da60bc03068ca6
 
-## 名称(book name)
-222、_english_The Naked Gentleman_Sally MacKenzie_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-84a485b2747ad1f4c5da60bc03068ca6
-
-## 大小(filesize)
-442.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

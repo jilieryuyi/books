@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E3%80%8A%E8%B1%AA%E8%AE%B0%E4%B9%8B%E6%98%9F5%E3%80%8B%28%E5%8F%B0%E6%B9%BE%E7%89%88%29%5BWAV%2BCUE%5D.rar)
+# 豪记之星5
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：452.7 MB
 
-## 名称(book name)
-《豪记之星5》(台湾版)[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-452.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

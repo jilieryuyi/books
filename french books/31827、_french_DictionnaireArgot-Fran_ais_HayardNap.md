@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=31827%E3%80%81_french_Dictionnaire+Argot-Fran_ais_Hayard+Napol%C3%A9on_.fb2)
+# french Dictionnaire Argot-Fran ais Hayard Napoléon
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：24.8 KB
 
-## 名称(book name)
-31827、_french_Dictionnaire Argot-Fran_ais_Hayard Napoléon_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-
-
-## 大小(filesize)
-24.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

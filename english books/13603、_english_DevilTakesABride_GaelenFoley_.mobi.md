@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=13603%E3%80%81_english_Devil+Takes+A+Bride_Gaelen+Foley_.mobi)
+# english Devil Takes A Bride Gaelen Foley
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：584.2 KB
+- MD5：e1a8300686607ce57fde7629bdcd7548
 
-## 名称(book name)
-13603、_english_Devil Takes A Bride_Gaelen Foley_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-e1a8300686607ce57fde7629bdcd7548
-
-## 大小(filesize)
-584.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

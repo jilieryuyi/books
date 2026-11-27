@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=3256%E3%80%81%E4%B8%9C%E4%BA%9A%E4%B9%90%E5%99%A8%E8%80%83_%E6%9E%97%E8%B0%A6%E4%B8%89+Kenzo+Hayashi_.pdf)
+# 东亚乐器考 林谦三 Kenzo Hayashi
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：90.5 MB
 
-## 名称(book name)
-3256、东亚乐器考_林谦三 Kenzo Hayashi_.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-90.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

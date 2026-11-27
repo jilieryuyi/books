@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12101%E3%80%81_spanish_El+M%C3%A9todo+Silva+De+Control+Mental_Silva+Jos%C3%A9_.fb2)
+# spanish ElMétodoSilvaDeControlMental SilvaJ
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：153.8 KB
 
-## 名称(book name)
-12101、_spanish_El Método Silva De Control Mental_Silva José_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-
-
-## 大小(filesize)
-153.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

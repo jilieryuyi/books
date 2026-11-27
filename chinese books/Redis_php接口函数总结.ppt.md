@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=Redis_php%E6%8E%A5%E5%8F%A3%E5%87%BD%E6%95%B0%E6%80%BB%E7%BB%93.ppt)
+# Redis php接口函数总结
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PPT
+- 大小：596.5 KB
 
-## 名称(book name)
-Redis_php接口函数总结.ppt.ppt
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-596.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

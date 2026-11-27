@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=Yii%E4%B8%AD%E6%96%87%E6%95%99%E7%A8%8B.pdf)
+# Yii中文教程
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：1002.4 KB
 
-## 名称(book name)
-Yii中文教程.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1002.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

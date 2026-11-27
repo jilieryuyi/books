@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=The+Jimi+Hendrix+Experience+-+Electric+Ladyland+%28SICP+2641%29CUE%E4%BF%AE%E5%A4%8D.cue)
+# The Jimi Hendrix Experience - Electric Ladyland CUE修复.cue.cue
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：CUE
+- 大小：2.2 KB
 
-## 名称(book name)
-The Jimi Hendrix Experience - Electric Ladyland (SICP 2641)CUE修复.cue.cue
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

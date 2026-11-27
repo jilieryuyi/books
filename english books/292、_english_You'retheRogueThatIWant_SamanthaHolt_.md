@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=292%E3%80%81_english_You%27re+the+Rogue+That+I+Want_Samantha+Holt_Fever+Press.mobi)
+# english You're the Rogue That I Want Samantha Holt Fever Press
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：420.6 KB
+- MD5：1de5c04e50d2b880087673c4545544d2
 
-## 名称(book name)
-292、_english_You're the Rogue That I Want_Samantha Holt_Fever Press.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-1de5c04e50d2b880087673c4545544d2
-
-## 大小(filesize)
-420.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

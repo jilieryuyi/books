@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13089%E3%80%81_english_Ender%27s+saga+%2301+-+Ender%27s+Game_Orson+Scott+Card+%5BCard%2C+Orson+Scott%5D_Tor+Science+Fiction.epub)
+# english Ender's saga #01 - Ender's Game Orson Scott Card Tor Science Fiction
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：346.3 KB
+- MD5：34fda8bf7528c25ad54ccb9d404a1101
 
-## 名称(book name)
-13089、_english_Ender's saga #01 - Ender's Game_Orson Scott Card [Card, Orson Scott]_Tor Science Fiction.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-34fda8bf7528c25ad54ccb9d404a1101
-
-## 大小(filesize)
-346.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

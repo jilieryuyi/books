@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8867%E3%80%81_english_And+Then+Comes+Marriage_Celeste+Bradley_St.+Martin%27s+Press.mobi)
+# english And Then Comes Marriage Celeste Bradley St. Martin's Press
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：474.3 KB
+- MD5：3d181fada252a9856416844ec816f06a
 
-## 名称(book name)
-8867、_english_And Then Comes Marriage_Celeste Bradley_St. Martin's Press.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-3d181fada252a9856416844ec816f06a
-
-## 大小(filesize)
-474.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

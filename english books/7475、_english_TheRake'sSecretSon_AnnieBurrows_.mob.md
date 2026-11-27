@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7475%E3%80%81_english_The+Rake%27s+Secret+Son_Annie+Burrows_.mobi)
+# english The Rake's Secret Son Annie Burrows
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：181.6 KB
+- MD5：5739bb1d1341c8062f0d99c71bfaa45b
 
-## 名称(book name)
-7475、_english_The Rake's Secret Son_Annie Burrows_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-5739bb1d1341c8062f0d99c71bfaa45b
-
-## 大小(filesize)
-181.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

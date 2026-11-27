@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7473%E3%80%81_english_The+Earl%27s+Untouched+Bride_Annie+Burrows_.mobi)
+# english The Earl's Untouched Bride Annie Burrows
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：367.7 KB
+- MD5：d6c7ab520a0fd56c4b94087fc87719a5
 
-## 名称(book name)
-7473、_english_The Earl's Untouched Bride_Annie Burrows_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-d6c7ab520a0fd56c4b94087fc87719a5
-
-## 大小(filesize)
-367.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

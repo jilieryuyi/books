@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2609%E3%80%81_spanish_La+noche+de+la+tempestad_Vidal+C%C3%A9sar_.fb2)
+# spanish Lanochedelatempestad VidalCésar
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：448.9 KB
 
-## 名称(book name)
-2609、_spanish_La noche de la tempestad_Vidal César_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-fd94d55809f017f7387c0db5060c7891
-
-## 大小(filesize)
-448.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

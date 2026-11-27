@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%5BVHGD051%5D+Eddie+Higgins+Quartet+Featuring+Scott+Hamilton%E3%80%8AIt%27s+Magic%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# It's Magic
 
-## 下载密码(download password)
-1866
+- 语言：english
+- 格式：RAR
+- 大小：570.8 MB
 
-## 名称(book name)
-[VHGD051] Eddie Higgins Quartet Featuring Scott Hamilton《It's Magic》[WAV+CUE].rar.rar
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-570.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

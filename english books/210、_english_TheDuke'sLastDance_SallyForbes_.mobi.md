@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=210%E3%80%81_english_The+Duke%27s+Last+Dance_Sally+Forbes_.mobi)
+# english The Duke's Last Dance Sally Forbes
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：526.3 KB
+- MD5：d7eaf3125238e7d17d6184abe6e15892
 
-## 名称(book name)
-210、_english_The Duke's Last Dance_Sally Forbes_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-d7eaf3125238e7d17d6184abe6e15892
-
-## 大小(filesize)
-526.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

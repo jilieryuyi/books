@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13436%E3%80%81_english_A+Devil%27s+Bargain_Emma+Wildes_.mobi)
+# english A Devil's Bargain Emma Wildes
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：267.3 KB
+- MD5：cf857cb14f4795ac5b5e83a97fb8073e
 
-## 名称(book name)
-13436、_english_A Devil's Bargain_Emma Wildes_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-cf857cb14f4795ac5b5e83a97fb8073e
-
-## 大小(filesize)
-267.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

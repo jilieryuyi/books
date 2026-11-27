@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2000%E3%80%81_russian_%D0%9D%D0%B0%D1%81+%D0%BF%D0%BE%D1%85%D0%BE%D1%80%D0%BE%D0%BD%D1%8F%D1%82+%D0%B2%D0%BC%D0%B5%D1%81%D1%82%D0%B5_%D0%A7%D0%B5%D0%B9%D0%B7+%D0%94%D0%B6%D0%B5%D0%B9%D0%BC%D1%81+%D0%A5_.fb2)
+# Нас похоронят вместе
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：122.2 KB
 
-## 名称(book name)
-2000、_russian_Нас похоронят вместе_Чейз Джеймс Х_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-122.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

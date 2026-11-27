@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%5BAPE%5D%5B%E6%91%87%E6%BB%9A%5D2008_02-Beyond+25th+Anniversary.rar)
+# 2008 02-Beyond 25th Anniversary
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：RAR
+- 大小：1.4 GB
 
-## 名称(book name)
-[APE][摇滚]2008_02-Beyond 25th Anniversary.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1.4 GB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=16836%E3%80%81_english_The+Rogue%27s+Conquest_Lily+Maxton_.mobi)
+# english The Rogue's Conquest Lily Maxton
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：410.3 KB
+- MD5：d870b46ae7ff49864a9048c61c1d933c
 
-## 名称(book name)
-16836、_english_The Rogue's Conquest_Lily Maxton_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-d870b46ae7ff49864a9048c61c1d933c
-
-## 大小(filesize)
-410.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-%E8%87%B4%E5%AE%B6%E9%A9%B9.doc)
+# beyond-致家驹
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：DOC
+- 大小：247 KB
 
-## 名称(book name)
-beyond-致家驹.doc.doc
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-247 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

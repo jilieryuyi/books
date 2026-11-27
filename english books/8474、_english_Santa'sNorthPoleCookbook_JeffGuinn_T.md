@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8474%E3%80%81_english_Santa%27s+North+Pole+Cookbook_Jeff+Guinn_Tarcher.epub)
+# english Santa's North Pole Cookbook Jeff Guinn Tarcher
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：403.9 KB
+- MD5：96f8c94cd735543fdc9750169b32d9e8
 
-## 名称(book name)
-8474、_english_Santa's North Pole Cookbook_Jeff Guinn_Tarcher.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-96f8c94cd735543fdc9750169b32d9e8
-
-## 大小(filesize)
-403.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

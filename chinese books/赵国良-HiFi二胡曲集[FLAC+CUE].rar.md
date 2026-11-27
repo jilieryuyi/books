@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E8%B5%B5%E5%9B%BD%E8%89%AF-HiFi%E4%BA%8C%E8%83%A1%E6%9B%B2%E9%9B%86%5BFLAC%2BCUE%5D.rar)
+# 赵国良-HiFi二胡曲集
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：239.3 MB
 
-## 名称(book name)
-赵国良-HiFi二胡曲集[FLAC+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-239.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1%E3%80%81_portuguese_A+Cl%C3%ADnica+Gest%C3%A1ltica+com+Adolescentes+-+Caminhos+Cl%C3%ADnicos+e+Institucionais+%28Portuguese+Edition%29_Zanella+Rosana+Antony+Sheila+Santos+Rafael+Renato+dos+Fernandes+Myrian+Bove+Zanini+Maria+E.mobi)
+# portuguese A Clínica Gestáltica com Adolescentes - Caminhos Clínicos e Institucionais Zanella Rosana Antony Sheila Santos Rafael Renato dos Fernandes Myrian Bove Zanini Maria E
 
-## 下载密码(download password)
-8078
+- 语言：portuguese
+- 格式：MOBI
+- 大小：693.6 KB
+- MD5：a8317ed12892a8568aee18e8c820788d
 
-## 名称(book name)
-1、_portuguese_A Clínica Gestáltica com Adolescentes - Caminhos Clínicos e Institucionais (Portuguese Edition)_Zanella Rosana Antony Sheila Santos Rafael Renato dos Fernandes Myrian Bove Zanini Maria E.mobi.mobi
-
-## 语言(language)
-portuguese
-
-## MD5
-a8317ed12892a8568aee18e8c820788d
-
-## 大小(filesize)
-693.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

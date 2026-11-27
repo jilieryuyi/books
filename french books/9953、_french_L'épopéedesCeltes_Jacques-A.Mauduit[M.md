@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9953%E3%80%81_french_L%27%C3%A9pop%C3%A9e+des+Celtes_Jacques-A.+Mauduit+%5BMauduit%2C+Jacques-A.%5D_Robert+Laffont+r%C3%A9%C3%A9dition+num%C3%A9rique+FeniXX.epub)
+# french L'épopée des Celtes Jacques-A. Mauduit Robert Laffont réédition numérique FeniXX
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：1.9 MB
+- MD5：318d3248080a5e9a38ef2446e5490aca
 
-## 名称(book name)
-9953、_french_L'épopée des Celtes_Jacques-A. Mauduit [Mauduit, Jacques-A.]_Robert Laffont réédition numérique FeniXX.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-318d3248080a5e9a38ef2446e5490aca
-
-## 大小(filesize)
-1.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

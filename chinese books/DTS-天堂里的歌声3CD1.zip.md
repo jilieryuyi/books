@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-%E5%A4%A9%E5%A0%82%E9%87%8C%E7%9A%84%E6%AD%8C%E5%A3%B03CD1.zip)
+# DTS-天堂里的歌声3CD1
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：614.5 MB
 
-## 名称(book name)
-DTS-天堂里的歌声3CD1.zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-614.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14703%E3%80%81_english_A+Scoundrel%27s+Surrender_Jenna+Petersen_.mobi)
+# english A Scoundrel's Surrender Jenna Petersen
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：390 KB
+- MD5：da79a1789e96fb6885025bc6617d369a
 
-## 名称(book name)
-14703、_english_A Scoundrel's Surrender_Jenna Petersen_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-da79a1789e96fb6885025bc6617d369a
-
-## 大小(filesize)
-390 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

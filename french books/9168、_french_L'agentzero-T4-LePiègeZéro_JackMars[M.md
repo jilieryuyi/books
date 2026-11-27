@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9168%E3%80%81_french_L%27agent+zero-T4-Le+Pi%C3%A8ge+Z%C3%A9ro_Jack+Mars+%5BMars%2C+Jack%5D_.epub)
+# french L'agent zero-T4-Le Piège Zéro Jack Mars
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：428 KB
+- MD5：c1fec242114d5ef9bac9d5ccc0430770
 
-## 名称(book name)
-9168、_french_L'agent zero-T4-Le Piège Zéro_Jack Mars [Mars, Jack]_.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-c1fec242114d5ef9bac9d5ccc0430770
-
-## 大小(filesize)
-428 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

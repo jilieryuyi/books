@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%9D%91%E6%B2%BB%E4%BD%B3%E7%BB%87-La.Estella-10th.Anniversary%5BFLAC%2BCUE%5D.rar)
+# 村治佳织-La.Estella-10th.Anniversary
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：228.5 MB
 
-## 名称(book name)
-村治佳织-La.Estella-10th.Anniversary[FLAC+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-228.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

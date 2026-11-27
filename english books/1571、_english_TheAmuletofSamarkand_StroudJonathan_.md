@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1571%E3%80%81_english_The+Amulet+of+Samarkand_Stroud+Jonathan_.fb2)
+# english The Amulet of Samarkand Stroud Jonathan
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：397.9 KB
+- MD5：216adf9092d516122bbe87379c271e7e
 
-## 名称(book name)
-1571、_english_The Amulet of Samarkand_Stroud Jonathan_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-216adf9092d516122bbe87379c271e7e
-
-## 大小(filesize)
-397.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

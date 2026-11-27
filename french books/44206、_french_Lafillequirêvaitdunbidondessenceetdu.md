@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=44206%E3%80%81_french_La+fille+qui+r%C3%AAvait+dun+bidon+dessence+et+dune+allumette_Larsson+Stieg__.fb2)
+# french La fille qui rêvait dun bidon dessence et dune allumette Larsson Stieg
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：501.4 KB
 
-## 名称(book name)
-44206、_french_La fille qui rêvait dun bidon dessence et dune allumette_Larsson Stieg__.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-
-
-## 大小(filesize)
-501.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%8A%A8%E5%8A%9B%E7%81%AB%E8%BD%A62000+%E7%99%BE%E4%B8%87%E5%85%A8%E8%AE%B0%E5%BD%95+%E4%B8%8A%E5%8D%8E+CD1+WAV+CUE+.rar)
+# 动力火车2000 百万全记录 上华 CD1 WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：380.2 MB
 
-## 名称(book name)
-动力火车2000 百万全记录 上华 CD1 WAV CUE .rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-380.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

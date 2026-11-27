@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10897%E3%80%81_russian_%D0%9F%D0%BB%D0%B0%D0%BD%D0%B5%D1%82%D0%B0+%D0%AD%D0%BD%D1%83%D0%BD%D0%B4%D0%B0_%D0%91%D1%80%D0%B0%D0%B9%D0%B4%D0%B5%D1%80+%D0%AE%D1%80%D0%B8%D0%B9%2C+%D0%A7%D0%B0%D0%B4%D0%BE%D0%B2%D0%B8%D1%87+%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_.fb2)
+# Планета Энунда
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：6 MB
+- MD5：4d519785c3b5a29f36e1268fb6d930f8
 
-## 名称(book name)
-10897、_russian_Планета Энунда_Брайдер Юрий, Чадович Николай_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-4d519785c3b5a29f36e1268fb6d930f8
-
-## 大小(filesize)
-6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

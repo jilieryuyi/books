@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14011%E3%80%81_english_It%27s+Only+a+Scandal+if+You%27re+Caught_Merry+Farmer_.mobi)
+# english It's Only a Scandal if You're Caught Merry Farmer
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：354.1 KB
+- MD5：d24a7ac24c9599e647bed98e10ed2fe9
 
-## 名称(book name)
-14011、_english_It's Only a Scandal if You're Caught_Merry Farmer_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-d24a7ac24c9599e647bed98e10ed2fe9
-
-## 大小(filesize)
-354.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

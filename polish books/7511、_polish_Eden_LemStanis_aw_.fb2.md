@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7511%E3%80%81_polish_Eden_Lem+Stanis_aw_.fb2)
+# polish Eden Lem Stanis aw
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：189.9 KB
+- MD5：389c96fed36351935a7d855ac87f64cd
 
-## 名称(book name)
-7511、_polish_Eden_Lem Stanis_aw_.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-389c96fed36351935a7d855ac87f64cd
-
-## 大小(filesize)
-189.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

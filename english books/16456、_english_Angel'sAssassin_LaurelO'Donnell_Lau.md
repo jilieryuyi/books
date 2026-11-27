@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16456%E3%80%81_english_Angel%27s+Assassin_Laurel+O%27Donnell_Laurel+O%27Donnell.mobi)
+# english Angel's Assassin Laurel O'Donnell Laurel O'Donnell
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：408.1 KB
+- MD5：f4294dcc4860809582b2db77d56edafb
 
-## 名称(book name)
-16456、_english_Angel's Assassin_Laurel O'Donnell_Laurel O'Donnell.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-f4294dcc4860809582b2db77d56edafb
-
-## 大小(filesize)
-408.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

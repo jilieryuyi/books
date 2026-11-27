@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=16276%E3%80%81_russian_%D0%9C%D0%B0%D1%88%D0%B0+%D0%A2%D1%80%D0%B0%D1%83%D0%B1.+%D0%94%D0%BD%D0%B5%D0%B2%D0%BD%D0%B8%D0%BA+%D0%BC%D0%B0%D0%BC%D1%8B+%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%BD%D0%B8%D0%BA%D0%B0___.txt)
+# Маша Трауб. Дневник мамы первоклассника
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：TXT
+- 大小：480.4 KB
 
-## 名称(book name)
-16276、_russian_Маша Трауб. Дневник мамы первоклассника___.txt.txt
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-480.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

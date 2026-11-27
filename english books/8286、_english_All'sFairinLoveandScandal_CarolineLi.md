@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8286%E3%80%81_english_All%27s+Fair+in+Love+and+Scandal_Caroline+Linden_HarperCollins.mobi)
+# english All's Fair in Love and Scandal Caroline Linden HarperCollins
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：292 KB
+- MD5：9b2781b52aa9ce367c8394a785032de6
 
-## 名称(book name)
-8286、_english_All's Fair in Love and Scandal_Caroline Linden_HarperCollins.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-9b2781b52aa9ce367c8394a785032de6
-
-## 大小(filesize)
-292 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

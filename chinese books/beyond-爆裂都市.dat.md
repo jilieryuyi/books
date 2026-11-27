@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=beyond-%E7%88%86%E8%A3%82%E9%83%BD%E5%B8%82.dat)
+# beyond-爆裂都市.dat.dat
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：78.4 MB
 
-## 名称(book name)
-beyond-爆裂都市.dat.dat
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-78.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

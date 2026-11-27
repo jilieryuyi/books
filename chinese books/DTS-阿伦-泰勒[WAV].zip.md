@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-+%E9%98%BF%E4%BC%A6-%E6%B3%B0%E5%8B%92%5BWAV%5D.zip)
+# DTS- 阿伦-泰勒
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：535.5 MB
 
-## 名称(book name)
-DTS- 阿伦-泰勒[WAV].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-535.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

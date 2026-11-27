@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=beyond-various_-_%E9%87%91%E9%91%BD%E7%BE%A4%E6%98%9F%E6%BC%94%E5%94%B11.cue)
+# beyond-various - 金鑽群星演唱1.cue.cue
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：CUE
+- 大小：1.3 KB
 
-## 名称(book name)
-beyond-various_-_金鑽群星演唱1.cue.cue
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

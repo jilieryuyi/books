@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%AF%82%E9%9D%99%E7%9A%84%E6%98%A5%E5%A4%A9_%5B%E7%BE%8E%5DR.%E5%8D%A1%E9%80%8A__5347075_ca99de3ec2c508c50a83e65113982399.mobi)
+# 寂静的春天 R.卡逊 5347075 ca99de3ec2c508c50a83e65113982399
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：MOBI
+- 大小：689.9 KB
 
-## 名称(book name)
-寂静的春天_[美]R.卡逊__5347075_ca99de3ec2c508c50a83e65113982399.mobi.mobi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-689.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

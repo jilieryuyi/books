@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%BE%A4%E6%98%9F%E3%80%8A%E5%A4%B8%E7%88%B6+%E6%83%8A%E5%A4%A9%E3%80%8B%5BWAV%E6%95%B4%E8%BD%A8%5D.rar)
+# 夸父 惊天
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：379.5 MB
 
-## 名称(book name)
-群星《夸父 惊天》[WAV整轨].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-379.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

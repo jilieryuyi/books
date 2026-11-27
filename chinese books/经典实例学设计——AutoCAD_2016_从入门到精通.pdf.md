@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%BB%8F%E5%85%B8%E5%AE%9E%E4%BE%8B%E5%AD%A6%E8%AE%BE%E8%AE%A1%E2%80%94%E2%80%94AutoCAD_2016_%E4%BB%8E%E5%85%A5%E9%97%A8%E5%88%B0%E7%B2%BE%E9%80%9A.pdf)
+# 经典实例学设计——AutoCAD 2016 从入门到精通
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：30.2 MB
 
-## 名称(book name)
-经典实例学设计——AutoCAD_2016_从入门到精通.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-30.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

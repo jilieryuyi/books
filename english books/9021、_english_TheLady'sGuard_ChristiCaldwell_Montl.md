@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=9021%E3%80%81_english_The+Lady%27s+Guard_Christi+Caldwell_Montlake+Romance.mobi)
+# english The Lady's Guard Christi Caldwell Montlake Romance
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：651.5 KB
+- MD5：dfaaad3175e07cf63256292fb39b0fb2
 
-## 名称(book name)
-9021、_english_The Lady's Guard_Christi Caldwell_Montlake Romance.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-dfaaad3175e07cf63256292fb39b0fb2
-
-## 大小(filesize)
-651.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

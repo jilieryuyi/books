@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=44982%E3%80%81_english_Write+It+Right.+A+Little+Blacklist+of+Literary+Faults_Bierce+Ambrose__.fb2)
+# english Write It Right. A Little Blacklist of Literary Faults Bierce Ambrose
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：52.5 KB
 
-## 名称(book name)
-44982、_english_Write It Right. A Little Blacklist of Literary Faults_Bierce Ambrose__.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-52.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=4311%E3%80%81_english_A+Lady%27s+Past_A.S.+Fenichel_.mobi)
+# english A Lady's Past A.S. Fenichel
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：682.8 KB
+- MD5：9f9b365d9640c6b71eb1b5444d426387
 
-## 名称(book name)
-4311、_english_A Lady's Past_A.S. Fenichel_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-9f9b365d9640c6b71eb1b5444d426387
-
-## 大小(filesize)
-682.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

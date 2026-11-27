@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4476%E3%80%81_english_Courting+the+Countess_Alexandra+Hawkins_St.+Martin%27s.mobi)
+# english Courting the Countess Alexandra Hawkins St. Martin's
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：536.3 KB
+- MD5：4288a4c16c5d87f7df6cde5e5104a116
 
-## 名称(book name)
-4476、_english_Courting the Countess_Alexandra Hawkins_St. Martin's.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-4288a4c16c5d87f7df6cde5e5104a116
-
-## 大小(filesize)
-536.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12251%E3%80%81_french_Les+paroles+de+123+chansons_Dion+C%C3%A9line_.fb2)
+# french Les paroles de 123 chansons Dion Céline
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：430.8 KB
+- MD5：2e16375ecca3b1bf8106bb39a9914ede
 
-## 名称(book name)
-12251、_french_Les paroles de 123 chansons_Dion Céline_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-2e16375ecca3b1bf8106bb39a9914ede
-
-## 大小(filesize)
-430.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

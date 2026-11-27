@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=396%E3%80%81_english_Conquering+Fate_Jennifer+Anne+Davis_.pdf)
+# english Conquering Fate Jennifer Anne Davis
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：1.5 MB
+- MD5：b02bcb2a835ea29935850169359953d7
 
-## 名称(book name)
-396、_english_Conquering Fate_Jennifer Anne Davis_.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-b02bcb2a835ea29935850169359953d7
-
-## 大小(filesize)
-1.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

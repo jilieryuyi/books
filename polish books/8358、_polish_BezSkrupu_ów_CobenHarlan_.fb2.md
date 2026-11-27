@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8358%E3%80%81_polish_Bez+Skrupu_%C3%B3w_Coben+Harlan_.fb2)
+# polish Bez Skrupu ów Coben Harlan
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：513.2 KB
+- MD5：23efdf24e23a9e04eb65ea7901f92359
 
-## 名称(book name)
-8358、_polish_Bez Skrupu_ów_Coben Harlan_.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-23efdf24e23a9e04eb65ea7901f92359
-
-## 大小(filesize)
-513.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

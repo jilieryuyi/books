@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%8E%9B%E4%B8%BD%E4%BA%9A%E5%87%AF%E8%8E%89Mariah+Carey+-+Merry+Christmas+II+You%5BFLAC%E5%88%86%E8%BD%A8%2BCUE%5D.rar)
+# 玛丽亚凯莉Mariah Carey - Merry Christmas II You
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：305.6 MB
 
-## 名称(book name)
-玛丽亚凯莉Mariah Carey - Merry Christmas II You[FLAC分轨+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-305.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7454%E3%80%81_english_The+Devil%27s+Waltz_Anne+Stuart_ePub+Bud+%28www.epubbud.com%29.mobi)
+# english The Devil's Waltz Anne Stuart ePub Bud
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：460.4 KB
+- MD5：d8869c84724fa2acc8a66abf229012f4
 
-## 名称(book name)
-7454、_english_The Devil's Waltz_Anne Stuart_ePub Bud (www.epubbud.com).mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-d8869c84724fa2acc8a66abf229012f4
-
-## 大小(filesize)
-460.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

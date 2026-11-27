@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E6%B3%B3%E5%84%BF+-%E3%80%8A%E7%88%B1%EF%BC%8E%E6%83%85%E6%AD%8C%E3%80%8BHIFI.rar)
+# 爱．情歌
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：2.5 MB
 
-## 名称(book name)
-泳儿 -《爱．情歌》HIFI.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

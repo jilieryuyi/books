@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13583%E3%80%81_english_A+Duke%27s+Desire_G.L.+Snodgrass_.mobi)
+# english A Duke's Desire G.L. Snodgrass
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：283.8 KB
+- MD5：8abc73a0f9fa55c736505672086344c3
 
-## 名称(book name)
-13583、_english_A Duke's Desire_G.L. Snodgrass_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-8abc73a0f9fa55c736505672086344c3
-
-## 大小(filesize)
-283.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=Kubernetes%E8%BF%9B%E9%98%B6%E5%AE%9E%E6%88%98.pdf)
+# Kubernetes进阶实战
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：296.1 MB
 
-## 名称(book name)
-Kubernetes进阶实战.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-296.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

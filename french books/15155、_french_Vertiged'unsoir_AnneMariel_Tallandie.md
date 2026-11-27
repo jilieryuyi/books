@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=15155%E3%80%81_french_Vertige+d%27un+soir_Anne+Mariel_Tallandier.epub)
+# french Vertige d'un soir Anne Mariel Tallandier
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：252.6 KB
+- MD5：8b63fd5b1e2076a36c816d1f548b96e5
 
-## 名称(book name)
-15155、_french_Vertige d'un soir_Anne Mariel_Tallandier.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-8b63fd5b1e2076a36c816d1f548b96e5
-
-## 大小(filesize)
-252.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

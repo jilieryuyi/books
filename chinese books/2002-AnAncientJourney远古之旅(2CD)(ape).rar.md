@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2002-An+Ancient+Journey%E8%BF%9C%E5%8F%A4%E4%B9%8B%E6%97%85%282CD%29%28ape%29.rar)
+# 2002-An Ancient Journey远古之旅
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：482.9 MB
 
-## 名称(book name)
-2002-An Ancient Journey远古之旅(2CD)(ape).rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-482.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

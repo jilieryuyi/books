@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%87%84%E5%87%89%E7%9A%84%E7%88%B1CD3%5BWAV%2BCUE%5D.zip)
+# 凄凉的爱CD3
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：604.8 MB
 
-## 名称(book name)
-凄凉的爱CD3[WAV+CUE].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-604.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12030%E3%80%81_french_Anna+Kar%C3%A9nine+Tome+I_Tolsto_+L%C3%A9on_.fb2)
+# french Anna Karénine Tome I Tolsto Léon
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：518.6 KB
+- MD5：46a650508a70396350771c406021bc84
 
-## 名称(book name)
-12030、_french_Anna Karénine Tome I_Tolsto_ Léon_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-46a650508a70396350771c406021bc84
-
-## 大小(filesize)
-518.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

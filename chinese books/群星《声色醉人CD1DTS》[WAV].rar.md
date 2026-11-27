@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E7%BE%A4%E6%98%9F%E3%80%8A%E5%A3%B0%E8%89%B2%E9%86%89%E4%BA%BA+CD1+DTS%E3%80%8B%5BWAV%5D.rar)
+# 声色醉人 CD1 DTS
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：445.2 MB
 
-## 名称(book name)
-群星《声色醉人 CD1 DTS》[WAV].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-445.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

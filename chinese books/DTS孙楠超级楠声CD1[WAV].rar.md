@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS%E5%AD%99%E6%A5%A0+%E8%B6%85%E7%BA%A7%E6%A5%A0%E5%A3%B0+CD1%5BWAV%5D.rar)
+# DTS孙楠 超级楠声 CD1
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：638.3 MB
 
-## 名称(book name)
-DTS孙楠 超级楠声 CD1[WAV].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-638.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

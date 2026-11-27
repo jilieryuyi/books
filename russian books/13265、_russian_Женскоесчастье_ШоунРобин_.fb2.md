@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13265%E3%80%81_russian_%D0%96%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B5+%D1%81%D1%87%D0%B0%D1%81%D1%82%D1%8C%D0%B5_%D0%A8%D0%BE%D1%83%D0%BD+%D0%A0%D0%BE%D0%B1%D0%B8%D0%BD_.fb2)
+# Женское счастье
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：555.5 KB
+- MD5：6d40441ecee01911df398765054df334
 
-## 名称(book name)
-13265、_russian_Женское счастье_Шоун Робин_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-6d40441ecee01911df398765054df334
-
-## 大小(filesize)
-555.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

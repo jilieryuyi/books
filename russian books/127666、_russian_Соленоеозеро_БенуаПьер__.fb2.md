@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=127666%E3%80%81_russian_%D0%A1%D0%BE%D0%BB%D0%B5%D0%BD%D0%BE%D0%B5+%D0%BE%D0%B7%D0%B5%D1%80%D0%BE_%D0%91%D0%B5%D0%BD%D1%83%D0%B0+%D0%9F%D1%8C%D0%B5%D1%80__.fb2)
+# Соленое озеро
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：40.2 KB
 
-## 名称(book name)
-127666、_russian_Соленое озеро_Бенуа Пьер__.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-40.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

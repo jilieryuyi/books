@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=11567%E3%80%81_english_Saint%27s+Temptation_Debra+Dier_.mobi)
+# english Saint's Temptation Debra Dier
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：395.6 KB
+- MD5：ccb6bc78f4caa638af21cc18bab0ad12
 
-## 名称(book name)
-11567、_english_Saint's Temptation_Debra Dier_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-ccb6bc78f4caa638af21cc18bab0ad12
-
-## 大小(filesize)
-395.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

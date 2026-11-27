@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%5B%E4%B9%A1%E6%9D%91%E6%B0%91%E8%B0%A3%5DChosen+Road+-+Appalachian+Hymns-2021+%5BFLAC%E5%88%86%E8%BD%A8%5D.rar)
+# Chosen Road - Appalachian Hymns-2021
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：287.2 MB
 
-## 名称(book name)
-[乡村民谣]Chosen Road - Appalachian Hymns-2021 [FLAC分轨].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-287.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

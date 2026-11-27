@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=beyond-%E9%BB%84%E8%B4%AF%E4%B8%AD-%E9%A6%99%E6%B8%AF%E4%B8%80%E5%AE%9A%E5%BE%97-wav.rar)
+# beyond-黄贯中-香港一定得-wav
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：RAR
+- 大小：36.7 MB
 
-## 名称(book name)
-beyond-黄贯中-香港一定得-wav.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-36.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

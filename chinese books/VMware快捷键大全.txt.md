@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=VMware%E5%BF%AB%E6%8D%B7%E9%94%AE%E5%A4%A7%E5%85%A8.txt)
+# VMware快捷键大全
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：TXT
+- 大小：1.4 KB
 
-## 名称(book name)
-VMware快捷键大全.txt.txt
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

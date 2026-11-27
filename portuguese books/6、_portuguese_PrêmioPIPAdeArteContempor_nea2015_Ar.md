@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=6%E3%80%81_portuguese_Pr%C3%AAmio+PIPA+de+Arte+Contempor_nea+2015_Arthur+Scovino+Ayrson+Her%C3%A1clito+Caetano+Dias+Clara+Ianni+D%C3%A9bora+Bolsoni+F%C3%A1bio+Magalh_es+Jo_o+Castilho+Jorge+Menna+Barreto+Juarez+Para%C3%ADso+Lais+Myrrh.pdf)
+# portuguese Prêmio PIPA de Arte Contempor nea 2015 Arthur Scovino Ayrson Heráclito Caetano Dias Clara Ianni Débora Bolsoni Fábio Magalh es Jo o Castilho Jorge Menna Barreto Juarez Paraíso Lais Myrrh
 
-## 下载密码(download password)
-8078
+- 语言：portuguese
+- 格式：PDF
+- 大小：6.5 MB
+- MD5：0992025e268e0250a3a6c9fc27910f72
 
-## 名称(book name)
-6、_portuguese_Prêmio PIPA de Arte Contempor_nea 2015_Arthur Scovino Ayrson Heráclito Caetano Dias Clara Ianni Débora Bolsoni Fábio Magalh_es Jo_o Castilho Jorge Menna Barreto Juarez Paraíso Lais Myrrh.pdf.pdf
-
-## 语言(language)
-portuguese
-
-## MD5
-0992025e268e0250a3a6c9fc27910f72
-
-## 大小(filesize)
-6.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

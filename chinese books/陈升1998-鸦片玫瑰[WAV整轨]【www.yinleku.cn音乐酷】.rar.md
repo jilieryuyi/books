@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%99%88%E5%8D%871998+-+%E9%B8%A6%E7%89%87%E7%8E%AB%E7%91%B0%5BWAV%E6%95%B4%E8%BD%A8%5D%E3%80%90www.yinleku.cn%E9%9F%B3%E4%B9%90%E9%85%B7%E3%80%91.rar)
+# 陈升1998 - 鸦片玫瑰 www.yinleku.cn音乐酷
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：386.5 MB
 
-## 名称(book name)
-陈升1998 - 鸦片玫瑰[WAV整轨]【www.yinleku.cn音乐酷】.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-386.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

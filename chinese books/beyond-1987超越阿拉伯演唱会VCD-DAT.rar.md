@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-1987%E8%B6%85%E8%B6%8A%E9%98%BF%E6%8B%89%E4%BC%AF%E6%BC%94%E5%94%B1%E4%BC%9AVCD-DAT.rar)
+# beyond-1987超越阿拉伯演唱会VCD-DAT
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：RAR
+- 大小：891.7 MB
 
-## 名称(book name)
-beyond-1987超越阿拉伯演唱会VCD-DAT.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-891.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

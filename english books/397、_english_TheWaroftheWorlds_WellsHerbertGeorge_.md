@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=397%E3%80%81_english_The+War+of+the+Worlds_Wells+Herbert+George_.fb2)
+# english The War of the Worlds Wells Herbert George
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：407.7 KB
+- MD5：3f7cb991dd20f085d857e88844174e7a
 
-## 名称(book name)
-397、_english_The War of the Worlds_Wells Herbert George_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-3f7cb991dd20f085d857e88844174e7a
-
-## 大小(filesize)
-407.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

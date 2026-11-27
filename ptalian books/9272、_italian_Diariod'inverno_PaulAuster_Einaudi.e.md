@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9272%E3%80%81_italian_Diario+d%27inverno_Paul+Auster_Einaudi.epub)
+# italian Diario d'inverno Paul Auster Einaudi
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：EPUB
+- 大小：3.1 MB
+- MD5：be0a72f3a43fd93c6a6ec3e608ece2a4
 
-## 名称(book name)
-9272、_italian_Diario d'inverno_Paul Auster_Einaudi.epub.epub
-
-## 语言(language)
-ptalian
-
-## MD5
-be0a72f3a43fd93c6a6ec3e608ece2a4
-
-## 大小(filesize)
-3.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

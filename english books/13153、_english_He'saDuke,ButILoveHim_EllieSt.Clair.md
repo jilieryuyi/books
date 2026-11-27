@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=13153%E3%80%81_english_He%27s+a+Duke%2C+But+I+Love+Him_Ellie+St.+Clair_.mobi)
+# english He's a Duke But I Love Him Ellie St. Clair
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：391.4 KB
+- MD5：6a33eb4de1aa9ae1b7cf86b8587a7706
 
-## 名称(book name)
-13153、_english_He's a Duke, But I Love Him_Ellie St. Clair_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-6a33eb4de1aa9ae1b7cf86b8587a7706
-
-## 大小(filesize)
-391.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

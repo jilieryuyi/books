@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%88%B1%E9%BB%98%E7%94%9F%E5%92%8C%E4%B8%AD%E5%9B%BD%EF%BC%9A%E5%AF%B9%E4%B8%AA%E4%BA%BA%E4%B8%BB%E4%B9%89%E7%9A%84%E5%8F%8D%E6%80%9D_%E9%92%B1%E6%BB%A1%E7%B4%A0_The+Eastern+Publishing+Co.Ltd_5353810_bfbade8f6109c274e08f45afcbc20971.mobi)
+# 爱默生和中国：对个人主义的反思 钱满素 The Eastern Publishing Co.Ltd 5353810 bfbade8f6109c274e08f45afcbc20971
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：MOBI
+- 大小：513.9 KB
 
-## 名称(book name)
-爱默生和中国：对个人主义的反思_钱满素_The Eastern Publishing Co.Ltd_5353810_bfbade8f6109c274e08f45afcbc20971.mobi.mobi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-513.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

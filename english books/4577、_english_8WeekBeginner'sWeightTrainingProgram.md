@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=4577%E3%80%81_english_8+Week+Beginner%27s+Weight+Training+Program_Victoria+D%27Ariano_.pdf)
+# english 8 Week Beginner's Weight Training Program Victoria D'Ariano
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：3.1 MB
+- MD5：5b48b3a8af28b90050d3e3a1cc5a5542
 
-## 名称(book name)
-4577、_english_8 Week Beginner's Weight Training Program_Victoria D'Ariano_.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-5b48b3a8af28b90050d3e3a1cc5a5542
-
-## 大小(filesize)
-3.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

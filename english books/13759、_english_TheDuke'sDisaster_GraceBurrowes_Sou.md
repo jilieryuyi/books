@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13759%E3%80%81_english_The+Duke%27s+Disaster_Grace+Burrowes_Sourcebooks%2C+Inc..mobi)
+# english The Duke's Disaster Grace Burrowes Sourcebooks Inc
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：660 KB
+- MD5：d871740acfa48ea7fac992489864e8c1
 
-## 名称(book name)
-13759、_english_The Duke's Disaster_Grace Burrowes_Sourcebooks, Inc..mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-d871740acfa48ea7fac992489864e8c1
-
-## 大小(filesize)
-660 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2050%E3%80%81_english_Gawen%27s+Claim_Stella+Knight_.mobi)
+# english Gawen's Claim Stella Knight
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：345 KB
+- MD5：6dfccf779122bf6639f4055affa56954
 
-## 名称(book name)
-2050、_english_Gawen's Claim_Stella Knight_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-6dfccf779122bf6639f4055affa56954
-
-## 大小(filesize)
-345 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

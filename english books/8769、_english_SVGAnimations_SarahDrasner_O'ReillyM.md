@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=8769%E3%80%81_english_SVG+Animations_Sarah+Drasner_O%27Reilly+Media%2C+Inc..epub)
+# english SVG Animations Sarah Drasner O'Reilly Media Inc
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：24.1 MB
+- MD5：5bc466557ee3bf136a5b3e6bbbba7207
 
-## 名称(book name)
-8769、_english_SVG Animations_Sarah Drasner_O'Reilly Media, Inc..epub.epub
-
-## 语言(language)
-english
-
-## MD5
-5bc466557ee3bf136a5b3e6bbbba7207
-
-## 大小(filesize)
-24.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

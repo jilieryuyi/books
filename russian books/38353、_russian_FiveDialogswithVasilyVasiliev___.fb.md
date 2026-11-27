@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=38353%E3%80%81_russian_Five+Dialogs+with+Vasily+Vasiliev___.fb2)
+# Five Dialogs with Vasily Vasiliev
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：114.1 KB
 
-## 名称(book name)
-38353、_russian_Five Dialogs with Vasily Vasiliev___.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-114.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

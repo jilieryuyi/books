@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%5DDTS-%E3%80%8ATEST-CD+%E8%AF%95%E9%9F%B3%E6%9E%81%E5%93%8134%E3%80%8B2CD1.rar)
+# TEST-CD 试音极品34
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：538.7 MB
 
-## 名称(book name)
-]DTS-《TEST-CD 试音极品34》2CD1.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-538.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%9D%92%E6%98%A5%E5%92%96%E5%95%A1%E9%A6%86_%5B%E6%B3%95%5D%E5%B8%95%E7%89%B9%E9%87%8C%E5%85%8B%C2%B7%E8%8E%AB%E8%BF%AA%E4%BA%9A%E8%AF%BA+_+Patrick+Modiano__5470731_da7dcacc4fa74a4c4e9b85da75c0be7f.epub)
+# 青春咖啡馆 帕特里克·莫迪亚诺 Patrick Modiano 5470731 da7dcacc4fa74a4c4e9b85da75c0be7f
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：218.5 KB
 
-## 名称(book name)
-青春咖啡馆_[法]帕特里克·莫迪亚诺 _ Patrick Modiano__5470731_da7dcacc4fa74a4c4e9b85da75c0be7f.epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-218.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

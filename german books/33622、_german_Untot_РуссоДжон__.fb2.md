@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=33622%E3%80%81_german_Untot_%D0%A0%D1%83%D1%81%D1%81%D0%BE+%D0%94%D0%B6%D0%BE%D0%BD__.fb2)
+# german Untot Руссо Джон
 
-## 下载密码(download password)
-8078
+- 语言：german
+- 格式：FB2
+- 大小：828 KB
 
-## 名称(book name)
-33622、_german_Untot_Руссо Джон__.fb2.fb2
-
-## 语言(language)
-german
-
-## MD5
-
-
-## 大小(filesize)
-828 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

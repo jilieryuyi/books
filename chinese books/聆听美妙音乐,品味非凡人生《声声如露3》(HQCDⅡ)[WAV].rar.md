@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E8%81%86%E5%90%AC%E7%BE%8E%E5%A6%99%E9%9F%B3%E4%B9%90%2C%E5%93%81%E5%91%B3%E9%9D%9E%E5%87%A1%E4%BA%BA%E7%94%9F%E3%80%8A%E5%A3%B0%E5%A3%B0%E5%A6%82%E9%9C%B23%E3%80%8B%28HQCD%E2%85%A1%29%5BWAV%5D.rar)
+# 声声如露3
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：302 KB
 
-## 名称(book name)
-聆听美妙音乐,品味非凡人生《声声如露3》(HQCDⅡ)[WAV].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-302 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

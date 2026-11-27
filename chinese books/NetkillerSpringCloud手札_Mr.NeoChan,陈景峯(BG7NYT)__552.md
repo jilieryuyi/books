@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=Netkiller+Spring+Cloud+%E6%89%8B%E6%9C%AD_Mr.+Neo+Chan%2C+%E9%99%88%E6%99%AF%E5%B3%AF%28BG7NYT%29__5526995_c9e106361a6c5dd78d39f54fd2c11e75.epub)
+# Netkiller Spring Cloud 手札 Mr. Neo Chan 陈景峯 5526995 c9e106361a6c5dd78d39f54fd2c11e75
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：1.3 MB
 
-## 名称(book name)
-Netkiller Spring Cloud 手札_Mr. Neo Chan, 陈景峯(BG7NYT)__5526995_c9e106361a6c5dd78d39f54fd2c11e75.epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%8F%B0%E6%B9%BE%E9%A3%8E%E6%BD%AE%E5%94%B1%E7%89%87%E8%85%BE%E6%A0%BC%E5%B0%94-+%E4%BD%A0%E5%92%8C%E5%A4%AA%E9%98%B3%E4%B8%80%E5%90%8C%E5%8D%87%E8%B5%B7%5BWAV%2BCUE%5D.zip)
+# 台湾风潮唱片腾格尔- 你和太阳一同升起
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：381.5 MB
 
-## 名称(book name)
-台湾风潮唱片腾格尔- 你和太阳一同升起[WAV+CUE].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-381.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

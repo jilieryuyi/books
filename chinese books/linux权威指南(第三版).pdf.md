@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=linux%E6%9D%83%E5%A8%81%E6%8C%87%E5%8D%97%28%E7%AC%AC%E4%B8%89%E7%89%88%29.pdf)
+# linux权威指南
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：14.8 MB
 
-## 名称(book name)
-linux权威指南(第三版).pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-14.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

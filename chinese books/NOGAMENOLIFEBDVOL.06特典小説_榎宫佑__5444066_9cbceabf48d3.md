@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=NO+GAME+NO+LIFE+BD+VOL.06%E7%89%B9%E5%85%B8%E5%B0%8F%E8%AA%AC_%E6%A6%8E%E5%AE%AB%E4%BD%91__5444066_9cbceabf48d39c07202478da6dfbcc72.epub)
+# NO GAME NO LIFE BD VOL.06特典小説 榎宫佑 5444066 9cbceabf48d39c07202478da6dfbcc72
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：977.9 KB
 
-## 名称(book name)
-NO GAME NO LIFE BD VOL.06特典小説_榎宫佑__5444066_9cbceabf48d39c07202478da6dfbcc72.epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-977.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

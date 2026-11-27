@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8061%E3%80%81_english_TAIKO_+AN+EPIC+NOVEL+OF+WAR+AND+GLORY+IN+FEUDAL+JAPAN_Yoshikawa+Eiji_.fb2)
+# english TAIKO AN EPIC NOVEL OF WAR AND GLORY IN FEUDAL JAPAN Yoshikawa Eiji
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：6.1 MB
+- MD5：8dab649324a949c03529f51108d7094a
 
-## 名称(book name)
-8061、_english_TAIKO_ AN EPIC NOVEL OF WAR AND GLORY IN FEUDAL JAPAN_Yoshikawa Eiji_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-8dab649324a949c03529f51108d7094a
-
-## 大小(filesize)
-6.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

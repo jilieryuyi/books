@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1839%E3%80%81%E6%80%80%E5%AD%95%E7%9F%A5%E8%AF%86%E5%A4%A7%E7%99%BE%E7%A7%91_Unknown_%E5%90%89%E6%9E%97%E5%87%BA%E7%89%88%E9%9B%86%E5%9B%A2%EF%BC%8C%E5%90%89%E6%9E%97%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E5%87%BA%E7%89%88%E7%A4%BE.mobi)
+# 怀孕知识大百科 Unknown 吉林出版集团，吉林科学技术出版社
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：MOBI
+- 大小：5.5 MB
 
-## 名称(book name)
-1839、怀孕知识大百科_Unknown_吉林出版集团，吉林科学技术出版社.mobi.mobi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-5.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

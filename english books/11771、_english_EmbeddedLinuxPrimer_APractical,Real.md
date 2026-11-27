@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11771%E3%80%81_english_Embedded+Linux+Primer_+A+Practical%2C+Real-World+Approach_Hallinan+Christopher_.fb2)
+# english Embedded Linux Primer A Practical Real-World Approach Hallinan Christopher
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：272.3 KB
+- MD5：23c2ce6d22c5ef68913e5eb8fac90a1d
 
-## 名称(book name)
-11771、_english_Embedded Linux Primer_ A Practical, Real-World Approach_Hallinan Christopher_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-23c2ce6d22c5ef68913e5eb8fac90a1d
-
-## 大小(filesize)
-272.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

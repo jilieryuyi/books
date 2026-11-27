@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4238%E3%80%81_spanish_Los+c%C3%A1taros%2C+la+herej%C3%ADa+perfecta_Stephen+O%27Shea_.pdf)
+# spanish Loscátaros laherejíaperfecta Stephen
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：PDF
+- 大小：3.1 MB
 
-## 名称(book name)
-4238、_spanish_Los cátaros, la herejía perfecta_Stephen O'Shea_.pdf.pdf
-
-## 语言(language)
-spanish
-
-## MD5
-ee9c99abfed2acdfdf642266cf06cbba
-
-## 大小(filesize)
-3.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

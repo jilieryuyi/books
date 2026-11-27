@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=beyond-2005-04-12+beyond%E5%A4%9A%E4%BC%A6%E5%A4%9A%E7%94%B5%E5%8F%B0%E8%AE%BF%E9%97%AE.rar)
+# beyond-2005-04-12 beyond多伦多电台访问
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：RAR
+- 大小：74.4 MB
 
-## 名称(book name)
-beyond-2005-04-12 beyond多伦多电台访问.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-74.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14430%E3%80%81_english_Ellison+Wonderland_Ellison+Harlan_.fb2)
+# english Ellison Wonderland Ellison Harlan
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：757.9 KB
+- MD5：090409f82e60cc81b41960a978e043dc
 
-## 名称(book name)
-14430、_english_Ellison Wonderland_Ellison Harlan_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-090409f82e60cc81b41960a978e043dc
-
-## 大小(filesize)
-757.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

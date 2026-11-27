@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1098%E3%80%81_spanish_La+Nieve+del+Almirante_Mutis+_lvaro_.fb2)
+# spanish LaNievedelAlmirante Mutis lvaro
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：574.3 KB
 
-## 名称(book name)
-1098、_spanish_La Nieve del Almirante_Mutis _lvaro_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-118dde816fff5ed1f6bf16a510f7b238
-
-## 大小(filesize)
-574.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

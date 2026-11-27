@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14893%E3%80%81_italian_Assassinio+sull%27Orient+Express_Agatha+Christie+%5BChristie%2C+Agatha%5D_Arnoldo+Mondadori+Editore.epub)
+# italian Assassinio sull'Orient Express Agatha Christie Arnoldo Mondadori Editore
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：EPUB
+- 大小：294.2 KB
+- MD5：513e0386fbb0daf154b33c74ad434e1c
 
-## 名称(book name)
-14893、_italian_Assassinio sull'Orient Express_Agatha Christie [Christie, Agatha]_Arnoldo Mondadori Editore.epub.epub
-
-## 语言(language)
-ptalian
-
-## MD5
-513e0386fbb0daf154b33c74ad434e1c
-
-## 大小(filesize)
-294.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

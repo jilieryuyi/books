@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1728%E3%80%81%E5%AD%90%E5%A5%B3%E5%BF%83%2C%E7%88%B6%E6%AF%8D%E6%83%85_%E7%99%BE%E4%B8%87%E7%88%B6%E6%AF%8D%E5%96%9C%E7%88%B1%E7%9A%84%E6%95%99%E5%85%BB%E7%BB%8F%E5%85%B8_%E6%B3%B0%E5%BE%B7_%E7%89%B9%E9%87%8C%E6%99%AE_ZDLCN.azw3)
+# 子女心 父母情 百万父母喜爱的教养经典 泰德 特里普 ZDLCN
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：AZW3
+- 大小：374.7 KB
 
-## 名称(book name)
-1728、子女心,父母情_百万父母喜爱的教养经典_泰德_特里普_ZDLCN.azw3.azw3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-374.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

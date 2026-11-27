@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9232%E3%80%81_italian_Infinite+Jest_David+Foster+Wallace_.epub)
+# italian Infinite Jest David Foster Wallace
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：EPUB
+- 大小：1.9 MB
+- MD5：4db1ec4a1c6c6adcec2e34fe06457c0d
 
-## 名称(book name)
-9232、_italian_Infinite Jest_David Foster Wallace_.epub.epub
-
-## 语言(language)
-ptalian
-
-## MD5
-4db1ec4a1c6c6adcec2e34fe06457c0d
-
-## 大小(filesize)
-1.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

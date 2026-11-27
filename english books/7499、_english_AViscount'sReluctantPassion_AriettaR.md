@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7499%E3%80%81_english_A+Viscount%27s+Reluctant+Passion_Arietta+Richmond_.mobi)
+# english A Viscount's Reluctant Passion Arietta Richmond
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：928.8 KB
+- MD5：cf39925f3699bae12e5720b084b14c0b
 
-## 名称(book name)
-7499、_english_A Viscount's Reluctant Passion_Arietta Richmond_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-cf39925f3699bae12e5720b084b14c0b
-
-## 大小(filesize)
-928.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

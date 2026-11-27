@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=9785%E3%80%81_english_Nectar+Flows+from+Sri+Gurudev+Swami+Sivananda+thro%27+Swami+Venkatesananda+to+All+seekers+of+Truth_Swami+Venkatesananda_Divine+Life+Society.pdf)
+# english Nectar Flows from Sri Gurudev Swami Sivananda thro' Swami Venkatesananda to All seekers of Truth Swami Venkatesananda Divine Life Society
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：23 MB
+- MD5：2d1bb311c1e27890493b09ee68e9485a
 
-## 名称(book name)
-9785、_english_Nectar Flows from Sri Gurudev Swami Sivananda thro' Swami Venkatesananda to All seekers of Truth_Swami Venkatesananda_Divine Life Society.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-2d1bb311c1e27890493b09ee68e9485a
-
-## 大小(filesize)
-23 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%B8%AD%E7%90%B3%E8%BF%AA%E7%BF%812003%E5%B9%B4%E6%B5%81%E8%A1%8C%E5%A4%A9%E5%90%8E-Celine+Dion%E3%80%8A1+Fille+%26+4+Types%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# 1 Fille & 4 Types
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：343 MB
 
-## 名称(book name)
-席琳迪翁2003年流行天后-Celine Dion《1 Fille & 4 Types》[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-343 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

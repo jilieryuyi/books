@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16810%E3%80%81_french_L%27Appel+de+%27Mbulu+Le+Parfum+de+Yasi+%28Les+H%C3%A9ritiers+du+Vanua+T1%29_Guillaume+Costille++_.epub)
+# french L'Appel de 'Mbulu Le Parfum de Yasi Guillaume Costille
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：378.6 KB
+- MD5：4d7d63d4375c482adb46f1ffa1ec3f06
 
-## 名称(book name)
-16810、_french_L'Appel de 'Mbulu Le Parfum de Yasi (Les Héritiers du Vanua T1)_Guillaume Costille  _.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-4d7d63d4375c482adb46f1ffa1ec3f06
-
-## 大小(filesize)
-378.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=Musica+-+Compilation+-+The+Best+Of+Rock-+Jimy+Hendrix%2C+Acdc%2C+Beatles%2C+u2%2C+Bob+Marley%2C+Police%2C+The+Doors%2C+Eagles%2C+The+Boss%2C+The+Who+Etc+Los+Mejores+40+Temas.zip)
+# Musica - Compilation - The Best Of Rock- Jimy Hendrix Acdc Beatles u2 Bob Marley Police The Doors Eagles The Boss The Who Etc Los Mejores 40 Temas
 
-## 下载密码(download password)
-1866
+- 语言：english
+- 格式：ZIP
+- 大小：167.8 MB
 
-## 名称(book name)
-Musica - Compilation - The Best Of Rock- Jimy Hendrix, Acdc, Beatles, u2, Bob Marley, Police, The Doors, Eagles, The Boss, The Who Etc Los Mejores 40 Temas.zip.zip
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-167.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

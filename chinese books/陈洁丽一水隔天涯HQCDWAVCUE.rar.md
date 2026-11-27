@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%99%88%E6%B4%81%E4%B8%BD+%E4%B8%80%E6%B0%B4%E9%9A%94%E5%A4%A9%E6%B6%AFHQCD+WAV+CUE.rar)
+# 陈洁丽 一水隔天涯HQCD WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：387.6 MB
 
-## 名称(book name)
-陈洁丽 一水隔天涯HQCD WAV CUE.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-387.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

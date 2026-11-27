@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=8356%E3%80%81_polish_Obiecaj+mi_Coben+Harlan_.fb2)
+# polish Obiecaj mi Coben Harlan
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：148.7 MB
+- MD5：72ec1af8a76e98219a50f45cf6c113ee
 
-## 名称(book name)
-8356、_polish_Obiecaj mi_Coben Harlan_.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-72ec1af8a76e98219a50f45cf6c113ee
-
-## 大小(filesize)
-148.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

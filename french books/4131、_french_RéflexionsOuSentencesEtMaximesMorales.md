@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=4131%E3%80%81_french_R%C3%A9flexions+Ou+Sentences+Et+Maximes+Morales_Rochefoucauld+Fran_ois+de+La_.fb2)
+# french Réflexions Ou Sentences Et Maximes Morales Rochefoucauld Fran ois de La
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：404.9 KB
+- MD5：6ee063be808407f5316248263226aee4
 
-## 名称(book name)
-4131、_french_Réflexions Ou Sentences Et Maximes Morales_Rochefoucauld Fran_ois de La_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-6ee063be808407f5316248263226aee4
-
-## 大小(filesize)
-404.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

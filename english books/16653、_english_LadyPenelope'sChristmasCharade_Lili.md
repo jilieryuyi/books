@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=16653%E3%80%81_english_Lady+Penelope%27s+Christmas+Charade_Lilia+Birney_.mobi)
+# english Lady Penelope's Christmas Charade Lilia Birney
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：307.3 KB
+- MD5：bb8ef2c62983daefcdfc57beec996482
 
-## 名称(book name)
-16653、_english_Lady Penelope's Christmas Charade_Lilia Birney_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-bb8ef2c62983daefcdfc57beec996482
-
-## 大小(filesize)
-307.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

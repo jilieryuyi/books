@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=UG_NX_9.0%E5%85%A5%E9%97%A8_%E8%BF%9B%E9%98%B6_%E7%B2%BE%E9%80%9A.pdf)
+# UG NX 9.0入门 进阶 精通
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：28.1 MB
 
-## 名称(book name)
-UG_NX_9.0入门_进阶_精通.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-28.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

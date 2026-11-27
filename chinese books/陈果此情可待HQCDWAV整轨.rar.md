@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%99%88%E6%9E%9C+%E6%AD%A4%E6%83%85%E5%8F%AF%E5%BE%85HQCD+WAV%E6%95%B4%E8%BD%A8+.rar)
+# 陈果 此情可待HQCD WAV整轨
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：376.8 MB
 
-## 名称(book name)
-陈果 此情可待HQCD WAV整轨 .rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-376.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

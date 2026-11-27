@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14405%E3%80%81_english_Red+Roses+Mean+Love_Jacquie+D%27Alessandro_.mobi)
+# english Red Roses Mean Love Jacquie D'Alessandro
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：504 KB
+- MD5：38df73c0f589dfebc1f1f1be5080b7fc
 
-## 名称(book name)
-14405、_english_Red Roses Mean Love_Jacquie D'Alessandro_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-38df73c0f589dfebc1f1f1be5080b7fc
-
-## 大小(filesize)
-504 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

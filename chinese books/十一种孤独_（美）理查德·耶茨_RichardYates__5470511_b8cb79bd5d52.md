@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%8D%81%E4%B8%80%E7%A7%8D%E5%AD%A4%E7%8B%AC_%EF%BC%88%E7%BE%8E%EF%BC%89%E7%90%86%E6%9F%A5%E5%BE%B7%C2%B7%E8%80%B6%E8%8C%A8_Richard+Yates__5470511_b8cb79bd5d52bb1783388e71575796ff.epub)
+# 十一种孤独 （美）理查德·耶茨 Richard Yates 5470511 b8cb79bd5d52bb1783388e71575796ff
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：149.3 KB
 
-## 名称(book name)
-十一种孤独_（美）理查德·耶茨_Richard Yates__5470511_b8cb79bd5d52bb1783388e71575796ff.epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-149.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

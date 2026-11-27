@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2110%E3%80%81_english_Lord+of+the+Privateers_Stephanie+Laurens_MIRA.mobi)
+# english Lord of the Privateers Stephanie Laurens MIRA
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：981.9 KB
+- MD5：302e8f37bf4356f45c08784f60e0acd8
 
-## 名称(book name)
-2110、_english_Lord of the Privateers_Stephanie Laurens_MIRA.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-302e8f37bf4356f45c08784f60e0acd8
-
-## 大小(filesize)
-981.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

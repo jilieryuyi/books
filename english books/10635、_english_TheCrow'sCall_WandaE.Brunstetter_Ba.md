@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10635%E3%80%81_english_The+Crow%27s+Call_Wanda+E.+Brunstetter+_Barbour+Publishing%2C+Inc..epub)
+# english The Crow's Call Wanda E. Brunstetter Barbour Publishing Inc
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：795.2 KB
+- MD5：cbebade492b2cecb6023e72425d203ad
 
-## 名称(book name)
-10635、_english_The Crow's Call_Wanda E. Brunstetter _Barbour Publishing, Inc..epub.epub
-
-## 语言(language)
-english
-
-## MD5
-cbebade492b2cecb6023e72425d203ad
-
-## 大小(filesize)
-795.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

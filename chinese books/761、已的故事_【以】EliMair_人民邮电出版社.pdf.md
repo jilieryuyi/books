@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=761%E3%80%81%E5%B7%B2%E7%9A%84%E6%95%85%E4%BA%8B_%E3%80%90%E4%BB%A5%E3%80%91Eli+Mair_%E4%BA%BA%E6%B0%91%E9%82%AE%E7%94%B5%E5%87%BA%E7%89%88%E7%A4%BE.pdf)
+# 已的故事 以 Eli Mair 人民邮电出版社
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：14.2 MB
 
-## 名称(book name)
-761、已的故事_【以】Eli Mair_人民邮电出版社.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-14.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

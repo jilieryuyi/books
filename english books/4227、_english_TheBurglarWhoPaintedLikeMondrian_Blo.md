@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=4227%E3%80%81_english_The+Burglar+Who+Painted+Like+Mondrian_Block+Lawrence_.fb2)
+# english The Burglar Who Painted Like Mondrian Block Lawrence
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：338.5 KB
+- MD5：5c47b073878e9506dbba3f4ded1b7bfc
 
-## 名称(book name)
-4227、_english_The Burglar Who Painted Like Mondrian_Block Lawrence_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-5c47b073878e9506dbba3f4ded1b7bfc
-
-## 大小(filesize)
-338.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

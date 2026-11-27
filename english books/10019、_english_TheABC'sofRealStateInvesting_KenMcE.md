@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10019%E3%80%81_english_The+ABC%27s+of+Real+State+Investing_Ken+McElroy_RDA+Press.pdf)
+# english The ABC's of Real State Investing Ken McElroy RDA Press
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：2.5 MB
+- MD5：b1a9fcb5b4789ae358dc025d2a68b2e6
 
-## 名称(book name)
-10019、_english_The ABC's of Real State Investing_Ken McElroy_RDA Press.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-b1a9fcb5b4789ae358dc025d2a68b2e6
-
-## 大小(filesize)
-2.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

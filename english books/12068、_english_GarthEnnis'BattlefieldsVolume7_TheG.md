@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12068%E3%80%81_english_Garth+Ennis%27+Battlefields+Volume+7_+The+Green+Fields+Beyond_Garth+Ennis_.pdf)
+# english Garth Ennis' Battlefields Volume 7 The Green Fields Beyond Garth Ennis
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：286 MB
+- MD5：a1aa12636359c9556d6583358d896695
 
-## 名称(book name)
-12068、_english_Garth Ennis' Battlefields Volume 7_ The Green Fields Beyond_Garth Ennis_.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-a1aa12636359c9556d6583358d896695
-
-## 大小(filesize)
-286 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

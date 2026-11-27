@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%5BAPE%5D%5B%E6%91%87%E6%BB%9A%5D1997_04-PLAY+BACK+%E8%87%AA%E5%85%B8+%E5%AD%97%E5%85%B8.rar)
+# 1997 04-PLAY BACK 自典 字典
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：RAR
+- 大小：780.2 MB
 
-## 名称(book name)
-[APE][摇滚]1997_04-PLAY BACK 自典 字典.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-780.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

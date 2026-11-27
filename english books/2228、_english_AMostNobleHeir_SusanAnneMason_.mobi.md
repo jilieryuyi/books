@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2228%E3%80%81_english_A+Most+Noble+Heir_Susan+Anne+Mason_.mobi)
+# english A Most Noble Heir Susan Anne Mason
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：1.1 MB
+- MD5：a26a5718c883b122507df6e4a67ef988
 
-## 名称(book name)
-2228、_english_A Most Noble Heir_Susan Anne Mason_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-a26a5718c883b122507df6e4a67ef988
-
-## 大小(filesize)
-1.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

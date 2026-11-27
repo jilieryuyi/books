@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=13049%E3%80%81_french_The+Beast+-+Le+baiser+d%27une+rose+enflamm%C3%A9e_Armelle+Hanotte+%5BHanotte%2C+Armelle%5D_So+Romance.epub)
+# french The Beast - Le baiser d'une rose enflammée Armelle Hanotte So Romance
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：604.1 KB
+- MD5：8c511e8146a6c9fd9610db22fbe2edb7
 
-## 名称(book name)
-13049、_french_The Beast - Le baiser d'une rose enflammée_Armelle Hanotte [Hanotte, Armelle]_So Romance.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-8c511e8146a6c9fd9610db22fbe2edb7
-
-## 大小(filesize)
-604.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

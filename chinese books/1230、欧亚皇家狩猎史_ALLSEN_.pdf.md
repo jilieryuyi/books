@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1230%E3%80%81%E6%AC%A7%E4%BA%9A%E7%9A%87%E5%AE%B6%E7%8B%A9%E7%8C%8E%E5%8F%B2_ALLSEN_.pdf)
+# 欧亚皇家狩猎史 ALLSEN
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：7.5 MB
 
-## 名称(book name)
-1230、欧亚皇家狩猎史_ALLSEN_.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-7.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

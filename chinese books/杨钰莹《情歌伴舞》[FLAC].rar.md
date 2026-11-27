@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%9D%A8%E9%92%B0%E8%8E%B9%E3%80%8A%E6%83%85%E6%AD%8C%E4%BC%B4%E8%88%9E%E3%80%8B%5BFLAC%5D.rar)
+# 情歌伴舞
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：2.5 MB
 
-## 名称(book name)
-杨钰莹《情歌伴舞》[FLAC].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

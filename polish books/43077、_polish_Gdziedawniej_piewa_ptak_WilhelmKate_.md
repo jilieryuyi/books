@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=43077%E3%80%81_polish_Gdzie+dawniej+_piewa_+ptak_Wilhelm+Kate__.fb2)
+# polish Gdzie dawniej piewa ptak Wilhelm Kate
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：340 KB
 
-## 名称(book name)
-43077、_polish_Gdzie dawniej _piewa_ ptak_Wilhelm Kate__.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-
-
-## 大小(filesize)
-340 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

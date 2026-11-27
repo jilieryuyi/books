@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2051%E3%80%81_english_Latharn%27s+Destiny_Stella+Knight_.mobi)
+# english Latharn's Destiny Stella Knight
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：354.3 KB
+- MD5：cf66de45bb191b76f5b5975b5942d343
 
-## 名称(book name)
-2051、_english_Latharn's Destiny_Stella Knight_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-cf66de45bb191b76f5b5975b5942d343
-
-## 大小(filesize)
-354.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

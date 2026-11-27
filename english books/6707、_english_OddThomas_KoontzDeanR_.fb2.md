@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=6707%E3%80%81_english_Odd+Thomas_Koontz+Dean+R_.fb2)
+# english Odd Thomas Koontz Dean R
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：843.6 KB
+- MD5：5569f5ebc9c139166c0e111e6d718748
 
-## 名称(book name)
-6707、_english_Odd Thomas_Koontz Dean R_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-5569f5ebc9c139166c0e111e6d718748
-
-## 大小(filesize)
-843.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%94%84%E5%A6%AE%E3%80%8A%E9%87%91%E9%BC%8E%E5%A5%96%E7%B3%BB%E5%88%97II+2CD1%E3%80%8B%E6%B5%B7%E5%B1%B1%E5%94%B1%E7%89%87%5BWAV%2BCUE%5D.rar)
+# 金鼎奖系列II 2CD1
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：317.6 MB
 
-## 名称(book name)
-甄妮《金鼎奖系列II 2CD1》海山唱片[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-317.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

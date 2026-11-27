@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7101%E3%80%81__Gillett%27s+magic+cook+book_Gillett%2C+Egbert+W_.pdf)
+# Gillett's magic cook book Gillett Egbert W
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：12.7 MB
+- MD5：357ee9877aa0e82c2d7aab5c3c284b7e
 
-## 名称(book name)
-7101、__Gillett's magic cook book_Gillett, Egbert W_.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-357ee9877aa0e82c2d7aab5c3c284b7e
-
-## 大小(filesize)
-12.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

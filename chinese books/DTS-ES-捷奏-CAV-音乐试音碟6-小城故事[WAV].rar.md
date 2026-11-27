@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-ES-%E6%8D%B7%E5%A5%8F-CAV-%E9%9F%B3%E4%B9%90%E8%AF%95%E9%9F%B3%E7%A2%9F6-%E5%B0%8F%E5%9F%8E%E6%95%85%E4%BA%8B%5BWAV%5D.rar)
+# DTS-ES-捷奏-CAV-音乐试音碟6-小城故事
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：416.8 MB
 
-## 名称(book name)
-DTS-ES-捷奏-CAV-音乐试音碟6-小城故事[WAV].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-416.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

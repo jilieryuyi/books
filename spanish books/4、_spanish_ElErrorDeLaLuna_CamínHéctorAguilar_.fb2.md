@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4%E3%80%81_spanish_El+Error+De+La+Luna_Cam%C3%ADn+H%C3%A9ctor+Aguilar_.fb2)
+# spanish ElErrorDeLaLuna CamínHéctorAguilar
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：FB2
+- 大小：609.2 KB
 
-## 名称(book name)
-4、_spanish_El Error De La Luna_Camín Héctor Aguilar_.fb2.fb2
-
-## 语言(language)
-spanish
-
-## MD5
-3037be0619d77428b459db1bcbb66c56
-
-## 大小(filesize)
-609.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

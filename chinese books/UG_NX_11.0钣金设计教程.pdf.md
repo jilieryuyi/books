@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=UG_NX_11.0%E9%92%A3%E9%87%91%E8%AE%BE%E8%AE%A1%E6%95%99%E7%A8%8B.pdf)
+# UG NX 11.0钣金设计教程
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：14.4 MB
 
-## 名称(book name)
-UG_NX_11.0钣金设计教程.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-14.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

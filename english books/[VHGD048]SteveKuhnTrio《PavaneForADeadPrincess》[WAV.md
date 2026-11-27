@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%5BVHGD048%5D+Steve+Kuhn+Trio%E3%80%8APavane+For+A+Dead+Princess%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# Pavane For A Dead Princess
 
-## 下载密码(download password)
-1866
+- 语言：english
+- 格式：RAR
+- 大小：518.4 MB
 
-## 名称(book name)
-[VHGD048] Steve Kuhn Trio《Pavane For A Dead Princess》[WAV+CUE].rar.rar
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-518.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

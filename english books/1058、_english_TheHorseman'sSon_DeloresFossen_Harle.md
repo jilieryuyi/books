@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1058%E3%80%81_english_The+Horseman%27s+Son_Delores+Fossen_Harlequin.pdf)
+# english The Horseman's Son Delores Fossen Harlequin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：872.1 KB
+- MD5：e5ea7c2830f93fbd785c69cafe3d1af3
 
-## 名称(book name)
-1058、_english_The Horseman's Son_Delores Fossen_Harlequin.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-e5ea7c2830f93fbd785c69cafe3d1af3
-
-## 大小(filesize)
-872.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

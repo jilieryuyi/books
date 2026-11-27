@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12113%E3%80%81_english_To+Love+a+Wicked+Lord_Edith+Layton_.mobi)
+# english To Love a Wicked Lord Edith Layton
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：348.3 KB
+- MD5：5e43fdf8385adf438fec0b8f8ffd048b
 
-## 名称(book name)
-12113、_english_To Love a Wicked Lord_Edith Layton_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-5e43fdf8385adf438fec0b8f8ffd048b
-
-## 大小(filesize)
-348.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7607%E3%80%81_english_A+Lady%27s+Lesson+in+Seduction_Barbara+Monajem_.mobi)
+# english A Lady's Lesson in Seduction Barbara Monajem
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：233.5 KB
+- MD5：cd02612ac45ed01e732286eb1ca9d341
 
-## 名称(book name)
-7607、_english_A Lady's Lesson in Seduction_Barbara Monajem_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-cd02612ac45ed01e732286eb1ca9d341
-
-## 大小(filesize)
-233.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

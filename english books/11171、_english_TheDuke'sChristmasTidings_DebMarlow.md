@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11171%E3%80%81_english_The+Duke%27s+Christmas+Tidings_Deb+Marlowe%2C+Jerrica+Knight-Catania%2C+Marie+Higgins_.mobi)
+# english The Duke's Christmas Tidings Deb Marlowe Jerrica Knight-Catania Marie Higgins
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：1.2 MB
+- MD5：a46f8a12ef1c1e7a038d58b37fde1a3c
 
-## 名称(book name)
-11171、_english_The Duke's Christmas Tidings_Deb Marlowe, Jerrica Knight-Catania, Marie Higgins_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-a46f8a12ef1c1e7a038d58b37fde1a3c
-
-## 大小(filesize)
-1.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

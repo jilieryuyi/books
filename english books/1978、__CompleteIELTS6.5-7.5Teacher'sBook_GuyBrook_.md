@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1978%E3%80%81__Complete+IELTS+6.5-7.5+Teacher%27s+Book_Guy+Brook_.pdf)
+# Complete IELTS 6.5-7.5 Teacher's Book Guy Brook
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：14.4 MB
+- MD5：8c7c7d038b031bf04fabdaf4a910edd6
 
-## 名称(book name)
-1978、__Complete IELTS 6.5-7.5 Teacher's Book_Guy Brook_.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-8c7c7d038b031bf04fabdaf4a910edd6
-
-## 大小(filesize)
-14.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

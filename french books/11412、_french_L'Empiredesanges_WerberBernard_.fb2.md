@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11412%E3%80%81_french_L%27Empire+des+anges_Werber+Bernard_.fb2)
+# french L'Empire des anges Werber Bernard
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：500.5 KB
+- MD5：c45f477714375c9547747f9d691a6fff
 
-## 名称(book name)
-11412、_french_L'Empire des anges_Werber Bernard_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-c45f477714375c9547747f9d691a6fff
-
-## 大小(filesize)
-500.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

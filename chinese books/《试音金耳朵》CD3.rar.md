@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E3%80%8A%E8%AF%95%E9%9F%B3%E9%87%91%E8%80%B3%E6%9C%B5%E3%80%8BCD3.rar)
+# 试音金耳朵
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：418 MB
 
-## 名称(book name)
-《试音金耳朵》CD3.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-418 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

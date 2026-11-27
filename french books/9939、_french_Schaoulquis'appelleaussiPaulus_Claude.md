@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9939%E3%80%81_french_Schaoul+qui+s%27appelle+aussi+Paulus_Claude+Tresmontant_O.E.I.L..epub)
+# french Schaoul qui s'appelle aussi Paulus Claude Tresmontant O.E.I.L
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：603.5 KB
+- MD5：11c932a6872e05948a633fb8a05b47b0
 
-## 名称(book name)
-9939、_french_Schaoul qui s'appelle aussi Paulus_Claude Tresmontant_O.E.I.L..epub.epub
-
-## 语言(language)
-french
-
-## MD5
-11c932a6872e05948a633fb8a05b47b0
-
-## 大小(filesize)
-603.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

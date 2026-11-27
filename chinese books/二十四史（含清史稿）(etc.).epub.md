@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E4%BA%8C%E5%8D%81%E5%9B%9B%E5%8F%B2%EF%BC%88%E5%90%AB%E6%B8%85%E5%8F%B2%E7%A8%BF%EF%BC%89+%28+etc.%29.epub)
+# 二十四史（含清史稿）
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：EPUB
+- 大小：42.1 MB
 
-## 名称(book name)
-二十四史（含清史稿） ( etc.).epub.epub
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-42.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

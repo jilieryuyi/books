@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7680%E3%80%81_english_The+Runaway+Heiress_Brenda+Hiatt_.mobi)
+# english The Runaway Heiress Brenda Hiatt
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：462.1 KB
+- MD5：325f38fe5b6dbec17f1cde20cee83e3b
 
-## 名称(book name)
-7680、_english_The Runaway Heiress_Brenda Hiatt_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-325f38fe5b6dbec17f1cde20cee83e3b
-
-## 大小(filesize)
-462.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

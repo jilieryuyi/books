@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2476%E3%80%81_english_A+Gentleman%27s+Guide+to+Save+a+Lady_Tanya+Wilde_.mobi)
+# english A Gentleman's Guide to Save a Lady Tanya Wilde
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：390 KB
+- MD5：02f430dfff87cd6aaf2a73cbc567c1eb
 
-## 名称(book name)
-2476、_english_A Gentleman's Guide to Save a Lady_Tanya Wilde_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-02f430dfff87cd6aaf2a73cbc567c1eb
-
-## 大小(filesize)
-390 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

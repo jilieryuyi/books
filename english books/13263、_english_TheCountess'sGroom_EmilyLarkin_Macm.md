@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=13263%E3%80%81_english_The+Countess%27s+Groom_Emily+Larkin_Macmillan.mobi)
+# english The Countess's Groom Emily Larkin Macmillan
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：293.6 KB
+- MD5：752b57d4f44378b725bbbf492c79ff32
 
-## 名称(book name)
-13263、_english_The Countess's Groom_Emily Larkin_Macmillan.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-752b57d4f44378b725bbbf492c79ff32
-
-## 大小(filesize)
-293.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

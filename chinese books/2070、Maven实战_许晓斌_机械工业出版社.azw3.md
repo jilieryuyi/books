@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2070%E3%80%81Maven%E5%AE%9E%E6%88%98_%E8%AE%B8%E6%99%93%E6%96%8C_%E6%9C%BA%E6%A2%B0%E5%B7%A5%E4%B8%9A%E5%87%BA%E7%89%88%E7%A4%BE.azw3)
+# Maven实战 许晓斌 机械工业出版社
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：AZW3
+- 大小：8.6 MB
 
-## 名称(book name)
-2070、Maven实战_许晓斌_机械工业出版社.azw3.azw3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-8.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

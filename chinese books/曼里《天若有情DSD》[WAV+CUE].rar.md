@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E6%9B%BC%E9%87%8C%E3%80%8A%E5%A4%A9%E8%8B%A5%E6%9C%89%E6%83%85+DSD%E3%80%8B%5BWAV%2BCUE%5D.rar)
+# 天若有情 DSD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：419.4 MB
 
-## 名称(book name)
-曼里《天若有情 DSD》[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-419.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

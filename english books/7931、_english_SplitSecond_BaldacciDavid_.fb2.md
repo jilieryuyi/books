@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7931%E3%80%81_english_Split+Second_Baldacci+David_.fb2)
+# english Split Second Baldacci David
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：42.7 MB
+- MD5：115ceb0c78bd6446cebcdc00b3a4b737
 
-## 名称(book name)
-7931、_english_Split Second_Baldacci David_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-115ceb0c78bd6446cebcdc00b3a4b737
-
-## 大小(filesize)
-42.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

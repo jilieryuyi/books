@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%8D%AB%E5%85%B0+-+Love+And+Other+Things%5BWAV%2BCUE%5D.rar)
+# 卫兰 - Love And Other Things
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：224.7 MB
 
-## 名称(book name)
-卫兰 - Love And Other Things[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-224.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

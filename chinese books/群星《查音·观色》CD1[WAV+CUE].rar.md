@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%BE%A4%E6%98%9F%E3%80%8A%E6%9F%A5%E9%9F%B3%C2%B7%E8%A7%82%E8%89%B2%E3%80%8BCD1%5BWAV%2BCUE%5D.rar)
+# 查音·观色
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：512.2 MB
 
-## 名称(book name)
-群星《查音·观色》CD1[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-512.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

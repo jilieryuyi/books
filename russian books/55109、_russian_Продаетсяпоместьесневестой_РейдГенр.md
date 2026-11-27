@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=55109%E3%80%81_russian_%D0%9F%D1%80%D0%BE%D0%B4%D0%B0%D0%B5%D1%82%D1%81%D1%8F+%D0%BF%D0%BE%D0%BC%D0%B5%D1%81%D1%82%D1%8C%D0%B5+%D1%81+%D0%BD%D0%B5%D0%B2%D0%B5%D1%81%D1%82%D0%BE%D0%B9_%D0%A0%D0%B5%D0%B9%D0%B4+%D0%93%D0%B5%D0%BD%D1%80%D0%B8%D0%B5%D1%82%D1%82%D0%B0_.fb2)
+# Продается поместье с невестой
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：126.5 KB
 
-## 名称(book name)
-55109、_russian_Продается поместье с невестой_Рейд Генриетта_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-126.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

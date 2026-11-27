@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-%E3%82%A6%E3%83%83%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8A%E3%83%B3%E3%83%81%E3%83%A3%E3%83%B3%E3%81%AE%E3%82%84%E3%82%8B%E3%81%AA%E3%82%89%E3%82%84%E3%82%89%E3%81%AD%E3%81%B0.avi)
+# beyond-ウッチャンナンチャンのやるならやらねば.avi.avi
 
-## 下载密码(download password)
-1411
+- 语言：japanese
+- 格式：未知
+- 大小：4.7 MB
 
-## 名称(book name)
-beyond-ウッチャンナンチャンのやるならやらねば.avi.avi
-
-## 语言(language)
-japanese
-
-## MD5
-
-
-## 大小(filesize)
-4.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

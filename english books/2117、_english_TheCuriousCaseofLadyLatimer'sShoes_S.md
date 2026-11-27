@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2117%E3%80%81_english_The+Curious+Case+of+Lady+Latimer%27s+Shoes_Stephanie+Laurens_Savdek+Management+Pty+Ltd.mobi)
+# english The Curious Case of Lady Latimer's Shoes Stephanie Laurens Savdek Management Pty Ltd
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：423.9 KB
+- MD5：82ff4f83a97d8b9b0d45760cdcfa2a29
 
-## 名称(book name)
-2117、_english_The Curious Case of Lady Latimer's Shoes_Stephanie Laurens_Savdek Management Pty Ltd.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-82ff4f83a97d8b9b0d45760cdcfa2a29
-
-## 大小(filesize)
-423.9 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

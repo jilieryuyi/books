@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E6%9C%80%E7%BE%8E%E5%9B%BD%E8%AF%AD%E6%83%85%E6%AD%8C%E5%AF%B9%E5%94%B1%28%E9%BB%91%E8%83%B6CD%29+2CD.rar)
+# 最美国语情歌对唱 2CD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：2.5 MB
 
-## 名称(book name)
-最美国语情歌对唱(黑胶CD) 2CD.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-2.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

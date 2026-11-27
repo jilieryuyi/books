@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8559%E3%80%81_english_The+Case+of+the+Parker%27s_Michael+Gerald+_.epub)
+# english The Case of the Parker's Michael Gerald
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：109 KB
+- MD5：f11c320d48ee0c195e7c74a27ad82c25
 
-## 名称(book name)
-8559、_english_The Case of the Parker's_Michael Gerald _.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-f11c320d48ee0c195e7c74a27ad82c25
-
-## 大小(filesize)
-109 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

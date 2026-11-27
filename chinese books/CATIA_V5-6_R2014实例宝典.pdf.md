@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=CATIA_V5-6_R2014%E5%AE%9E%E4%BE%8B%E5%AE%9D%E5%85%B8.pdf)
+# CATIA V5-6 R2014实例宝典
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：19.2 MB
 
-## 名称(book name)
-CATIA_V5-6_R2014实例宝典.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-19.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

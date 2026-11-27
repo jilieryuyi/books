@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11231%E3%80%81_french_Le+vacarme+du+papillon_Eric+Chavet_l%27Atelier+Mos%C3%A9su.epub)
+# french Le vacarme du papillon Eric Chavet l'Atelier Mosésu
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：596.5 KB
+- MD5：ff368d527d6788102fd54d565cdae00d
 
-## 名称(book name)
-11231、_french_Le vacarme du papillon_Eric Chavet_l'Atelier Mosésu.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-ff368d527d6788102fd54d565cdae00d
-
-## 大小(filesize)
-596.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12590%E3%80%81__The+New+Normal%3B+Shaping+Nigeria%27s+Post+COVID-19+Realities_Adedeji+Adewumi_.pdf)
+# The New Normal; Shaping Nigeria's Post COVID-19 Realities Adedeji Adewumi
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：5 MB
+- MD5：e4ec8f7623f990cc061907be8d660ac3
 
-## 名称(book name)
-12590、__The New Normal; Shaping Nigeria's Post COVID-19 Realities_Adedeji Adewumi_.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-e4ec8f7623f990cc061907be8d660ac3
-
-## 大小(filesize)
-5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=6252%E3%80%81_russian_Z%D0%B2%D1%83%D0%BA%D0%B8+%D0%92%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8_%D0%A5%D0%B0%D1%80%D0%B8%D0%BD+%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9_.fb2)
+# Zвуки Времени
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：12.5 MB
+- MD5：42df824da93dd4595a1caf617b021b42
 
-## 名称(book name)
-6252、_russian_Zвуки Времени_Харин Евгений_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-42df824da93dd4595a1caf617b021b42
-
-## 大小(filesize)
-12.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

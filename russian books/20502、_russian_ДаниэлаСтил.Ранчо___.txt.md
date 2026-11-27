@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=20502%E3%80%81_russian_%D0%94%D0%B0%D0%BD%D0%B8%D1%8D%D0%BB%D0%B0+%D0%A1%D1%82%D0%B8%D0%BB.+%D0%A0%D0%B0%D0%BD%D1%87%D0%BE+___.txt)
+# Даниэла Стил. Ранчо
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：TXT
+- 大小：1.3 MB
 
-## 名称(book name)
-20502、_russian_Даниэла Стил. Ранчо ___.txt.txt
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-1.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

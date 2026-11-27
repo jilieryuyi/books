@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16246%E3%80%81_french_On+s%27y+fera_Pirz_d%2C+Zoy_+%5BPirz_d%2C+Zoy_%5D__DITIONS+ZULMA.epub)
+# french On s'y fera Pirz d Zoy DITIONS ZULMA
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：493.6 KB
+- MD5：5921be61f7f50cd555a894642bd4f0da
 
-## 名称(book name)
-16246、_french_On s'y fera_Pirz_d, Zoy_ [Pirz_d, Zoy_]__DITIONS ZULMA.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-5921be61f7f50cd555a894642bd4f0da
-
-## 大小(filesize)
-493.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

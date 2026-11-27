@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11805%E3%80%81_spanish_Manual+de+tallares+y+laboratorio+de+biolog%C3%ADa_T.E.+Barsallo+%26+D.F.+Cabrera+%26+L.E.+Ferrer_.pdf)
+# spanish Manualdetallaresylaboratoriodebiolo
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：PDF
+- 大小：2.8 MB
 
-## 名称(book name)
-11805、_spanish_Manual de tallares y laboratorio de biología_T.E. Barsallo & D.F. Cabrera & L.E. Ferrer_.pdf.pdf
-
-## 语言(language)
-spanish
-
-## MD5
-8d89134a2b32de8023a3c1b7acd20294
-
-## 大小(filesize)
-2.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

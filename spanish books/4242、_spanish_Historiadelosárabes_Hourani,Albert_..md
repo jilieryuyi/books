@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4242%E3%80%81_spanish_Historia+de+los+%C3%A1rabes_Hourani%2C+Albert_.pdf)
+# spanish Historiadelosárabes Hourani Albert
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：PDF
+- 大小：15 MB
 
-## 名称(book name)
-4242、_spanish_Historia de los árabes_Hourani, Albert_.pdf.pdf
-
-## 语言(language)
-spanish
-
-## MD5
-3720bb862872944ad713b1137cca65ca
-
-## 大小(filesize)
-15 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

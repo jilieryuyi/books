@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%99%88%E7%99%BE%E5%BC%BA%E3%80%8A%E6%9E%81%E5%93%81%E5%8E%9F%E9%9F%B302%E3%80%8BLP+24-96%5BWAV%2BCUE%5D.rar)
+# 极品原音02
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：874.9 MB
 
-## 名称(book name)
-陈百强《极品原音02》LP 24-96[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-874.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

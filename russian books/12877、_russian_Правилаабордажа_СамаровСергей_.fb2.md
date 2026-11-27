@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12877%E3%80%81_russian_%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0+%D0%B0%D0%B1%D0%BE%D1%80%D0%B4%D0%B0%D0%B6%D0%B0_%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%BE%D0%B2+%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_.fb2)
+# Правила абордажа
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：1.9 MB
+- MD5：4f5336c23fcf92ef6b6f4e9c22539745
 
-## 名称(book name)
-12877、_russian_Правила абордажа_Самаров Сергей_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-4f5336c23fcf92ef6b6f4e9c22539745
-
-## 大小(filesize)
-1.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

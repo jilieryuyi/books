@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14730%E3%80%81_english_Lady+Isabella%27s+Scandalous+Marriage_Jennifer+Ashley+%5BAshley%2C+Jennifer%5D_Berkley.mobi)
+# english Lady Isabella's Scandalous Marriage Jennifer Ashley Berkley
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：376 KB
+- MD5：5a654cea103a9e9e4c631142f58941eb
 
-## 名称(book name)
-14730、_english_Lady Isabella's Scandalous Marriage_Jennifer Ashley [Ashley, Jennifer]_Berkley.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-5a654cea103a9e9e4c631142f58941eb
-
-## 大小(filesize)
-376 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

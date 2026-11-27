@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=5703%E3%80%81_english_Blood+Sins_Hooper+Kay_.fb2)
+# english Blood Sins Hooper Kay
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：1.7 MB
+- MD5：0649b6a3a298bc9157e95ed6743fb431
 
-## 名称(book name)
-5703、_english_Blood Sins_Hooper Kay_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-0649b6a3a298bc9157e95ed6743fb431
-
-## 大小(filesize)
-1.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

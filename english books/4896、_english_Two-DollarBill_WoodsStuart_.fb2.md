@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=4896%E3%80%81_english_Two-Dollar+Bill_Woods+Stuart_.fb2)
+# english Two-Dollar Bill Woods Stuart
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：110.2 KB
+- MD5：4e26875e434aca7fcc73bec838321140
 
-## 名称(book name)
-4896、_english_Two-Dollar Bill_Woods Stuart_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-4e26875e434aca7fcc73bec838321140
-
-## 大小(filesize)
-110.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

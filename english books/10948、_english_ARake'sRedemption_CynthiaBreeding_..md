@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10948%E3%80%81_english_A+Rake%27s+Redemption_Cynthia+Breeding_.mobi)
+# english A Rake's Redemption Cynthia Breeding
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：749.3 KB
+- MD5：8e4eaec4883c64850e641966b71e1ce2
 
-## 名称(book name)
-10948、_english_A Rake's Redemption_Cynthia Breeding_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-8e4eaec4883c64850e641966b71e1ce2
-
-## 大小(filesize)
-749.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8136%E3%80%81_english_Alfred%27s+Premier+Piano+Course++Level+6+-+Performance_Dennis+Alexander%2C+Gayle+Kowalchyk%2C+E.+L.+Lancaster%2C+Victoria+McArthur%2C+Martha+Mier_Alfred+Music+Publishing.pdf)
+# english Alfred's Premier Piano Course Level 6 - Performance Dennis Alexander Gayle Kowalchyk E. L. Lancaster Victoria McArthur Martha Mier Alfred Music Publishing
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：5.6 MB
+- MD5：01c86bca2277b829f08638eec0f0ec64
 
-## 名称(book name)
-8136、_english_Alfred's Premier Piano Course  Level 6 - Performance_Dennis Alexander, Gayle Kowalchyk, E. L. Lancaster, Victoria McArthur, Martha Mier_Alfred Music Publishing.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-01c86bca2277b829f08638eec0f0ec64
-
-## 大小(filesize)
-5.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

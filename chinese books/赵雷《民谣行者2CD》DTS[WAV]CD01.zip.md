@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E8%B5%B5%E9%9B%B7%E3%80%8A%E6%B0%91%E8%B0%A3%E8%A1%8C%E8%80%85+2CD%E3%80%8BDTS%5BWAV%5DCD01.zip)
+# 民谣行者 2CD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：666.9 MB
 
-## 名称(book name)
-赵雷《民谣行者 2CD》DTS[WAV]CD01.zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-666.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

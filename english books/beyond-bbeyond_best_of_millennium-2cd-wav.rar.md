@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-bbeyond_best_of_millennium-2cd-wav.rar)
+# beyond-bbeyond best of millennium-2cd-wav
 
-## 下载密码(download password)
-1411
+- 语言：english
+- 格式：RAR
+- 大小：1.1 GB
 
-## 名称(book name)
-beyond-bbeyond_best_of_millennium-2cd-wav.rar.rar
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-1.1 GB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

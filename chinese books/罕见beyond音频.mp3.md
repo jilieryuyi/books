@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E7%BD%95%E8%A7%81beyond%E9%9F%B3%E9%A2%91.mp3)
+# 罕见beyond音频.mp3.mp3
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：MP3
+- 大小：99.6 MB
 
-## 名称(book name)
-罕见beyond音频.mp3.mp3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-99.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

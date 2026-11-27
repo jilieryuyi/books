@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1970%E3%80%81Android%E4%BB%8E%E5%85%A5%E9%97%A8%E5%88%B0%E7%B2%BE%E9%80%9A_%E6%98%8E%E6%97%A5%E7%A7%91%E6%8A%80_.azw3)
+# Android从入门到精通 明日科技
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：AZW3
+- 大小：22.7 MB
 
-## 名称(book name)
-1970、Android从入门到精通_明日科技_.azw3.azw3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-22.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2070%E3%80%81_english_All+About+Passion_Stephanie+Laurens_.mobi)
+# english All About Passion Stephanie Laurens
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：491.4 KB
+- MD5：fd084cc0b94355082d2d051a415be1ca
 
-## 名称(book name)
-2070、_english_All About Passion_Stephanie Laurens_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-fd084cc0b94355082d2d051a415be1ca
-
-## 大小(filesize)
-491.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

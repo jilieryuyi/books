@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=14416%E3%80%81_english_The+Groom%27s+Gamble_Jade+Lee_Sourcebooks%2C+Inc..mobi)
+# english The Groom's Gamble Jade Lee Sourcebooks Inc
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：328 KB
+- MD5：d4dd6a371b42eaada6d7d0edffe59190
 
-## 名称(book name)
-14416、_english_The Groom's Gamble_Jade Lee_Sourcebooks, Inc..mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-d4dd6a371b42eaada6d7d0edffe59190
-
-## 大小(filesize)
-328 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

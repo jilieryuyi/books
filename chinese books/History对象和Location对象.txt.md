@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=History%E5%AF%B9%E8%B1%A1%E5%92%8CLocation%E5%AF%B9%E8%B1%A1.txt)
+# History对象和Location对象
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：TXT
+- 大小：3.2 KB
 
-## 名称(book name)
-History对象和Location对象.txt.txt
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-3.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

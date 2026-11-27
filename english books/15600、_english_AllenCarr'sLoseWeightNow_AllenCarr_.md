@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15600%E3%80%81_english_Allen+Carr%27s+Lose+Weight+Now_Allen+Carr_Arcturus+Publishing+Limited.pdf)
+# english Allen Carr's Lose Weight Now Allen Carr Arcturus Publishing Limited
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：991.4 KB
+- MD5：00fb76a496269575b0c206465b1c7d4d
 
-## 名称(book name)
-15600、_english_Allen Carr's Lose Weight Now_Allen Carr_Arcturus Publishing Limited.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-00fb76a496269575b0c206465b1c7d4d
-
-## 大小(filesize)
-991.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

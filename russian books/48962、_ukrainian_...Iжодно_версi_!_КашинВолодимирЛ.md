@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=48962%E3%80%81_ukrainian_...I+%D0%B6%D0%BE%D0%B4%D0%BD%D0%BE_+%D0%B2%D0%B5%D1%80%D1%81i_%21_%D0%9A%D0%B0%D1%88%D0%B8%D0%BD+%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B8%D0%BC%D0%B8%D1%80+%D0%9B%D0%B5%D0%BE%D0%BD_%D0%B4%D0%BE%D0%B2%D0%B8%D1%87__.fb2)
+# ukrainian ...I жодно версi ! Кашин Володимир Леон дович
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：1007.6 KB
 
-## 名称(book name)
-48962、_ukrainian_...I жодно_ версi_!_Кашин Володимир Леон_дович__.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-1007.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

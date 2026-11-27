@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%99%88%E6%85%A7%E7%90%B32004-KELLY+STYLISH+INDEX+2ND+EDITION%5B%E9%A6%99%E6%B8%AF%5D%5BWAV%E6%95%B4%E8%BD%A8%5D.rar)
+# 陈慧琳2004-KELLY STYLISH INDEX 2ND EDITION
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：443.1 MB
 
-## 名称(book name)
-陈慧琳2004-KELLY STYLISH INDEX 2ND EDITION[香港][WAV整轨].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-443.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

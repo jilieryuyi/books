@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14304%E3%80%81_english_The+Marquis%27+Game+of+Seduction_Henrietta+Harding_.mobi)
+# english The Marquis' Game of Seduction Henrietta Harding
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：670.5 KB
+- MD5：cfbf58e2c3d810d3fc5b76ebe7f41f1b
 
-## 名称(book name)
-14304、_english_The Marquis' Game of Seduction_Henrietta Harding_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-cfbf58e2c3d810d3fc5b76ebe7f41f1b
-
-## 大小(filesize)
-670.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

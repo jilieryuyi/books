@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12698%E3%80%81_english_The+Ultimate+Hitchhiker%27s+Guide+to+the+Galaxy_Douglas+Adams_Del+Rey.mobi)
+# english The Ultimate Hitchhiker's Guide to the Galaxy Douglas Adams Del Rey
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：1 MB
+- MD5：e8d862d84e6482becac0191e3241bf2d
 
-## 名称(book name)
-12698、_english_The Ultimate Hitchhiker's Guide to the Galaxy_Douglas Adams_Del Rey.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-e8d862d84e6482becac0191e3241bf2d
-
-## 大小(filesize)
-1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

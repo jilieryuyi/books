@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=14708%E3%80%81_russian_%D0%9A%D1%80%D0%B0%D1%82%D0%B5%D1%80+%D0%94%D0%B5%D1%81%D0%BF%D0%B5%D1%80%D0%B0%D0%B4%D0%BE_Deadly.+Arrow_.fb2)
+# Кратер Десперадо
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：582.8 KB
+- MD5：e2d5f6387e9af8fe35c743c88b186686
 
-## 名称(book name)
-14708、_russian_Кратер Десперадо_Deadly. Arrow_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-e2d5f6387e9af8fe35c743c88b186686
-
-## 大小(filesize)
-582.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

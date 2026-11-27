@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%5DDTS-%E3%80%8A%E6%98%8E%E6%98%9F%E5%94%B1%E6%B0%91%E6%AD%8C%E3%80%8B.rar)
+# 明星唱民歌
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：530.3 MB
 
-## 名称(book name)
-]DTS-《明星唱民歌》.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-530.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

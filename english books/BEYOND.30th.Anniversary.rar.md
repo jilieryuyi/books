@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=BEYOND.30th.Anniversary.rar)
+# BEYOND.30th.Anniversary
 
-## 下载密码(download password)
-1411
+- 语言：english
+- 格式：RAR
+- 大小：3.2 GB
 
-## 名称(book name)
-BEYOND.30th.Anniversary.rar.rar
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-3.2 GB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%94%B5%E8%A7%86%E9%87%91%E6%9B%B2+%E6%8B%BE%E4%BC%8D%E5%90%8D%E5%A3%B0+DSD+WAV+CUE.rar)
+# 电视金曲 拾伍名声 DSD WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：425.7 MB
 
-## 名称(book name)
-电视金曲 拾伍名声 DSD WAV CUE.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-425.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

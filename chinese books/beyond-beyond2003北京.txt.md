@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=beyond-beyond2003%E5%8C%97%E4%BA%AC.txt)
+# beyond-beyond2003北京
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：TXT
+- 大小：1.2 KB
 
-## 名称(book name)
-beyond-beyond2003北京.txt.txt
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

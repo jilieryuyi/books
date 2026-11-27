@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=5864%E3%80%81_english_The+Duke%27s+Fallen+Angel_Amy+Jarecki_.mobi)
+# english The Duke's Fallen Angel Amy Jarecki
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：516.6 KB
+- MD5：52b6724d273c47c9ac9b7a17cd98181a
 
-## 名称(book name)
-5864、_english_The Duke's Fallen Angel_Amy Jarecki_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-52b6724d273c47c9ac9b7a17cd98181a
-
-## 大小(filesize)
-516.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

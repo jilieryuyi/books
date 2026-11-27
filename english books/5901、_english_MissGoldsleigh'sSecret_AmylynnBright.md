@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=5901%E3%80%81_english_Miss+Goldsleigh%27s+Secret_Amylynn+Bright_Amylynn+Bright.mobi)
+# english Miss Goldsleigh's Secret Amylynn Bright Amylynn Bright
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：395.6 KB
+- MD5：a68191dcabcf6dc3541310cf53485516
 
-## 名称(book name)
-5901、_english_Miss Goldsleigh's Secret_Amylynn Bright_Amylynn Bright.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-a68191dcabcf6dc3541310cf53485516
-
-## 大小(filesize)
-395.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=114835%E3%80%81_english_LAmour+Louis+-+Last_of_the_Breed27_LAmour+Louis__.txt)
+# english LAmour Louis - Last of the Breed27 LAmour Louis
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：TXT
+- 大小：14.6 KB
 
-## 名称(book name)
-114835、_english_LAmour Louis - Last_of_the_Breed27_LAmour Louis__.txt.txt
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-14.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

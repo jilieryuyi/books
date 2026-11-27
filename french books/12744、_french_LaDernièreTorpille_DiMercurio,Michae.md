@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12744%E3%80%81_french_La+Derni%C3%A8re+Torpille_DiMercurio%2C+Michael_L%27Archipel.epub)
+# french La Dernière Torpille DiMercurio Michael L'Archipel
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：417 KB
+- MD5：8f4191bb6cc4f67264ededaa2d4e3954
 
-## 名称(book name)
-12744、_french_La Dernière Torpille_DiMercurio, Michael_L'Archipel.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-8f4191bb6cc4f67264ededaa2d4e3954
-
-## 大小(filesize)
-417 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

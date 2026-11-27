@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7494%E3%80%81_english_Lord+Blackwood%27s+Valentine+Bal_Arabella+Sheraton_.mobi)
+# english Lord Blackwood's Valentine Bal Arabella Sheraton
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：265.7 KB
+- MD5：5f2f9776b2942f16ae8017837cd9151c
 
-## 名称(book name)
-7494、_english_Lord Blackwood's Valentine Bal_Arabella Sheraton_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-5f2f9776b2942f16ae8017837cd9151c
-
-## 大小(filesize)
-265.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

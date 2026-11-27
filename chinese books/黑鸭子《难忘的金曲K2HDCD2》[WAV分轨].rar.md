@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E9%BB%91%E9%B8%AD%E5%AD%90%E3%80%8A%E9%9A%BE%E5%BF%98%E7%9A%84%E9%87%91%E6%9B%B2+K2HD+CD2%E3%80%8B%5BWAV%E5%88%86%E8%BD%A8%5D.rar)
+# 难忘的金曲 K2HD CD2
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：391.3 MB
 
-## 名称(book name)
-黑鸭子《难忘的金曲 K2HD CD2》[WAV分轨].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-391.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

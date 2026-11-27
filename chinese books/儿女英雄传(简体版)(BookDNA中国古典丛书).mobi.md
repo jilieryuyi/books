@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%84%BF%E5%A5%B3%E8%8B%B1%E9%9B%84%E4%BC%A0%28%E7%AE%80%E4%BD%93%E7%89%88%29+%28BookDNA%E4%B8%AD%E5%9B%BD%E5%8F%A4%E5%85%B8%E4%B8%9B%E4%B9%A6%29.mobi)
+# 儿女英雄传
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：MOBI
+- 大小：3.4 MB
 
-## 名称(book name)
-儿女英雄传(简体版) (BookDNA中国古典丛书).mobi.mobi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-3.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%BE%A4%E6%98%9F+%E9%80%9F%E5%BA%A6%E4%B8%8E%E6%BF%80%E6%83%85+%E8%8B%B1%E6%96%87DJ+WAV+CUE.rar)
+# 群星 速度与激情 英文DJ WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：407.7 MB
 
-## 名称(book name)
-群星 速度与激情 英文DJ WAV CUE.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-407.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

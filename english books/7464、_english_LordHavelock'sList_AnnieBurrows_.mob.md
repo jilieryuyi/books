@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7464%E3%80%81_english_Lord+Havelock%27s+List_Annie+Burrows_.mobi)
+# english Lord Havelock's List Annie Burrows
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：341.5 KB
+- MD5：a6760d6bdb2fb05afd594a7cc7981393
 
-## 名称(book name)
-7464、_english_Lord Havelock's List_Annie Burrows_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-a6760d6bdb2fb05afd594a7cc7981393
-
-## 大小(filesize)
-341.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

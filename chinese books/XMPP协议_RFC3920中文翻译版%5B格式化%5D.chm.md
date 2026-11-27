@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=XMPP%E5%8D%8F%E8%AE%AE_RFC3920%E4%B8%AD%E6%96%87%E7%BF%BB%E8%AF%91%E7%89%88%255B%E6%A0%BC%E5%BC%8F%E5%8C%96%255D.chm)
+# XMPP协议 RFC3920中文翻译版%5B格式化%5D
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：CHM
+- 大小：72.3 KB
 
-## 名称(book name)
-XMPP协议_RFC3920中文翻译版%5B格式化%5D.chm.chm
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-72.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

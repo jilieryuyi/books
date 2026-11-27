@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4437%E3%80%81_english_Word+of+Honor_Alexa+Aston_Dragonblade+Publishing%2C+Inc..mobi)
+# english Word of Honor Alexa Aston Dragonblade Publishing Inc
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：432 KB
+- MD5：d7abd1c762c29aeae52daeccb4597d95
 
-## 名称(book name)
-4437、_english_Word of Honor_Alexa Aston_Dragonblade Publishing, Inc..mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-d7abd1c762c29aeae52daeccb4597d95
-
-## 大小(filesize)
-432 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

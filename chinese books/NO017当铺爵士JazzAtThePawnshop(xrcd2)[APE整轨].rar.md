@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=NO017+%E5%BD%93%E9%93%BA%E7%88%B5%E5%A3%ABJazz+At+The+Pawnshop%28xrcd2%29%5BAPE%E6%95%B4%E8%BD%A8%5D.rar)
+# NO017 当铺爵士Jazz At The Pawnshop
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：558.5 MB
 
-## 名称(book name)
-NO017 当铺爵士Jazz At The Pawnshop(xrcd2)[APE整轨].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-558.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

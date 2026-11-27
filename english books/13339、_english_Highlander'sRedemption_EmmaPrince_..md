@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=13339%E3%80%81_english_Highlander%27s+Redemption_Emma+Prince_.mobi)
+# english Highlander's Redemption Emma Prince
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：509.6 KB
+- MD5：24c5862640225d1fef8c02bc7e9f333b
 
-## 名称(book name)
-13339、_english_Highlander's Redemption_Emma Prince_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-24c5862640225d1fef8c02bc7e9f333b
-
-## 大小(filesize)
-509.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

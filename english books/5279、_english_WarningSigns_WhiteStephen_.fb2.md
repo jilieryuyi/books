@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=5279%E3%80%81_english_Warning+Signs_White+Stephen_.fb2)
+# english Warning Signs White Stephen
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：566.6 KB
+- MD5：b60b780a5683b66e93cccd4e5be0c66a
 
-## 名称(book name)
-5279、_english_Warning Signs_White Stephen_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-b60b780a5683b66e93cccd4e5be0c66a
-
-## 大小(filesize)
-566.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

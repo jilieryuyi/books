@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1897%E3%80%81_english_High+Seas+to+High+Society_Sophia+James_.mobi)
+# english High Seas to High Society Sophia James
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：357.7 KB
+- MD5：592430e96f8c6a89e9f47bb08933e685
 
-## 名称(book name)
-1897、_english_High Seas to High Society_Sophia James_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-592430e96f8c6a89e9f47bb08933e685
-
-## 大小(filesize)
-357.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

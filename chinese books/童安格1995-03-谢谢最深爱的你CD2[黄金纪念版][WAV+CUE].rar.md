@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E7%AB%A5%E5%AE%89%E6%A0%BC1995-03-%E8%B0%A2%E8%B0%A2%E6%9C%80%E6%B7%B1%E7%88%B1%E7%9A%84%E4%BD%A0CD2%5B%E9%BB%84%E9%87%91%E7%BA%AA%E5%BF%B5%E7%89%88%5D%5BWAV%2BCUE%5D.rar)
+# 童安格1995-03-谢谢最深爱的你CD2
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：413.5 MB
 
-## 名称(book name)
-童安格1995-03-谢谢最深爱的你CD2[黄金纪念版][WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-413.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

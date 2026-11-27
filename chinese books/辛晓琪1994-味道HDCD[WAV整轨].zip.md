@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E8%BE%9B%E6%99%93%E7%90%AA1994-%E5%91%B3%E9%81%93HDCD%5BWAV%E6%95%B4%E8%BD%A8%5D.zip)
+# 辛晓琪1994-味道HDCD
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：392.3 MB
 
-## 名称(book name)
-辛晓琪1994-味道HDCD[WAV整轨].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-392.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

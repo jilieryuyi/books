@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1233%E3%80%81_english_Karen%27s+Reindeer_Ann+M.+Martin_Scholastic+Inc..epub)
+# english Karen's Reindeer Ann M. Martin Scholastic Inc
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：3 MB
+- MD5：8b65cc758d507d70ea74c8d509c24b60
 
-## 名称(book name)
-1233、_english_Karen's Reindeer_Ann M. Martin_Scholastic Inc..epub.epub
-
-## 语言(language)
-english
-
-## MD5
-8b65cc758d507d70ea74c8d509c24b60
-
-## 大小(filesize)
-3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

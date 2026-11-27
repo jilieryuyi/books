@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=15217%E3%80%81_english_Angel+in+a+Devil%27s+Arms_Julie+Anne+Long_.mobi)
+# english Angel in a Devil's Arms Julie Anne Long
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：1.1 MB
+- MD5：c099846e22120173750bb5349f2713c6
 
-## 名称(book name)
-15217、_english_Angel in a Devil's Arms_Julie Anne Long_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-c099846e22120173750bb5349f2713c6
-
-## 大小(filesize)
-1.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

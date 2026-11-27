@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=10592%E3%80%81_french_Le+Voyage+en+France_Duteurtre+Beno_t_.fb2)
+# french Le Voyage en France Duteurtre Beno t
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：366.5 KB
+- MD5：bbe2f30aad7d14a2fb23474ab71c6c07
 
-## 名称(book name)
-10592、_french_Le Voyage en France_Duteurtre Beno_t_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-bbe2f30aad7d14a2fb23474ab71c6c07
-
-## 大小(filesize)
-366.5 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

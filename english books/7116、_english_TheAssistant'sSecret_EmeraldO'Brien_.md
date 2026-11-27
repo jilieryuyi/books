@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7116%E3%80%81_english_The+Assistant%27s+Secret_Emerald+O%27Brien+_.epub)
+# english The Assistant's Secret Emerald O'Brien
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：330.1 KB
+- MD5：a2858cb2e6f55d03e313946dc55c100f
 
-## 名称(book name)
-7116、_english_The Assistant's Secret_Emerald O'Brien _.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-a2858cb2e6f55d03e313946dc55c100f
-
-## 大小(filesize)
-330.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

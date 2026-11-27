@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=29193%E3%80%81_english_Bone+Gods_Kittredge+Caitlin__.fb2)
+# english Bone Gods Kittredge Caitlin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：6.8 MB
 
-## 名称(book name)
-29193、_english_Bone Gods_Kittredge Caitlin__.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-6.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

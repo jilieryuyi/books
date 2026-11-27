@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS-%E7%91%9E%E9%B8%A3+%E6%98%9F%E7%A9%BA%5BWAV%5D.zip)
+# DTS-瑞鸣 星空
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：603.2 MB
 
-## 名称(book name)
-DTS-瑞鸣 星空[WAV].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-603.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1733%E3%80%81_english_Smooth+Talking+Stranger_Kleypas+Lisa_.fb2)
+# english Smooth Talking Stranger Kleypas Lisa
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：700.1 KB
+- MD5：3e30089a400c4f245c45765385174eae
 
-## 名称(book name)
-1733、_english_Smooth Talking Stranger_Kleypas Lisa_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-3e30089a400c4f245c45765385174eae
-
-## 大小(filesize)
-700.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

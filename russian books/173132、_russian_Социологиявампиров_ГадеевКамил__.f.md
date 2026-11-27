@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=173132%E3%80%81_russian_%D0%A1%D0%BE%D1%86%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%8F+%D0%B2%D0%B0%D0%BC%D0%BF%D0%B8%D1%80%D0%BE%D0%B2_%D0%93%D0%B0%D0%B4%D0%B5%D0%B5%D0%B2+%D0%9A%D0%B0%D0%BC%D0%B8%D0%BB__.fb2)
+# Социология вампиров
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：66.4 KB
 
-## 名称(book name)
-173132、_russian_Социология вампиров_Гадеев Камил__.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-66.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

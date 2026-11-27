@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9282%E3%80%81_italian_Bright+Star_+La+vita+autentica+di+John+Keats_Elido+Fazi_Fazi+Editore.epub)
+# italian Bright Star La vita autentica di John Keats Elido Fazi Fazi Editore
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：EPUB
+- 大小：1.7 MB
+- MD5：01e4c36bf0399b6bf4cc98dcad3e322f
 
-## 名称(book name)
-9282、_italian_Bright Star_ La vita autentica di John Keats_Elido Fazi_Fazi Editore.epub.epub
-
-## 语言(language)
-ptalian
-
-## MD5
-01e4c36bf0399b6bf4cc98dcad3e322f
-
-## 大小(filesize)
-1.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=13775%E3%80%81_english_Lady+Sophie%27s+Christmas+Wish_Grace+Burrowes_Sourcebooks%2C+Inc..mobi)
+# english Lady Sophie's Christmas Wish Grace Burrowes Sourcebooks Inc
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：713 KB
+- MD5：a97aa2b745b02a330747ae2f18c9aa50
 
-## 名称(book name)
-13775、_english_Lady Sophie's Christmas Wish_Grace Burrowes_Sourcebooks, Inc..mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-a97aa2b745b02a330747ae2f18c9aa50
-
-## 大小(filesize)
-713 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

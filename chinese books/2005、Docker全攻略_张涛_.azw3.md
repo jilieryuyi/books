@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2005%E3%80%81Docker%E5%85%A8%E6%94%BB%E7%95%A5_%E5%BC%A0%E6%B6%9B_.azw3)
+# Docker全攻略 张涛
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：AZW3
+- 大小：9.4 MB
 
-## 名称(book name)
-2005、Docker全攻略_张涛_.azw3.azw3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-9.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

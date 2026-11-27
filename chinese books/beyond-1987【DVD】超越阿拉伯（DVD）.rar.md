@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-1987%E3%80%90DVD%E3%80%91%E8%B6%85%E8%B6%8A%E9%98%BF%E6%8B%89%E4%BC%AF%EF%BC%88DVD%EF%BC%89.rar)
+# beyond-1987 DVD 超越阿拉伯（DVD）
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：RAR
+- 大小：4.1 GB
 
-## 名称(book name)
-beyond-1987【DVD】超越阿拉伯（DVD）.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-4.1 GB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

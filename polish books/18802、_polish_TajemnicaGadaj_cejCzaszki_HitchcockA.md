@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=18802%E3%80%81_polish_Tajemnica+Gadaj_cej+Czaszki_Hitchcock+Alfred_.fb2)
+# polish Tajemnica Gadaj cej Czaszki Hitchcock Alfred
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：108.4 KB
 
-## 名称(book name)
-18802、_polish_Tajemnica Gadaj_cej Czaszki_Hitchcock Alfred_.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-
-
-## 大小(filesize)
-108.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

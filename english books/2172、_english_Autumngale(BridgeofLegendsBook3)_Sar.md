@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2172%E3%80%81_english_Autumngale+%28Bridge+of+Legends+Book+3%29_Sarah+K.+L.+Wilson+%5BWilson%2C+Sarah+K.+L.%5D_Sarah+K.+L.+Wilson.epub)
+# english Autumngale Sarah K. L. Wilson Sarah K. L. Wilson
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：405.8 KB
+- MD5：424806dafb1029e786d5d3a0e9b7c493
 
-## 名称(book name)
-2172、_english_Autumngale (Bridge of Legends Book 3)_Sarah K. L. Wilson [Wilson, Sarah K. L.]_Sarah K. L. Wilson.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-424806dafb1029e786d5d3a0e9b7c493
-
-## 大小(filesize)
-405.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

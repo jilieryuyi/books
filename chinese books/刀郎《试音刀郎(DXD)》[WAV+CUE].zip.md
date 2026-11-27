@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%88%80%E9%83%8E%E3%80%8A%E8%AF%95%E9%9F%B3%E5%88%80%E9%83%8E%28DXD%29%E3%80%8B%5BWAV%2BCUE%5D.zip)
+# 试音刀郎
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：721.3 MB
 
-## 名称(book name)
-刀郎《试音刀郎(DXD)》[WAV+CUE].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-721.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

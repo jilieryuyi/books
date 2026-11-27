@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DJ%E5%B0%8F%E8%95%8A-%E5%8A%B2%E7%88%86DJ%E6%A6%9C%E3%80%90%E7%94%B7%E4%BA%BA%E4%B8%87%E4%B8%87%E5%B2%81%E3%80%91%E4%B8%AD%E6%96%87%E5%BF%AB%E5%97%A8%E5%8A%A0%E9%80%9F--%E8%B5%84%E6%BA%90.rar)
+# DJ小蕊-劲爆DJ榜 男人万万岁 中文快嗨加速--资源
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：131.1 MB
 
-## 名称(book name)
-DJ小蕊-劲爆DJ榜【男人万万岁】中文快嗨加速--资源.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-131.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

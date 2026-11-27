@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%85%B1%E4%BA%A7%E4%B8%BB%E4%B9%89%E5%AE%9E%E5%BD%95_Richard+Pipes_%E6%B0%91%E4%B8%BB%E4%B8%AD%E5%9B%BD%E5%87%BA%E7%89%88%E7%A4%BE_5434021_99c9a6bd65d699cb4f36edcb760f7d6c.pdf)
+# 共产主义实录 Richard Pipes 民主中国出版社 5434021 99c9a6bd65d699cb4f36edcb760f7d6c
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：1.5 MB
 
-## 名称(book name)
-共产主义实录_Richard Pipes_民主中国出版社_5434021_99c9a6bd65d699cb4f36edcb760f7d6c.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-1.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=7903%E3%80%81_english_Innocent+in+the+Prince%27s+Bed_Bronwyn+Scott_.mobi)
+# english Innocent in the Prince's Bed Bronwyn Scott
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：354.8 KB
+- MD5：1eae57aedefd674dfde9a3eaf3cee2df
 
-## 名称(book name)
-7903、_english_Innocent in the Prince's Bed_Bronwyn Scott_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-1eae57aedefd674dfde9a3eaf3cee2df
-
-## 大小(filesize)
-354.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

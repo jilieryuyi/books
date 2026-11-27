@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8346%E3%80%81_english_Wizard%27s+Daughter_Catherine+Coulter_Thorndike+Press.mobi)
+# english Wizard's Daughter Catherine Coulter Thorndike Press
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：465.7 KB
+- MD5：07314899e9e4c2b49ab3cc4944f8691b
 
-## 名称(book name)
-8346、_english_Wizard's Daughter_Catherine Coulter_Thorndike Press.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-07314899e9e4c2b49ab3cc4944f8691b
-
-## 大小(filesize)
-465.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

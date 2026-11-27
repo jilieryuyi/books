@@ -1,4 +1,3 @@
-[下载地址](https://voluble-croquembouche-d321dc.netlify.app)
 ````
 1、62555、_russian_Могущество духовного интеллекта_Бьюзен Тони_.fb2__pilimi-zlib-0-119999
 2、62556、_russian_Генералиссимус Суворов_Раковский Леонтий_.fb2__pilimi-zlib-0-119999

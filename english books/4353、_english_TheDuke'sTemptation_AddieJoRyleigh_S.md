@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4353%E3%80%81_english_The+Duke%27s+Temptation_Addie+Jo+Ryleigh_Soul+Mate+Publishing.mobi)
+# english The Duke's Temptation Addie Jo Ryleigh Soul Mate Publishing
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：537.7 KB
+- MD5：01c9221bcbd61cdb6d8b92f1758c62e6
 
-## 名称(book name)
-4353、_english_The Duke's Temptation_Addie Jo Ryleigh_Soul Mate Publishing.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-01c9221bcbd61cdb6d8b92f1758c62e6
-
-## 大小(filesize)
-537.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%88%98%E6%B8%85%E6%B1%A0%E7%BC%96%E6%9B%B2%E6%BC%94%E5%A5%8F%E3%80%8A%E6%B4%9E%E7%AE%AB%E3%80%8B6CD-CD6+%5BWAV%2BCUE%5D.rar)
+# 洞箫
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：387.4 MB
 
-## 名称(book name)
-刘清池编曲演奏《洞箫》6CD-CD6 [WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-387.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

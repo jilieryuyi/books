@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16789%E3%80%81_french_Journal+d%27Aur%C3%A9lie+Laflamme+09+-+Voler+de+ses+propres+ailes_India+Desjardins+%5BDesjardins%2C+India%5D_Les+_ditions+de+l%E2%80%99Homme.epub)
+# french Journal d'Aurélie Laflamme 09 - Voler de ses propres ailes India Desjardins Les ditions de l’Homme
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：716.4 KB
+- MD5：365d30e970df708ca40f3c61ed1ca6de
 
-## 名称(book name)
-16789、_french_Journal d'Aurélie Laflamme 09 - Voler de ses propres ailes_India Desjardins [Desjardins, India]_Les _ditions de l’Homme.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-365d30e970df708ca40f3c61ed1ca6de
-
-## 大小(filesize)
-716.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

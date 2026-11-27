@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9736%E3%80%81_russian_Hi-Fi_%D0%A5%D0%BE%D1%80%D0%BD%D0%B1%D0%B8+%D0%9D%D0%B8%D0%BA_.fb2)
+# Hi-Fi
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：380.4 KB
+- MD5：fab34b6b816bae456818f8a51d8f923e
 
-## 名称(book name)
-9736、_russian_Hi-Fi_Хорнби Ник_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-fab34b6b816bae456818f8a51d8f923e
-
-## 大小(filesize)
-380.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

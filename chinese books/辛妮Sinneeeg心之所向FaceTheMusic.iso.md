@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E8%BE%9B%E5%A6%AE+Sinne+eeg+%E5%BF%83%E4%B9%8B%E6%89%80%E5%90%91Face+The+Music.iso)
+# 辛妮 Sinne eeg 心之所向Face The Music.iso.iso
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ISO
+- 大小：898.7 MB
 
-## 名称(book name)
-辛妮 Sinne eeg 心之所向Face The Music.iso.iso
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-898.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

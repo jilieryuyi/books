@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2283%E3%80%81_english_The+Duke%27s+Suspicion_Susanna+Craig_.mobi)
+# english The Duke's Suspicion Susanna Craig
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：895.3 KB
+- MD5：330b20717e8da40293b931fc7262750b
 
-## 名称(book name)
-2283、_english_The Duke's Suspicion_Susanna Craig_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-330b20717e8da40293b931fc7262750b
-
-## 大小(filesize)
-895.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=beyond-23%E3%80%81%E6%B5%B7%E9%97%8A%E5%A4%A9%E7%A9%BA.avi)
+# beyond-23、海闊天空.avi.avi
 
-## 下载密码(download password)
-1411
+- 语言：chinese
+- 格式：未知
+- 大小：127.6 MB
 
-## 名称(book name)
-beyond-23、海闊天空.avi.avi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-127.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8041%E3%80%81_english_Lady+Killer_Scottoline+Lisa_.fb2)
+# english Lady Killer Scottoline Lisa
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：4.2 MB
+- MD5：5e7bd4813e29908b4bdd9012c7fa3bd8
 
-## 名称(book name)
-8041、_english_Lady Killer_Scottoline Lisa_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-5e7bd4813e29908b4bdd9012c7fa3bd8
-
-## 大小(filesize)
-4.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

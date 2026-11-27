@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=3323%E3%80%81_english_The+Mob+Boss%27+Pet_Measha+Stone+_Stormy+Night+Publications.epub)
+# english The Mob Boss' Pet Measha Stone Stormy Night Publications
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：192 KB
+- MD5：961b305d13dff08dc55bd0f0a397dafe
 
-## 名称(book name)
-3323、_english_The Mob Boss' Pet_Measha Stone _Stormy Night Publications.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-961b305d13dff08dc55bd0f0a397dafe
-
-## 大小(filesize)
-192 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

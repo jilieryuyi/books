@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E6%BD%98%E8%B6%8A%E4%BA%911997+%E8%AF%A5%E9%86%92%E4%BA%86+%E5%8F%B0%E6%B9%BE%E9%A3%9E%E7%A2%9F+WAV+CUE+.rar)
+# 潘越云1997 该醒了 台湾飞碟 WAV CUE
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：309.1 MB
 
-## 名称(book name)
-潘越云1997 该醒了 台湾飞碟 WAV CUE .rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-309.1 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

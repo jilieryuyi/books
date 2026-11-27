@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=FLUENT6.3%E6%B5%81%E5%9C%BA%E5%88%86%E6%9E%90%E4%BB%8E%E5%85%A5%E9%97%A8%E5%88%B0%E7%B2%BE%E9%80%9A.pdf)
+# FLUENT6.3流场分析从入门到精通
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：22.5 MB
 
-## 名称(book name)
-FLUENT6.3流场分析从入门到精通.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-22.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

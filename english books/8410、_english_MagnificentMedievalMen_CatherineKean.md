@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8410%E3%80%81_english_Magnificent+Medieval+Men_Catherine+Kean+%26+Kathryn+Le+Veque+%26+Anna+Markland+%26+Laurel+O%27Donnell_.mobi)
+# english Magnificent Medieval Men Catherine Kean & Kathryn Le Veque & Anna Markland & Laurel O'Donnell
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：2.4 MB
+- MD5：ebca875ee3eb15fc88813d298461646d
 
-## 名称(book name)
-8410、_english_Magnificent Medieval Men_Catherine Kean & Kathryn Le Veque & Anna Markland & Laurel O'Donnell_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-ebca875ee3eb15fc88813d298461646d
-
-## 大小(filesize)
-2.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=116546%E3%80%81_polish_Heban_Kapu_ci%C5%84ski+Ryszard__.fb2)
+# polish Heban Kapu ciński Ryszard
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：12.6 KB
 
-## 名称(book name)
-116546、_polish_Heban_Kapu_ciński Ryszard__.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-
-
-## 大小(filesize)
-12.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

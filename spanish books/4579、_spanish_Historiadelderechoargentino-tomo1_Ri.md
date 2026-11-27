@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=4579%E3%80%81_spanish_Historia+del+derecho+argentino+-+tomo+1_Ricardo+Zorraquin+Becu_.pdf)
+# spanish Historiadelderechoargentino-tomo1 Ri
 
-## 下载密码(download password)
-8078
+- 语言：spanish
+- 格式：PDF
+- 大小：19.8 MB
 
-## 名称(book name)
-4579、_spanish_Historia del derecho argentino - tomo 1_Ricardo Zorraquin Becu_.pdf.pdf
-
-## 语言(language)
-spanish
-
-## MD5
-beb4d379e79cee2384cb19b90b0b88db
-
-## 大小(filesize)
-19.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

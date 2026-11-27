@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2367%E3%80%81_english_Jessamine%27s+Folly_Suzanne+G.+Rogers+%5BRogers%2C+Suzanne+G.%5D_Idunn+Court+Publishing.azw)
+# english Jessamine's Folly Suzanne G. Rogers Idunn Court Publishing
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：AZW
+- 大小：1.2 MB
+- MD5：33e34f4a9ab84c332a9a25ef6c966251
 
-## 名称(book name)
-2367、_english_Jessamine's Folly_Suzanne G. Rogers [Rogers, Suzanne G.]_Idunn Court Publishing.azw.azw
-
-## 语言(language)
-english
-
-## MD5
-33e34f4a9ab84c332a9a25ef6c966251
-
-## 大小(filesize)
-1.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

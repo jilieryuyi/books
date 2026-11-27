@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=11560%E3%80%81_english_A+Heart%27s+Masquerade_Deborah+Simmons_.mobi)
+# english A Heart's Masquerade Deborah Simmons
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：379.7 KB
+- MD5：6e6daf434f38dbd056d3dfb3def6eebb
 
-## 名称(book name)
-11560、_english_A Heart's Masquerade_Deborah Simmons_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-6e6daf434f38dbd056d3dfb3def6eebb
-
-## 大小(filesize)
-379.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

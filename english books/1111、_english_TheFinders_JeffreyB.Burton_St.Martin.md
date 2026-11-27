@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=1111%E3%80%81_english_The+Finders_Jeffrey+B.+Burton+_St.+Martin%27s+Publishing+Group.epub)
+# english The Finders Jeffrey B. Burton St. Martin's Publishing Group
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：440 KB
+- MD5：22b2aa28e3fbab6935a839a25f56afd6
 
-## 名称(book name)
-1111、_english_The Finders_Jeffrey B. Burton _St. Martin's Publishing Group.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-22b2aa28e3fbab6935a839a25f56afd6
-
-## 大小(filesize)
-440 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

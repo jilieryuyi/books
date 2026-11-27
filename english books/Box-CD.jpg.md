@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=Box+-+CD.jpg)
+# Box - CD.jpg.jpg
 
-## 下载密码(download password)
-1866
+- 语言：english
+- 格式：JPG
+- 大小：963.8 KB
 
-## 名称(book name)
-Box - CD.jpg.jpg
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-963.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

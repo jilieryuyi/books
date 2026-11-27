@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=9620%E3%80%81_english_Wanda%27s+Reign_Roy+Glenn+_Kingstown+Publishing.epub)
+# english Wanda's Reign Roy Glenn Kingstown Publishing
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：215.8 KB
+- MD5：16875fad4b919b0559c0a1193a65e557
 
-## 名称(book name)
-9620、_english_Wanda's Reign_Roy Glenn _Kingstown Publishing.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-16875fad4b919b0559c0a1193a65e557
-
-## 大小(filesize)
-215.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

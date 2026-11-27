@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=6122%E3%80%81_english_Goodnight%2C+Irene_Burke+Jan_.fb2)
+# english Goodnight Irene Burke Jan
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：2 MB
+- MD5：c8e2cf285438c0a8cd07c95eb366daea
 
-## 名称(book name)
-6122、_english_Goodnight, Irene_Burke Jan_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-c8e2cf285438c0a8cd07c95eb366daea
-
-## 大小(filesize)
-2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

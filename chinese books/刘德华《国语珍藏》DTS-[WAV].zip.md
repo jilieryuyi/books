@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%88%98%E5%BE%B7%E5%8D%8E%E3%80%8A%E5%9B%BD%E8%AF%AD%E7%8F%8D%E8%97%8F%E3%80%8BDTS-%5BWAV%5D.zip)
+# 国语珍藏
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：527.4 MB
 
-## 名称(book name)
-刘德华《国语珍藏》DTS-[WAV].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-527.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

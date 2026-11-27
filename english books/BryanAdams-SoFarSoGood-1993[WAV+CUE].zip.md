@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=Bryan+Adams+-+So+Far+So+Good+-+1993%5BWAV%2BCUE%5D.zip)
+# Bryan Adams - So Far So Good - 1993
 
-## 下载密码(download password)
-1866
+- 语言：english
+- 格式：ZIP
+- 大小：601.6 MB
 
-## 名称(book name)
-Bryan Adams - So Far So Good - 1993[WAV+CUE].zip.zip
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-601.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

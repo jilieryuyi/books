@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16301%E3%80%81_polish_Krew+Elf%C3%B3w_Sapkowski+Andrzej_.fb2)
+# polish Krew Elfów Sapkowski Andrzej
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：259.8 KB
 
-## 名称(book name)
-16301、_polish_Krew Elfów_Sapkowski Andrzej_.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-
-
-## 大小(filesize)
-259.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

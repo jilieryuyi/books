@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=109580%E3%80%81_english_Lavie+Tidhar+-+What+the+Thunder+Said_Tidhar+Lavie__.txt)
+# english Lavie Tidhar - What the Thunder Said Tidhar Lavie
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：TXT
+- 大小：3.6 KB
 
-## 名称(book name)
-109580、_english_Lavie Tidhar - What the Thunder Said_Tidhar Lavie__.txt.txt
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-3.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

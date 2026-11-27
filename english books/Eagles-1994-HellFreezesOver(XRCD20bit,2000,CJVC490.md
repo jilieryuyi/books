@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=Eagles+-+1994+-+Hell+Freezes+Over+%28XRCD+20bit%2C+2000%2C+CJVC+4908362%29.eac.ape.cover.rar)
+# Eagles - 1994 - Hell Freezes Over .eac.ape.cover
 
-## 下载密码(download password)
-1866
+- 语言：english
+- 格式：RAR
+- 大小：481 MB
 
-## 名称(book name)
-Eagles - 1994 - Hell Freezes Over (XRCD 20bit, 2000, CJVC 4908362).eac.ape.cover.rar.rar
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-481 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7768%E3%80%81_english_Subterranean_Rollins+James_.fb2)
+# english Subterranean Rollins James
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：59.9 MB
+- MD5：f234eec8a99f04a57a2cdbfbd7d5ebd5
 
-## 名称(book name)
-7768、_english_Subterranean_Rollins James_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-f234eec8a99f04a57a2cdbfbd7d5ebd5
-
-## 大小(filesize)
-59.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

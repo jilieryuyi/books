@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2674%E3%80%81_english_At+the+Duke%27s+Pleasure_Tracy+Anne+Warren_HarperCollins.mobi)
+# english At the Duke's Pleasure Tracy Anne Warren HarperCollins
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：476.2 KB
+- MD5：40bff931d844b495365d66b722e83360
 
-## 名称(book name)
-2674、_english_At the Duke's Pleasure_Tracy Anne Warren_HarperCollins.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-40bff931d844b495365d66b722e83360
-
-## 大小(filesize)
-476.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

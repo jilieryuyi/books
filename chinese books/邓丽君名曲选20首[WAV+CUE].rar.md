@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%82%93%E4%B8%BD%E5%90%9B%E5%90%8D%E6%9B%B2%E9%80%8920%E9%A6%96%5BWAV%2BCUE%5D.rar)
+# 邓丽君名曲选20首
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：305.9 MB
 
-## 名称(book name)
-邓丽君名曲选20首[WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-305.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

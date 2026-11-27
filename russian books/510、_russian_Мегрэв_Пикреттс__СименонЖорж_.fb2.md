@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=510%E3%80%81_russian_%D0%9C%D0%B5%D0%B3%D1%80%D1%8D+%D0%B2+_%D0%9F%D0%B8%D0%BA%D1%80%D0%B5%D1%82%D1%82%D1%81__%D0%A1%D0%B8%D0%BC%D0%B5%D0%BD%D0%BE%D0%BD+%D0%96%D0%BE%D1%80%D0%B6_.fb2)
+# Мегрэ в
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：143.3 KB
+- MD5：c9e47c9b4355d4b75e14b2eab46b882c
 
-## 名称(book name)
-510、_russian_Мегрэ в _Пикреттс__Сименон Жорж_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-c9e47c9b4355d4b75e14b2eab46b882c
-
-## 大小(filesize)
-143.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

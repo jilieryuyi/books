@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%BC%A0%E7%8E%AE%E4%BC%BD+-+%E5%9C%A8%E7%88%B1%E9%87%8C+%5BWAV%2BCUE%5D.rar)
+# 张玮伽 - 在爱里
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：391.9 MB
 
-## 名称(book name)
-张玮伽 - 在爱里 [WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-391.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

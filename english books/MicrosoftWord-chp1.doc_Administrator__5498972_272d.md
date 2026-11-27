@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=Microsoft+Word+-+chp1.doc_Administrator__5498972_272de0803c7afccb4c611347265eaee4.pdf)
+# Microsoft Word - chp1.doc Administrator 5498972 272de0803c7afccb4c611347265eaee4
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：4.4 MB
 
-## 名称(book name)
-Microsoft Word - chp1.doc_Administrator__5498972_272de0803c7afccb4c611347265eaee4.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-4.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

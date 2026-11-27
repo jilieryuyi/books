@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=1688%E3%80%81_english_New+Blood_Shane+Lusher+_Fortycation+Publishing.epub)
+# english New Blood Shane Lusher Fortycation Publishing
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：565.4 KB
+- MD5：faadd19c247f879b307432260347361e
 
-## 名称(book name)
-1688、_english_New Blood_Shane Lusher _Fortycation Publishing.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-faadd19c247f879b307432260347361e
-
-## 大小(filesize)
-565.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

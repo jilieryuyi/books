@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2285%E3%80%81%E4%BC%9F%E5%93%A5%E7%9A%84python%E7%A7%81%E6%88%BF%E8%8F%9C%EF%BC%88%E4%B8%AD%E5%9B%BD%E7%A8%8B%E5%BA%8F%E5%91%98%EF%BC%89_%E7%8E%8B%E4%BC%9F_.azw3)
+# 伟哥的python私房菜（中国程序员） 王伟
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：AZW3
+- 大小：566.6 KB
 
-## 名称(book name)
-2285、伟哥的python私房菜（中国程序员）_王伟_.azw3.azw3
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-566.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=5341%E3%80%81_french_Un+fant_me_Chevillard+_ric_.fb2)
+# french Un fant me Chevillard ric
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：503.1 KB
+- MD5：05e4d584a060e744e16205b03954f0f8
 
-## 名称(book name)
-5341、_french_Un fant_me_Chevillard _ric_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-05e4d584a060e744e16205b03954f0f8
-
-## 大小(filesize)
-503.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

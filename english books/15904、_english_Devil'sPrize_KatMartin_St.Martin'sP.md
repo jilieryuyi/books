@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=15904%E3%80%81_english_Devil%27s+Prize_Kat+Martin_St.+Martin%27s+Press.mobi)
+# english Devil's Prize Kat Martin St. Martin's Press
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：476 KB
+- MD5：86bc0cdbce7235ea2656234ad78088ef
 
-## 名称(book name)
-15904、_english_Devil's Prize_Kat Martin_St. Martin's Press.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-86bc0cdbce7235ea2656234ad78088ef
-
-## 大小(filesize)
-476 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

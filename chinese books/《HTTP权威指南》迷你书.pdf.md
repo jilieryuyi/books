@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E3%80%8AHTTP%E6%9D%83%E5%A8%81%E6%8C%87%E5%8D%97%E3%80%8B%E8%BF%B7%E4%BD%A0%E4%B9%A6.pdf)
+# HTTP权威指南
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：12.4 MB
 
-## 名称(book name)
-《HTTP权威指南》迷你书.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-12.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

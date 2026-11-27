@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=DTS+%E8%B0%AD%E6%99%B6+%E7%88%B1%E4%B9%8B%E5%A3%B0+CD1+WAV%E5%88%86%E8%BD%A8+%5B%E9%9F%B3%E4%B9%90%E9%85%B7%5D.rar)
+# DTS 谭晶 爱之声 CD1 WAV分轨
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：573.2 MB
 
-## 名称(book name)
-DTS 谭晶 爱之声 CD1 WAV分轨 [音乐酷].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-573.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

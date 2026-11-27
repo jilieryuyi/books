@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=3220%E3%80%81GOTH+-+%E5%85%A81%E5%8D%B7_%E4%B9%99%E4%B8%80%C3%97%E5%A4%A7%E5%B2%A9%E3%82%B1%E3%83%B3%E3%83%82_volmoe.com.mobi)
+# GOTH - 全1卷 乙一×大岩ケンヂ volmoe.com
 
-## 下载密码(download password)
-8078
+- 语言：japanese
+- 格式：MOBI
+- 大小：57.7 MB
 
-## 名称(book name)
-3220、GOTH - 全1卷_乙一×大岩ケンヂ_volmoe.com.mobi.mobi
-
-## 语言(language)
-japanese
-
-## MD5
-
-
-## 大小(filesize)
-57.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=6573%E3%80%81_english_Blindsighted_Slaughter+Karin_.fb2)
+# english Blindsighted Slaughter Karin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：614.2 KB
+- MD5：bb551dbef5cc1f1d583db72e65e83390
 
-## 名称(book name)
-6573、_english_Blindsighted_Slaughter Karin_.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-bb551dbef5cc1f1d583db72e65e83390
-
-## 大小(filesize)
-614.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

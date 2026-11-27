@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1251%E3%80%81%E5%8E%9F%E5%A7%8B%E7%9A%84%E5%8F%9B%E4%B9%B1%EF%BC%9A%E5%8D%81%E4%B9%9D%E8%87%B3%E4%BA%8C%E5%8D%81%E4%B8%96%E7%BA%AA%E7%A4%BE%E4%BC%9A%E8%BF%90%E5%8A%A8_HOBSBAWM_.pdf)
+# 原始的叛乱：十九至二十世纪社会运动 HOBSBAWM
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：59 MB
 
-## 名称(book name)
-1251、原始的叛乱：十九至二十世纪社会运动_HOBSBAWM_.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-59 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

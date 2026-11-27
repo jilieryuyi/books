@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E9%A2%86%E9%9F%B3%E8%BD%A6%E8%BD%BD-%E3%80%8A%E7%BB%8F%E5%85%B8%E4%B8%AD%E6%96%87%E6%97%8B%E5%BE%8B%C2%B7%E5%8E%9F%E5%88%9B%E6%9E%81%E5%93%81%E8%BD%A6%E9%9C%87%E9%87%8D%E4%BD%8E%E9%9F%B3%E7%82%AE%E3%80%8B%28Dj%E6%B2%AB%E6%B2%ABMix%29--%E8%B5%84%E6%BA%90.rar)
+# 经典中文旋律·原创极品车震重低音炮
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：139.8 MB
 
-## 名称(book name)
-领音车载-《经典中文旋律·原创极品车震重低音炮》(Dj沫沫Mix)--资源.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-139.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=1158%E3%80%81%E7%BE%8E%E5%9B%BD%E5%92%8C%E4%B8%AD%E5%9B%BD%E6%9C%80%E5%88%9D%E7%9A%84%E7%9B%B8%E9%81%87_DOLIN_.pdf)
+# 美国和中国最初的相遇 DOLIN
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：124.5 MB
 
-## 名称(book name)
-1158、美国和中国最初的相遇_DOLIN_.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-124.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

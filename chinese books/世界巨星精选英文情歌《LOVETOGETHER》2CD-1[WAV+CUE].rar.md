@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E4%B8%96%E7%95%8C%E5%B7%A8%E6%98%9F%E7%B2%BE%E9%80%89%E8%8B%B1%E6%96%87%E6%83%85%E6%AD%8C%E3%80%8ALOVE+TOGETHER%E3%80%8B2CD-1+%5BWAV%2BCUE%5D.rar)
+# LOVE TOGETHER
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：474.7 MB
 
-## 名称(book name)
-世界巨星精选英文情歌《LOVE TOGETHER》2CD-1 [WAV+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-474.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

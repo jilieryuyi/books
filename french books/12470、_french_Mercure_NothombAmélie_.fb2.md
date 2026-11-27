@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=12470%E3%80%81_french_Mercure_Nothomb+Am%C3%A9lie_.fb2)
+# french Mercure Nothomb Amélie
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：758.4 KB
+- MD5：0bc8ff3c3ad21065ad9fdf5ce1e56047
 
-## 名称(book name)
-12470、_french_Mercure_Nothomb Amélie_.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-0bc8ff3c3ad21065ad9fdf5ce1e56047
-
-## 大小(filesize)
-758.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

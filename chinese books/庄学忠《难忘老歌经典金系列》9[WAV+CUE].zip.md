@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%BA%84%E5%AD%A6%E5%BF%A0%E3%80%8A%E9%9A%BE%E5%BF%98%E8%80%81%E6%AD%8C%E7%BB%8F%E5%85%B8%E9%87%91%E7%B3%BB%E5%88%97%E3%80%8B9%5BWAV%2BCUE%5D.zip)
+# 难忘老歌经典金系列
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：726.2 MB
 
-## 名称(book name)
-庄学忠《难忘老歌经典金系列》9[WAV+CUE].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-726.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

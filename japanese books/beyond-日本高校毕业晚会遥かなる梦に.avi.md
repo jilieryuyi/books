@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=beyond-%E6%97%A5%E6%9C%AC%E9%AB%98%E6%A0%A1%E6%AF%95%E4%B8%9A%E6%99%9A%E4%BC%9A%E9%81%A5%E3%81%8B%E3%81%AA%E3%82%8B%E6%A2%A6%E3%81%AB.avi)
+# beyond-日本高校毕业晚会遥かなる梦に.avi.avi
 
-## 下载密码(download password)
-1411
+- 语言：japanese
+- 格式：未知
+- 大小：18.6 MB
 
-## 名称(book name)
-beyond-日本高校毕业晚会遥かなる梦に.avi.avi
-
-## 语言(language)
-japanese
-
-## MD5
-
-
-## 大小(filesize)
-18.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

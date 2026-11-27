@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS+%E7%8E%8B%E5%AD%90%E6%9C%88+%E6%83%85%E6%B5%93%E4%B8%80%E7%94%9F+WAV+..zip)
+# DTS 王子月 情浓一生 WAV
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：461.5 MB
 
-## 名称(book name)
-DTS 王子月 情浓一生 WAV ..zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-461.5 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

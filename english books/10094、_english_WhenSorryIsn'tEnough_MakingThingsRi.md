@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=10094%E3%80%81_english_When+Sorry+Isn%27t+Enough_+Making+Things+Right+With+Those+You+Love_Jennifer+Thomas_Northfield+Pub..pdf)
+# english When Sorry Isn't Enough Making Things Right With Those You Love Jennifer Thomas Northfield Pub
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：1.7 MB
+- MD5：20ec306cc78afc5f62a5432a40819327
 
-## 名称(book name)
-10094、_english_When Sorry Isn't Enough_ Making Things Right With Those You Love_Jennifer Thomas_Northfield Pub..pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-20ec306cc78afc5f62a5432a40819327
-
-## 大小(filesize)
-1.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E8%B0%A2%E7%8E%B2%E7%8E%B2+-+%E3%80%8A%E9%A3%8E%E5%8D%8E%E5%B9%B4%E4%BB%A3I+%E5%A8%81%E6%89%AC%E5%85%B8%E8%97%8F%E9%9B%86%E3%80%8B%5BWAV%5D.rar)
+# 风华年代I 威扬典藏集
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：311.4 MB
 
-## 名称(book name)
-谢玲玲 - 《风华年代I 威扬典藏集》[WAV].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-311.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

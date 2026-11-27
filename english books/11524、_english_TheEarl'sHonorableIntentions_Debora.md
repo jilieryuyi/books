@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11524%E3%80%81_english_The+Earl%27s+Honorable+Intentions_Deborah+Hale_.mobi)
+# english The Earl's Honorable Intentions Deborah Hale
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：447.7 KB
+- MD5：e97413b68bdb223f7aaec2e5275dcb78
 
-## 名称(book name)
-11524、_english_The Earl's Honorable Intentions_Deborah Hale_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-e97413b68bdb223f7aaec2e5275dcb78
-
-## 大小(filesize)
-447.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

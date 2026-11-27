@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E7%A6%85%E9%99%A2%E9%92%9F%E5%A3%B0%5BFLAC%2BCUE%5D.rar)
+# 禅院钟声
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：358.7 MB
 
-## 名称(book name)
-禅院钟声[FLAC+CUE].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-358.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

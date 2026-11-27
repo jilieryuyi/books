@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=480%E3%80%81_english_The+Outcast%27s+Redemption_Sarah+Mallory_Harlequin.mobi)
+# english The Outcast's Redemption Sarah Mallory Harlequin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：430 KB
+- MD5：1c1bdcc8be93bf302cda452e83ccf53e
 
-## 名称(book name)
-480、_english_The Outcast's Redemption_Sarah Mallory_Harlequin.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-1c1bdcc8be93bf302cda452e83ccf53e
-
-## 大小(filesize)
-430 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

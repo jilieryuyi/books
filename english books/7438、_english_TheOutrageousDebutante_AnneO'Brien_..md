@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7438%E3%80%81_english_The+Outrageous+Debutante_Anne+O%27Brien_.mobi)
+# english The Outrageous Debutante Anne O'Brien
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：477 KB
+- MD5：5c2395ecceacf9b37aaeb503ddee0236
 
-## 名称(book name)
-7438、_english_The Outrageous Debutante_Anne O'Brien_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-5c2395ecceacf9b37aaeb503ddee0236
-
-## 大小(filesize)
-477 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

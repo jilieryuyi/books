@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=8456%E3%80%81__Syarah+Arbain+Nawawi+Jilid+1_Farid+Nu%27man_.pdf)
+# Syarah Arbain Nawawi Jilid 1 Farid Nu'man
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：PDF
+- 大小：3.7 MB
+- MD5：5d32009fbae6aca10e78d0aabbf10031
 
-## 名称(book name)
-8456、__Syarah Arbain Nawawi Jilid 1_Farid Nu'man_.pdf.pdf
-
-## 语言(language)
-english
-
-## MD5
-5d32009fbae6aca10e78d0aabbf10031
-
-## 大小(filesize)
-3.7 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

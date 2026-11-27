@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=8509%E3%80%81_english_Murder+on+the+Trinity_+Book+3_+School%27s+Out+_Sue+Land_.epub)
+# english Murder on the Trinity Book 3 School's Out Sue Land
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：155.2 KB
+- MD5：a11a4d99e86e445174745388bfb1a56c
 
-## 名称(book name)
-8509、_english_Murder on the Trinity_ Book 3_ School's Out _Sue Land_.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-a11a4d99e86e445174745388bfb1a56c
-
-## 大小(filesize)
-155.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

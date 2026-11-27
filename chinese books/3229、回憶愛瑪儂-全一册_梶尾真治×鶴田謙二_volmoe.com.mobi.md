@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=3229%E3%80%81%E5%9B%9E%E6%86%B6%E6%84%9B%E7%91%AA%E5%84%82+-+%E5%85%A8%E4%B8%80%E5%86%8C_%E6%A2%B6%E5%B0%BE%E7%9C%9F%E6%B2%BB%C3%97%E9%B6%B4%E7%94%B0%E8%AC%99%E4%BA%8C_volmoe.com.mobi)
+# 回憶愛瑪儂 - 全一册 梶尾真治×鶴田謙二 volmoe.com
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：MOBI
+- 大小：54.4 MB
 
-## 名称(book name)
-3229、回憶愛瑪儂 - 全一册_梶尾真治×鶴田謙二_volmoe.com.mobi.mobi
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-54.4 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

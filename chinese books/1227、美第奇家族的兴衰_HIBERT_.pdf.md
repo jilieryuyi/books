@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=1227%E3%80%81%E7%BE%8E%E7%AC%AC%E5%A5%87%E5%AE%B6%E6%97%8F%E7%9A%84%E5%85%B4%E8%A1%B0_HIBERT_.pdf)
+# 美第奇家族的兴衰 HIBERT
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：3.9 MB
 
-## 名称(book name)
-1227、美第奇家族的兴衰_HIBERT_.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-3.9 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

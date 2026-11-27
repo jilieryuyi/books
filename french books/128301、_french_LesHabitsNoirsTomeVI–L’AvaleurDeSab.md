@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=128301%E3%80%81_french_Les+Habits+Noirs+Tome+VI+%E2%80%93+L%E2%80%99Avaleur+De+Sabres_F%C3%A9val+Paul__.fb2)
+# french Les Habits Noirs Tome VI – L’Avaleur De Sabres Féval Paul
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：8.6 KB
 
-## 名称(book name)
-128301、_french_Les Habits Noirs Tome VI – L’Avaleur De Sabres_Féval Paul__.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-
-
-## 大小(filesize)
-8.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

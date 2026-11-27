@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=%E5%B9%BF%E4%B8%9C%E5%B0%8F%E6%9B%B2%5BFLAC%2BCUE%5D.zip)
+# 广东小曲
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：ZIP
+- 大小：450.8 MB
 
-## 名称(book name)
-广东小曲[FLAC+CUE].zip.zip
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-450.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

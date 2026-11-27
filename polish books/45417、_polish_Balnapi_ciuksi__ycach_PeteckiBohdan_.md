@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=45417%E3%80%81_polish_Bal+na+pi_ciu+ksi__ycach_Petecki+Bohdan_.fb2)
+# polish Bal na pi ciu ksi ycach Petecki Bohdan
 
-## 下载密码(download password)
-8078
+- 语言：polish
+- 格式：FB2
+- 大小：237.1 KB
 
-## 名称(book name)
-45417、_polish_Bal na pi_ciu ksi__ycach_Petecki Bohdan_.fb2.fb2
-
-## 语言(language)
-polish
-
-## MD5
-
-
-## 大小(filesize)
-237.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

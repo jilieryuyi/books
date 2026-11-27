@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=5842%E3%80%81_english_Lady+Victoria%27s+Mistake_Amy+Corwin_.mobi)
+# english Lady Victoria's Mistake Amy Corwin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：352.2 KB
+- MD5：d7f1222d5da04c4776d1782a089817bb
 
-## 名称(book name)
-5842、_english_Lady Victoria's Mistake_Amy Corwin_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-d7f1222d5da04c4776d1782a089817bb
-
-## 大小(filesize)
-352.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

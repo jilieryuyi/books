@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=55219%E3%80%81_russian_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9+%D0%9B%D0%B5%D0%B2%D0%BA%D0%B8%D0%BD.+%D0%9A%D1%80%D0%BE%D1%88%D0%BA%D0%B0+Tschaad___.txt)
+# Андрей Левкин. Крошка Tschaad
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：TXT
+- 大小：89.1 KB
 
-## 名称(book name)
-55219、_russian_Андрей Левкин. Крошка Tschaad___.txt.txt
-
-## 语言(language)
-russian
-
-## MD5
-
-
-## 大小(filesize)
-89.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

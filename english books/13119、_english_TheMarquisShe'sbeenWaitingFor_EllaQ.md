@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=13119%E3%80%81_english_The+Marquis+She%27s+been+Waiting+For_Ella+Quinn_.mobi)
+# english The Marquis She's been Waiting For Ella Quinn
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：815.2 KB
+- MD5：665c4ac25bb479b58823203d53f1e929
 
-## 名称(book name)
-13119、_english_The Marquis She's been Waiting For_Ella Quinn_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-665c4ac25bb479b58823203d53f1e929
-
-## 大小(filesize)
-815.2 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

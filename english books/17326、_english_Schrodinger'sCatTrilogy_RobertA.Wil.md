@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=17326%E3%80%81_english_Schrodinger%27s+Cat+Trilogy_Robert+A.+Wilson+%5BWilson%2C+Robert+Anton%5D_Random+House+Publishing+Group.epub)
+# english Schrodinger's Cat Trilogy Robert A. Wilson Random House Publishing Group
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：2.2 MB
+- MD5：a61cdfd2195af499101f7e0bd792b052
 
-## 名称(book name)
-17326、_english_Schrodinger's Cat Trilogy_Robert A. Wilson [Wilson, Robert Anton]_Random House Publishing Group.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-a61cdfd2195af499101f7e0bd792b052
-
-## 大小(filesize)
-2.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

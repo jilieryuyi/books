@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E3%80%8A%E8%87%B3%E5%91%B3%E5%AE%B6%E5%AE%B4%E3%80%8B%E9%AB%98%E6%B8%85%E6%89%AB%E6%8F%8F%E7%89%88PDF%5B%E4%BA%BA%E6%96%87%E7%BE%8E%E9%A3%9F%5D.rar)
+# 至味家宴
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：RAR
+- 大小：19.8 MB
 
-## 名称(book name)
-《至味家宴》高清扫描版PDF[人文美食].rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-19.8 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

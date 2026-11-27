@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=117522%E3%80%81_english_%D0%9F%D1%80%D0%BE%D0%B5%D0%B7%D0%B4%D0%BE%D0%BC_%D0%91%D0%BE%D0%B1%D0%BE%D1%80%D1%8B%D0%BA%D0%B8%D0%BD+%D0%9F%D0%B5%D1%82%D1%80+%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%D0%B8%D1%87__.fb2)
+# english Проездом Боборыкин Петр Дмитриевич
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：FB2
+- 大小：182.6 KB
 
-## 名称(book name)
-117522、_english_Проездом_Боборыкин Петр Дмитриевич__.fb2.fb2
-
-## 语言(language)
-english
-
-## MD5
-
-
-## 大小(filesize)
-182.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

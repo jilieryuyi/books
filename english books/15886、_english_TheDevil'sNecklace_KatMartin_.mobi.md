@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=15886%E3%80%81_english_The+Devil%27s+Necklace_Kat+Martin_.mobi)
+# english The Devil's Necklace Kat Martin
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：522.4 KB
+- MD5：1c0a90bb210617feba3beec49e680f50
 
-## 名称(book name)
-15886、_english_The Devil's Necklace_Kat Martin_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-1c0a90bb210617feba3beec49e680f50
-
-## 大小(filesize)
-522.4 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

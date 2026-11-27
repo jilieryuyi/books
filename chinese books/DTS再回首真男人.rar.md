@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=DTS+%E5%86%8D%E5%9B%9E%E9%A6%96+%E7%9C%9F%E7%94%B7%E4%BA%BA.rar)
+# DTS 再回首 真男人
 
-## 下载密码(download password)
-1866
+- 语言：chinese
+- 格式：RAR
+- 大小：412.6 MB
 
-## 名称(book name)
-DTS 再回首 真男人.rar.rar
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-412.6 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=5746%E3%80%81_french_Les+Mari%C3%A9s+d%27Alexandrie_Erin+Yorke_Harlequin.epub)
+# french Les Mariés d'Alexandrie Erin Yorke Harlequin
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：EPUB
+- 大小：389 KB
+- MD5：5fde5d8c2d1a451f2000f01582cbb661
 
-## 名称(book name)
-5746、_french_Les Mariés d'Alexandrie_Erin Yorke_Harlequin.epub.epub
-
-## 语言(language)
-french
-
-## MD5
-5fde5d8c2d1a451f2000f01582cbb661
-
-## 大小(filesize)
-389 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

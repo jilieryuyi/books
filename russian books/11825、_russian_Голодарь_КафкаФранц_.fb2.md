@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=11825%E3%80%81_russian_%D0%93%D0%BE%D0%BB%D0%BE%D0%B4%D0%B0%D1%80%D1%8C_%D0%9A%D0%B0%D1%84%D0%BA%D0%B0+%D0%A4%D1%80%D0%B0%D0%BD%D1%86_.fb2)
+# Голодарь
 
-## 下载密码(download password)
-8078
+- 语言：russian
+- 格式：FB2
+- 大小：586.6 KB
+- MD5：e94ec0a089b5c25a0272eff4b6e7419a
 
-## 名称(book name)
-11825、_russian_Голодарь_Кафка Франц_.fb2.fb2
-
-## 语言(language)
-russian
-
-## MD5
-e94ec0a089b5c25a0272eff4b6e7419a
-
-## 大小(filesize)
-586.6 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

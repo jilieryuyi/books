@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=14895%E3%80%81_italian_C%27%C3%A8+un+cadavere+in+biblioteca_Agatha+Christie+%5BChristie%2C+Agatha%5D_Arnoldo+Mondadori+Editore.epub)
+# italian C'è un cadavere in biblioteca Agatha Christie Arnoldo Mondadori Editore
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：EPUB
+- 大小：289 KB
+- MD5：a622850ae1f245a5342809787da34c95
 
-## 名称(book name)
-14895、_italian_C'è un cadavere in biblioteca_Agatha Christie [Christie, Agatha]_Arnoldo Mondadori Editore.epub.epub
-
-## 语言(language)
-ptalian
-
-## MD5
-a622850ae1f245a5342809787da34c95
-
-## 大小(filesize)
-289 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=%E5%95%86%E5%8A%A1%E6%B1%89%E8%AF%AD%EF%BC%88%E9%AB%98%E7%BA%A7%EF%BC%89+%5BBusiness+Chinese%28Advanced%29%5D_%E8%B4%BE%E7%9B%8A%E6%B0%91_%E6%B9%96%E5%8D%97%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E5%87%BA%E7%89%88%E7%A4%BE_5542671_bf6cdd5047fc39b55a3f3b7fbec58d46.pdf)
+# 商务汉语（高级） 贾益民 湖南科学技术出版社 5542671 bf6cdd5047fc39b55a3f3b7fbec58d46
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：127.3 MB
 
-## 名称(book name)
-商务汉语（高级） [Business Chinese(Advanced)]_贾益民_湖南科学技术出版社_5542671_bf6cdd5047fc39b55a3f3b7fbec58d46.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-127.3 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

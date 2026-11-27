@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=Blur+3862+days+the+official+history+%E4%B8%AD%E8%AF%91%E6%9C%AC_Stuart+Maconie%2C+%E6%B3%A2%E6%B3%A2%E5%84%BF%EF%BC%88%E8%AF%91%EF%BC%89__5356866_179336d359888950d5258262061a2632.pdf)
+# Blur 3862 days the official history 中译本 Stuart Maconie 波波儿（译） 5356866 179336d359888950d5258262061a2632
 
-## 下载密码(download password)
-8078
+- 语言：chinese
+- 格式：PDF
+- 大小：6.2 MB
 
-## 名称(book name)
-Blur 3862 days the official history 中译本_Stuart Maconie, 波波儿（译）__5356866_179336d359888950d5258262061a2632.pdf.pdf
-
-## 语言(language)
-chinese
-
-## MD5
-
-
-## 大小(filesize)
-6.2 MB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=7890%E3%80%81_english_The+Earl%27s+Forbidden+Ward_Bronwyn+Scott_.mobi)
+# english The Earl's Forbidden Ward Bronwyn Scott
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：299.1 KB
+- MD5：bb7ea8db2c25fba84a0e11d403e4a622
 
-## 名称(book name)
-7890、_english_The Earl's Forbidden Ward_Bronwyn Scott_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-bb7ea8db2c25fba84a0e11d403e4a622
-
-## 大小(filesize)
-299.1 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

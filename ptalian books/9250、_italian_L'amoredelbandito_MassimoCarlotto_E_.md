@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=9250%E3%80%81_italian_L%27amore+del+bandito_Massimo+Carlotto_E_O.mobi)
+# italian L'amore del bandito Massimo Carlotto E O
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：MOBI
+- 大小：445.3 KB
+- MD5：7264d6689f011eabf2cd3ebdae6dd9eb
 
-## 名称(book name)
-9250、_italian_L'amore del bandito_Massimo Carlotto_E_O.mobi.mobi
-
-## 语言(language)
-ptalian
-
-## MD5
-7264d6689f011eabf2cd3ebdae6dd9eb
-
-## 大小(filesize)
-445.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

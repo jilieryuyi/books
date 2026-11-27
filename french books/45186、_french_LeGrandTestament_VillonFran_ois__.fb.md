@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=45186%E3%80%81_french_Le+Grand+Testament_Villon+Fran_ois__.fb2)
+# french Le Grand Testament Villon Fran ois
 
-## 下载密码(download password)
-8078
+- 语言：french
+- 格式：FB2
+- 大小：23.7 KB
 
-## 名称(book name)
-45186、_french_Le Grand Testament_Villon Fran_ois__.fb2.fb2
-
-## 语言(language)
-french
-
-## MD5
-
-
-## 大小(filesize)
-23.7 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

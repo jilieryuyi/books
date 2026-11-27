@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=2985%E3%80%81_english_After+I%27ve+Gone_Linda+Green_Quercus.epub)
+# english After I've Gone Linda Green Quercus
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：EPUB
+- 大小：548.8 KB
+- MD5：1ecc0b07ab2ef2c51b7f93c9c605ab5c
 
-## 名称(book name)
-2985、_english_After I've Gone_Linda Green_Quercus.epub.epub
-
-## 语言(language)
-english
-
-## MD5
-1ecc0b07ab2ef2c51b7f93c9c605ab5c
-
-## 大小(filesize)
-548.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

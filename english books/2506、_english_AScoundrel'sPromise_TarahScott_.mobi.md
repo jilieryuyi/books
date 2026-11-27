@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=2506%E3%80%81_english_A+Scoundrel%27s+Promise_Tarah+Scott_.mobi)
+# english A Scoundrel's Promise Tarah Scott
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：255 KB
+- MD5：a0dd6f32f3817817cb5dcdb17f5f29cc
 
-## 名称(book name)
-2506、_english_A Scoundrel's Promise_Tarah Scott_.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-a0dd6f32f3817817cb5dcdb17f5f29cc
-
-## 大小(filesize)
-255 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

@@ -1,17 +1,7 @@
-## 下载地址(download link)
-[下载链接 download link](https://voluble-croquembouche-d321dc.netlify.app/?s=65301%E3%80%81_italian_American+Gods_Gaiman+Neil_.fb2)
+# italian American Gods Gaiman Neil
 
-## 下载密码(download password)
-8078
+- 语言：ptalian
+- 格式：FB2
+- 大小：411.3 KB
 
-## 名称(book name)
-65301、_italian_American Gods_Gaiman Neil_.fb2.fb2
-
-## 语言(language)
-ptalian
-
-## MD5
-
-
-## 大小(filesize)
-411.3 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。

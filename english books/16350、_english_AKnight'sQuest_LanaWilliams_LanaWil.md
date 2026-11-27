@@ -1,17 +1,8 @@
-## 下载地址(download link)
-[下载链接 download link](https://tutu365.netlify.app/?s=16350%E3%80%81_english_A+Knight%27s+Quest_Lana+Williams_Lana+Williams.mobi)
+# english A Knight's Quest Lana Williams Lana Williams
 
-## 下载密码(download password)
-8078
+- 语言：english
+- 格式：MOBI
+- 大小：492.8 KB
+- MD5：f082261d568ec546983a14f80f3e585a
 
-## 名称(book name)
-16350、_english_A Knight's Quest_Lana Williams_Lana Williams.mobi.mobi
-
-## 语言(language)
-english
-
-## MD5
-f082261d568ec546983a14f80f3e585a
-
-## 大小(filesize)
-492.8 KB
+> 本站仅收录书目信息与内容概览，不提供书籍文件的在线下载。
